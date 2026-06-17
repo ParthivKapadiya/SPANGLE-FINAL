@@ -171,8 +171,24 @@ final class SiteContent
         }
 
         $projects = [];
+        $galleriesByProject = [];
+        try {
+            $gStmt = $pdo->query(
+                'SELECT project_id, image_path, caption FROM project_images ORDER BY project_id ASC, sort_order ASC, id ASC'
+            );
+            foreach ($gStmt->fetchAll(PDO::FETCH_ASSOC) as $gRow) {
+                $pid = (int) $gRow['project_id'];
+                $galleriesByProject[$pid][] = [
+                    'src' => public_upload_url((string) $gRow['image_path']),
+                    'caption' => (string) ($gRow['caption'] ?? ''),
+                ];
+            }
+        } catch (Throwable $e) {
+            $galleriesByProject = [];
+        }
+
         $stmt = $pdo->query(
-            'SELECT slug, title, location, category, project_type, summary, body_html, hero_image, link_url,
+            'SELECT id, slug, title, location, category, project_type, space_type, summary, body_html, hero_image, link_url,
                     home_highlight, home_layout, is_featured, sort_order, area_label, completion_year,
                     services_provided
              FROM projects WHERE is_active = 1
@@ -182,12 +198,19 @@ final class SiteContent
             $heroRel = (string) ($row['hero_image'] ?? '');
             $img = image_responsive_bundle($heroRel, '(max-width: 900px) 100vw, 50vw');
             $ptype = ProjectRepository::normalizeType((string) ($row['project_type'] ?? $row['category'] ?? 'residential'));
+            $spaceStored = ProjectRepository::normalizeSpaceType((string) ($row['space_type'] ?? ''));
+            $spaceType = $spaceStored !== ''
+                ? $spaceStored
+                : ProjectRepository::detectSpaceTypeFromText(
+                    (string) $row['title'] . ' ' . (string) $row['slug']
+                );
             $projects[] = [
                 'slug' => $row['slug'],
                 'title' => $row['title'],
                 'location' => $row['location'],
                 'category' => $ptype,
                 'projectType' => $ptype,
+                'spaceType' => $spaceType,
                 'summary' => $row['summary'],
                 'bodyHtml' => $row['body_html'] ?? '',
                 'heroImage' => $img['src'],
@@ -201,6 +224,7 @@ final class SiteContent
                 'area' => (string) ($row['area_label'] ?? ''),
                 'year' => isset($row['completion_year']) && $row['completion_year'] !== '' ? (int) $row['completion_year'] : null,
                 'servicesProvided' => (string) ($row['services_provided'] ?? ''),
+                'galleryImages' => $galleriesByProject[(int) $row['id']] ?? [],
             ];
         }
 

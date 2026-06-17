@@ -121,6 +121,12 @@
     return '';
   }
 
+  function resolveSpaceType(p) {
+    var manual = String(p.spaceType || '').toLowerCase().trim();
+    if (manual) return manual;
+    return detectSpaceType(p);
+  }
+
   function esc(s) {
     if (s == null) return '';
     return String(s)
@@ -209,8 +215,55 @@
     return isHero ? 'wrk-card--hero' : '';
   }
 
+  function imagePathKey(url) {
+    var s = String(url || '').split('?')[0];
+    try {
+      return decodeURIComponent(s).toLowerCase();
+    } catch (err) {
+      return s.toLowerCase();
+    }
+  }
+
+  function projectToViewerItems(p) {
+    var items = [p];
+    var heroKey = imagePathKey(p.heroImage);
+    (p.galleryImages || []).forEach(function (g) {
+      var src = imageSrc(g.src || '');
+      if (!src || imagePathKey(src) === heroKey) return;
+      items.push({
+        slug: p.slug,
+        title: p.title,
+        location: p.location,
+        summary: p.summary,
+        projectType: p.projectType,
+        heroImage: src,
+        linkUrl: p.linkUrl,
+        area: p.area,
+        year: p.year,
+        servicesProvided: p.servicesProvided,
+        bodyHtml: p.bodyHtml,
+        storyChallenge: p.storyChallenge,
+        storyApproach: p.storyApproach,
+        storyResult: p.storyResult,
+        galleryGroup: p.galleryGroup,
+        isGalleryExtra: true,
+        imageCaption: g.caption || '',
+      });
+    });
+    return items;
+  }
+
+  function viewerItemsForGroup(groupKey) {
+    var projects = galleryGroups[groupKey] || [];
+    var items = [];
+    projects.forEach(function (p) {
+      items = items.concat(projectToViewerItems(p));
+    });
+    return items;
+  }
+
   function galleryGroupKey(p) {
-    var space = detectSpaceType(p);
+    var space = resolveSpaceType(p);
     if (space) return 'space:' + space;
     var slug = String(p.slug || '').toLowerCase();
     var series = slug.replace(/-\d+$/, '').replace(/\.(jpg|jpeg|png|webp)$/i, '');
@@ -263,6 +316,7 @@
       location: p.location || 'Gujarat, India',
       summary: p.summary || '',
       projectType: cat,
+      spaceType: String(p.spaceType || '').toLowerCase().trim(),
       heroImage: imageSrc(p.heroImage || ''),
       heroSrcset: p.heroSrcset || '',
       heroSizes: p.heroSizes || '(max-width: 960px) 100vw, 33vw',
@@ -276,6 +330,7 @@
       storyChallenge: story.challenge,
       storyApproach: story.approach,
       storyResult: story.result,
+      galleryImages: Array.isArray(p.galleryImages) ? p.galleryImages : [],
     };
     normalized.galleryGroup = galleryGroupKey(normalized);
     return normalized;
@@ -318,16 +373,16 @@
   function matchesParentCategory(p, parent) {
     if (parent === 'all') return true;
     if (parent === 'interior') {
-      if (detectSpaceType(p) === '3d') return false;
+      if (resolveSpaceType(p) === '3d') return false;
       if (p.projectType === 'interior' || /\binterior\b/i.test(projectHaystack(p))) return true;
       var interiorSpaces = SPACES_BY_PARENT.interior || [];
-      return interiorSpaces.indexOf(detectSpaceType(p)) !== -1;
+      return interiorSpaces.indexOf(resolveSpaceType(p)) !== -1;
     }
     if (parent === 'industrial') {
       return p.projectType === 'industrial' || /\bindustrial\b/i.test(projectHaystack(p));
     }
     if (parent === 'architecture') {
-      if (detectSpaceType(p) === '3d') return false;
+      if (resolveSpaceType(p) === '3d') return false;
       return p.projectType === 'architecture' || /\barchitecture\b/i.test(projectHaystack(p));
     }
     return p.projectType === parent;
@@ -337,7 +392,7 @@
     if (category === 'all') return true;
     category = normalizeSpaceKey(category);
     if (isSpaceFilter(category)) {
-      return detectSpaceType(p) === category;
+      return resolveSpaceType(p) === category;
     }
     return matchesParentCategory(p, category);
   }
@@ -345,11 +400,11 @@
   function countProjectsInSpace(parent, spaceKey) {
     if (spaceKey === '3d' && is3dParentCategory(parent)) {
       return allProjects.filter(function (p) {
-        return detectSpaceType(p) === '3d';
+        return resolveSpaceType(p) === '3d';
       }).length;
     }
     return allProjects.filter(function (p) {
-      return matchesParentCategory(p, parent) && detectSpaceType(p) === spaceKey;
+      return matchesParentCategory(p, parent) && resolveSpaceType(p) === spaceKey;
     }).length;
   }
 
@@ -417,10 +472,10 @@
     var q = state.search.toLowerCase();
     return list.filter(function (p) {
       if (state.space === '3d' && is3dParentCategory(state.parent)) {
-        if (detectSpaceType(p) !== '3d') return false;
+        if (resolveSpaceType(p) !== '3d') return false;
       } else {
         if (!matchesParentCategory(p, state.parent)) return false;
-        if (state.space && detectSpaceType(p) !== state.space) return false;
+        if (state.space && resolveSpaceType(p) !== state.space) return false;
       }
       if (state.type && !matchesCategory(p, state.type)) return false;
       if (!q) return true;
@@ -839,10 +894,11 @@
     }
     if (title) title.textContent = item.title || groupLabel;
     if (subtitle) {
+      var extraLabel = item.imageCaption ? ' · ' + item.imageCaption : '';
       subtitle.textContent =
         items.length > 1
-          ? groupLabel + ' · Image ' + (galleryState.index + 1) + ' of ' + items.length
-          : groupLabel;
+          ? groupLabel + ' · Image ' + (galleryState.index + 1) + ' of ' + items.length + extraLabel
+          : groupLabel + extraLabel;
     }
     if (eyebrow) {
       eyebrow.textContent = items.length > 1 ? groupLabel + ' collection' : typeLabel(item.projectType);
@@ -914,13 +970,14 @@
       return p.slug === slug;
     });
     if (!project) return;
-    var items = galleryGroups[project.galleryGroup] || [project];
+    var items = viewerItemsForGroup(project.galleryGroup);
+    if (!items.length) items = projectToViewerItems(project);
     galleryState.groupKey = project.galleryGroup;
     galleryState.items = items;
     galleryState.index = Math.max(
       0,
       items.findIndex(function (p) {
-        return p.slug === slug;
+        return p.slug === slug && !p.isGalleryExtra;
       })
     );
     ensureGalleryLightbox();

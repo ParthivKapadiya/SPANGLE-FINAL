@@ -157,6 +157,8 @@ function cms_run_v3_migrations(PDO $pdo): void
         cms_add_column_if_missing($pdo, 'projects', $col, $def);
     }
 
+    cms_add_column_if_missing($pdo, 'projects', 'space_type', 'VARCHAR(40) NULL AFTER project_type');
+
     try {
         $pdo->exec('UPDATE projects SET project_type = category WHERE project_type IS NULL OR project_type = ""');
         $pdo->exec("UPDATE projects SET project_type = 'commercial' WHERE category = 'retail'");

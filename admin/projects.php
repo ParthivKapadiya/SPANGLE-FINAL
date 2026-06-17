@@ -92,6 +92,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_verify()) {
         $slug = trim($_POST['slug'] ?? '') ?: admin_slugify($title);
         $slug = admin_unique_slug($pdo, $slug, 'projects', $editId);
         $projectType = ProjectRepository::normalizeType((string) ($_POST['project_type'] ?? 'residential'));
+        $spaceType = ProjectRepository::normalizeSpaceType((string) ($_POST['space_type'] ?? ''));
         $year = (int) ($_POST['completion_year'] ?? 0);
         $params = [
             $slug,
@@ -99,6 +100,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_verify()) {
             trim($_POST['location'] ?? ''),
             $projectType,
             $projectType,
+            $spaceType !== '' ? $spaceType : null,
             trim($_POST['summary'] ?? ''),
             cms_build_paragraphs_html(cms_post_body_paragraphs($_POST, 'body_paragraph_', PROJECT_BODY_PARAGRAPHS)),
             trim($_POST['area_label'] ?? ''),
@@ -124,13 +126,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_verify()) {
             if ($heroPath !== null) {
                 $params[] = $heroPath;
                 $pdo->prepare(
-                    'UPDATE projects SET slug=?, title=?, location=?, category=?, project_type=?, summary=?, body_html=?,
+                    'UPDATE projects SET slug=?, title=?, location=?, category=?, project_type=?, space_type=?, summary=?, body_html=?,
                      area_label=?, completion_year=?, services_provided=?, client_testimonial=?, seo_title=?, seo_description=?,
                      is_featured=?, home_highlight=?, is_active=?, sort_order=?, hero_image=? WHERE id=?'
                 )->execute(array_merge($params, [$editId]));
             } else {
                 $pdo->prepare(
-                    'UPDATE projects SET slug=?, title=?, location=?, category=?, project_type=?, summary=?, body_html=?,
+                    'UPDATE projects SET slug=?, title=?, location=?, category=?, project_type=?, space_type=?, summary=?, body_html=?,
                      area_label=?, completion_year=?, services_provided=?, client_testimonial=?, seo_title=?, seo_description=?,
                      is_featured=?, home_highlight=?, is_active=?, sort_order=? WHERE id=?'
                 )->execute(array_merge($params, [$editId]));
@@ -139,15 +141,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_verify()) {
         } else {
             $hero = $heroPath ?? '';
             $insert = array_merge(
-                array_slice($params, 0, 7),
+                array_slice($params, 0, 8),
                 [$hero],
-                array_slice($params, 7)
+                array_slice($params, 8)
             );
             $pdo->prepare(
-                'INSERT INTO projects (slug, title, location, category, project_type, summary, body_html, hero_image,
+                'INSERT INTO projects (slug, title, location, category, project_type, space_type, summary, body_html, hero_image,
                  area_label, completion_year, services_provided, client_testimonial, seo_title, seo_description,
                  is_featured, home_highlight, is_active, sort_order)
-                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)'
+                 VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)'
             )->execute($insert);
             $projectId = (int) $pdo->lastInsertId();
         }
@@ -179,7 +181,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_verify()) {
 if ($action === 'edit' || $action === 'new') {
     $row = [
         'id' => 0, 'title' => '', 'slug' => '', 'location' => '', 'project_type' => 'residential',
-        'summary' => '', 'body_html' => '', 'hero_image' => '', 'area_label' => '', 'completion_year' => '',
+        'space_type' => '', 'summary' => '', 'body_html' => '', 'hero_image' => '', 'area_label' => '', 'completion_year' => '',
         'services_provided' => '', 'client_testimonial' => '', 'seo_title' => '', 'seo_description' => '',
         'is_featured' => 0, 'home_highlight' => 0, 'is_active' => 1, 'sort_order' => 0,
     ];
@@ -225,9 +227,20 @@ if ($action === 'edit' || $action === 'new') {
             </select>
           </div>
           <div class="adm-field">
-            <label>Location</label>
-            <input type="text" name="location" value="<?= e($row['location'] ?? '') ?>" placeholder="e.g. Rajkot, Gujarat" />
+            <label>Room / space <?= admin_tooltip('Groups photos on the Work page — e.g. all Bedroom images open together') ?></label>
+            <select name="space_type">
+              <?php
+              $currentSpace = ProjectRepository::normalizeSpaceType((string) ($row['space_type'] ?? ''));
+              foreach (ProjectRepository::SPACE_TYPE_LABELS as $value => $label):
+                  ?>
+                <option value="<?= e($value) ?>"<?= $currentSpace === $value ? ' selected' : '' ?>><?= e($label) ?></option>
+              <?php endforeach; ?>
+            </select>
           </div>
+        </div>
+        <div class="adm-field">
+          <label>Location</label>
+          <input type="text" name="location" value="<?= e($row['location'] ?? '') ?>" placeholder="e.g. Rajkot, Gujarat" />
         </div>
         <div class="adm-field">
           <label>Cover image <?= admin_tooltip('Main photo on Work page and project page') ?></label>
@@ -237,7 +250,7 @@ if ($action === 'edit' || $action === 'new') {
         <div class="adm-field">
           <label>Gallery images (optional)</label>
           <input type="file" name="gallery_images[]" accept="image/*" multiple />
-          <p class="adm-hint">Add extra photos for the project detail page. You can add more later when editing.</p>
+          <p class="adm-hint">Extra photos appear on the project page and in the Work page image viewer (e.g. all bedroom photos together). Add more anytime when editing.</p>
         </div>
         <?php if ($gallery): ?>
           <div class="adm-media-grid adm-media-grid-large">

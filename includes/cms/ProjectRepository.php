@@ -14,6 +14,58 @@ final class ProjectRepository
         'architecture',
     ];
 
+    /** Room / space keys used for Work page image collections (bedroom, living, …). */
+    public const SPACE_TYPE_KEYS = [
+        'bedroom',
+        'living',
+        'kitchen',
+        'mandir',
+        'bathroom',
+        'dining',
+        'foyer',
+        'office',
+        'wardrobe',
+        'plot',
+        'front',
+        'back',
+        '3d',
+    ];
+
+    /** @var array<string, string> */
+    public const SPACE_TYPE_LABELS = [
+        '' => 'Auto-detect from project name',
+        'bedroom' => 'Bedroom',
+        'living' => 'Living room',
+        'kitchen' => 'Kitchen',
+        'mandir' => 'Temple / Mandir',
+        'bathroom' => 'Bathroom',
+        'dining' => 'Dining',
+        'foyer' => 'Foyer / Entry',
+        'office' => 'Office',
+        'wardrobe' => 'Wardrobe',
+        'plot' => 'Plot',
+        'front' => 'Front elevation',
+        'back' => 'Rear elevation',
+        '3d' => '3D render',
+    ];
+
+    /** @var list<array{0: string, 1: string, 2?: string, 3?: string, 4?: string}> */
+    private const SPACE_DETECT_RULES = [
+        ['bedroom', '/\bbedroom\b/i', '/\bbed[\s_-]*room\b/i', '/diyabedroom/i', '/\bmaster[\s_-]*bed/i'],
+        ['living', '/\bliving\b/i', '/\blounge\b/i'],
+        ['kitchen', '/\bkitchen\b/i'],
+        ['mandir', '/\bmandir\b/i', '/\btemple\b/i', '/\bpooja\b/i'],
+        ['bathroom', '/\bbath(room)?\b/i', '/\bwash(room)?\b/i', '/\btoilet\b/i'],
+        ['dining', '/\bdining\b/i'],
+        ['foyer', '/\bfoyer\b/i', '/\bentry\b/i'],
+        ['office', '/\boffice\b/i'],
+        ['wardrobe', '/\bwardrob/i', '/\bwordrob/i'],
+        ['plot', '/\bplot\b/i'],
+        ['front', '/\bfront\b/i', '/\belevation\b/i', '/\bfacade\b/i'],
+        ['back', '/\bback\b/i'],
+        ['3d', '/\b3d\b/i'],
+    ];
+
     /** @var array<string, string> */
     private const LEGACY_TYPE_MAP = [
         'retail' => 'commercial',
@@ -40,6 +92,41 @@ final class ProjectRepository
         $type = self::normalizeType($type);
 
         return ucwords(str_replace('-', ' ', $type));
+    }
+
+    public static function normalizeSpaceType(string $space): string
+    {
+        $space = strtolower(trim(str_replace('_', '-', $space)));
+        if ($space === '' || $space === 'auto') {
+            return '';
+        }
+
+        return in_array($space, self::SPACE_TYPE_KEYS, true) ? $space : '';
+    }
+
+    public static function spaceTypeLabel(string $space): string
+    {
+        $space = self::normalizeSpaceType($space);
+
+        return self::SPACE_TYPE_LABELS[$space] ?? ucwords(str_replace('-', ' ', $space));
+    }
+
+    public static function detectSpaceTypeFromText(string $text): string
+    {
+        $hay = strtolower(trim($text));
+        if ($hay === '') {
+            return '';
+        }
+        foreach (self::SPACE_DETECT_RULES as $rule) {
+            $key = $rule[0];
+            for ($i = 1, $n = count($rule); $i < $n; $i++) {
+                if (preg_match($rule[$i], $hay)) {
+                    return $key;
+                }
+            }
+        }
+
+        return '';
     }
 
     /**

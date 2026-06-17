@@ -314,7 +314,7 @@
         "ctaEyebrow": "Next project",
         "ctaTitle": "Reserve a studio conversation",
         "ctaLead": "Share your site, timeline, and ambitions — we respond with a clear path and indicative scope.",
-        "ctaSub": "",
+        "ctaSub": "Architecture · Interiors · Construction · Turnkey Delivery",
         "ctaBtnText": "Plan your space",
         "ctaBtnUrl": "contact.html",
         "whyEyebrow": "Why Archevo",
@@ -648,6 +648,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 02 Bedroom 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/02%20BEDROOM%201.jpg\" alt=\"02 Bedroom 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/02%20BEDROOM%201.jpg",
@@ -660,7 +661,13 @@
             "sortOrder": 1,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/02%20BEDROOM%201.jpg",
+                    "caption": "02 Bedroom 1"
+                }
+            ]
         },
         {
             "slug": "02-bedroom-2",
@@ -668,6 +675,7 @@
             "location": "Gujarat, India",
             "category": "architecture",
             "projectType": "architecture",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 02 Bedroom 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/02%20BEDROOM%202.jpg\" alt=\"02 Bedroom 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/02%20BEDROOM%202.jpg",
@@ -680,7 +688,13 @@
             "sortOrder": 2,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/02%20BEDROOM%202.jpg",
+                    "caption": "02 Bedroom 2"
+                }
+            ]
         },
         {
             "slug": "02-bedroom-3",
@@ -688,6 +702,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 02 Bedroom 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/02%20BEDROOM%203.jpg\" alt=\"02 Bedroom 3\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/02%20BEDROOM%203.jpg",
@@ -700,7 +715,13 @@
             "sortOrder": 3,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/02%20BEDROOM%203.jpg",
+                    "caption": "02 Bedroom 3"
+                }
+            ]
         },
         {
             "slug": "02-bedroom-4",
@@ -708,6 +729,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 02 Bedroom 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/02%20BEDROOM%204.jpg\" alt=\"02 Bedroom 4\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/02%20BEDROOM%204.jpg",
@@ -720,7 +742,13 @@
             "sortOrder": 4,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/02%20BEDROOM%204.jpg",
+                    "caption": "02 Bedroom 4"
+                }
+            ]
         },
         {
             "slug": "2",
@@ -728,6 +756,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/2.jpg\" alt=\"2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/2.jpg",
@@ -740,7 +769,13 @@
             "sortOrder": 5,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/2.jpg",
+                    "caption": "2"
+                }
+            ]
         },
         {
             "slug": "3",
@@ -748,6 +783,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/3.jpg\" alt=\"3\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/3.jpg",
@@ -760,7 +796,13 @@
             "sortOrder": 6,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/3.jpg",
+                    "caption": "3"
+                }
+            ]
         },
         {
             "slug": "4",
@@ -768,6 +810,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/4.jpg\" alt=\"4\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/4.jpg",
@@ -780,7 +823,13 @@
             "sortOrder": 7,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/4.jpg",
+                    "caption": "4"
+                }
+            ]
         },
         {
             "slug": "1",
@@ -788,6 +837,7 @@
             "location": "Gujarat, India",
             "category": "interior",
             "projectType": "interior",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1.",
             "bodyHtml": "",
             "heroImage": "uploads/1.jpg",
@@ -800,7 +850,8 @@
             "sortOrder": 15,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "085-jiteshbhai-kosamba-5-jpg",
@@ -808,6 +859,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 085 Jiteshbhai Kosamba 5.jpg.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/085-JITESHBHAI%20KOSAMBA-5.jpg.jpeg\" alt=\"Jiteshbhai Kosamba-5.jpg\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/085-JITESHBHAI%20KOSAMBA-5.jpg.jpeg",
@@ -820,7 +872,13 @@
             "sortOrder": 0,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/085-JITESHBHAI%20KOSAMBA-5.jpg.jpeg",
+                    "caption": "085 Jiteshbhai Kosamba 5.jpg"
+                }
+            ]
         },
         {
             "slug": "043-dharmeshbhai-3",
@@ -828,6 +886,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 043 Dharmeshbhai 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/043-DHARMESHBHAI-3.jpg\" alt=\"Dharmeshbhai\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/043-DHARMESHBHAI-3.jpg",
@@ -840,7 +899,13 @@
             "sortOrder": 8,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/043-DHARMESHBHAI-3.jpg",
+                    "caption": "043 Dharmeshbhai 3"
+                }
+            ]
         },
         {
             "slug": "054-kantilal-3d-5",
@@ -848,6 +913,7 @@
             "location": "Gujarat, India",
             "category": "architecture",
             "projectType": "architecture",
+            "spaceType": "3d",
             "summary": "Interior & architecture visual — 054 Kantilal 3d 5.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/054-KANTILAL-3D-5.jpg\" alt=\"Kantilal-3d\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/054-KANTILAL-3D-5.jpg",
@@ -860,7 +926,13 @@
             "sortOrder": 9,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/054-KANTILAL-3D-5.jpg",
+                    "caption": "054 Kantilal 3d 5"
+                }
+            ]
         },
         {
             "slug": "054-kantilal-3d-6",
@@ -868,6 +940,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "3d",
             "summary": "Interior & architecture visual — 054 Kantilal 3d 6.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/054-KANTILAL-3D-6.jpg\" alt=\"Kantilal-3d\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/054-KANTILAL-3D-6.jpg",
@@ -880,7 +953,13 @@
             "sortOrder": 10,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/054-KANTILAL-3D-6.jpg",
+                    "caption": "054 Kantilal 3d 6"
+                }
+            ]
         },
         {
             "slug": "058-prakashbhai-tank-3d-2",
@@ -888,6 +967,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "3d",
             "summary": "Interior & architecture visual — 058 Prakashbhai Tank 3d 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/058-PRAKASHBHAI%20TANK-3D-2.jpg\" alt=\"Prakashbhai Tank-3d\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/058-PRAKASHBHAI%20TANK-3D-2.jpg",
@@ -900,7 +980,13 @@
             "sortOrder": 11,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/058-PRAKASHBHAI%20TANK-3D-2.jpg",
+                    "caption": "058 Prakashbhai Tank 3d 2"
+                }
+            ]
         },
         {
             "slug": "066-upendrasinh-3d-3",
@@ -908,6 +994,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "3d",
             "summary": "Interior & architecture visual — 066 Upendrasinh 3d 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/066-UPENDRASINH-3D-3.jpg\" alt=\"Upendrasinh-3d\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/066-UPENDRASINH-3D-3.jpg",
@@ -920,7 +1007,13 @@
             "sortOrder": 12,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/066-UPENDRASINH-3D-3.jpg",
+                    "caption": "066 Upendrasinh 3d 3"
+                }
+            ]
         },
         {
             "slug": "747-1",
@@ -928,6 +1021,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 747 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/747-1.jpg\" alt=\"1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/747-1.jpg",
@@ -940,7 +1034,13 @@
             "sortOrder": 14,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/747-1.jpg",
+                    "caption": "747 1"
+                }
+            ]
         },
         {
             "slug": "985-3",
@@ -948,6 +1048,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 985 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/985-3.jpg\" alt=\"3\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/985-3.jpg",
@@ -960,7 +1061,13 @@
             "sortOrder": 15,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/985-3.jpg",
+                    "caption": "985 3"
+                }
+            ]
         },
         {
             "slug": "1002-6",
@@ -968,6 +1075,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1002 6.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1002-6.jpg\" alt=\"6\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1002-6.jpg",
@@ -980,7 +1088,13 @@
             "sortOrder": 16,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1002-6.jpg",
+                    "caption": "1002 6"
+                }
+            ]
         },
         {
             "slug": "1071-sanjaysinh-jadeja-4",
@@ -988,6 +1102,7 @@
             "location": "Gujarat, India",
             "category": "interior",
             "projectType": "interior",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1071 Sanjaysinh Jadeja 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1071-SANJAYSINH%20JADEJA_4.jpg\" alt=\"Sanjaysinh Jadeja\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1071-SANJAYSINH%20JADEJA_4.jpg",
@@ -1000,7 +1115,13 @@
             "sortOrder": 17,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1071-SANJAYSINH%20JADEJA_4.jpg",
+                    "caption": "1071 Sanjaysinh Jadeja 4"
+                }
+            ]
         },
         {
             "slug": "1090-maheshbhai-jadav-2",
@@ -1008,6 +1129,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1090 Maheshbhai Jadav 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1090-MAHESHBHAI%20JADAV-2.jpg\" alt=\"Maheshbhai Jadav\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1090-MAHESHBHAI%20JADAV-2.jpg",
@@ -1020,7 +1142,13 @@
             "sortOrder": 18,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1090-MAHESHBHAI%20JADAV-2.jpg",
+                    "caption": "1090 Maheshbhai Jadav 2"
+                }
+            ]
         },
         {
             "slug": "1128-floor-aunty-mandir",
@@ -1028,6 +1156,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "mandir",
             "summary": "Interior & architecture visual — 1128 Floor Aunty Mandir.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1128-FLOOR_AUNTY_MANDIR.jpg\" alt=\"Floor_aunty_mandir\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1128-FLOOR_AUNTY_MANDIR.jpg",
@@ -1040,7 +1169,13 @@
             "sortOrder": 19,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1128-FLOOR_AUNTY_MANDIR.jpg",
+                    "caption": "1128 Floor Aunty Mandir"
+                }
+            ]
         },
         {
             "slug": "1134-jiteshbhai-1",
@@ -1048,6 +1183,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1134 Jiteshbhai 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1134-JITESHBHAI-1.jpg\" alt=\"Jiteshbhai\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1134-JITESHBHAI-1.jpg",
@@ -1060,7 +1196,13 @@
             "sortOrder": 20,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1134-JITESHBHAI-1.jpg",
+                    "caption": "1134 Jiteshbhai 1"
+                }
+            ]
         },
         {
             "slug": "1138-jiteshbhai-chauhan-kharod-1",
@@ -1068,6 +1210,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1138 Jiteshbhai Chauhan (kharod) 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1138-JITESHBHAI%20CHAUHAN%20%28KHAROD%29-1.jpg\" alt=\"Jiteshbhai Chauhan (kharod)\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1138-JITESHBHAI%20CHAUHAN%20%28KHAROD%29-1.jpg",
@@ -1080,7 +1223,13 @@
             "sortOrder": 21,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1138-JITESHBHAI%20CHAUHAN%20%28KHAROD%29-1.jpg",
+                    "caption": "1138 Jiteshbhai Chauhan (kharod) 1"
+                }
+            ]
         },
         {
             "slug": "1159-visalbhai-rampariya-5",
@@ -1088,6 +1237,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1159 Visalbhai Rampariya 5.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg\" alt=\"Visalbhai Rampariya\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg",
@@ -1100,7 +1250,13 @@
             "sortOrder": 22,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg",
+                    "caption": "1159 Visalbhai Rampariya 5"
+                }
+            ]
         },
         {
             "slug": "1184-rajeshbhai-chothani-1",
@@ -1108,6 +1264,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1184 Rajeshbhai Chothani 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1184-RAJESHBHAI%20CHOTHANI-1.jpg\" alt=\"Rajeshbhai Chothani\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1184-RAJESHBHAI%20CHOTHANI-1.jpg",
@@ -1120,7 +1277,13 @@
             "sortOrder": 23,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1184-RAJESHBHAI%20CHOTHANI-1.jpg",
+                    "caption": "1184 Rajeshbhai Chothani 1"
+                }
+            ]
         },
         {
             "slug": "1186-yash-vegad-1",
@@ -1128,6 +1291,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1186 Yash Vegad 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1186-YASH%20VEGAD-1.jpg\" alt=\"Yash Vegad\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1186-YASH%20VEGAD-1.jpg",
@@ -1140,7 +1304,13 @@
             "sortOrder": 24,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1186-YASH%20VEGAD-1.jpg",
+                    "caption": "1186 Yash Vegad 1"
+                }
+            ]
         },
         {
             "slug": "1204-vinodbhai-vaghela-3",
@@ -1148,6 +1318,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1204 Vinodbhai Vaghela 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1204-VINODBHAI%20VAGHELA-3.jpg\" alt=\"Vinodbhai Vaghela\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1204-VINODBHAI%20VAGHELA-3.jpg",
@@ -1160,7 +1331,13 @@
             "sortOrder": 25,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1204-VINODBHAI%20VAGHELA-3.jpg",
+                    "caption": "1204 Vinodbhai Vaghela 3"
+                }
+            ]
         },
         {
             "slug": "1208-kantibhai-parmar-1",
@@ -1168,6 +1345,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1208 Kantibhai Parmar 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1208-KANTIBHAI%20PARMAR-1.jpg\" alt=\"Kantibhai Parmar\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1208-KANTIBHAI%20PARMAR-1.jpg",
@@ -1180,7 +1358,13 @@
             "sortOrder": 26,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1208-KANTIBHAI%20PARMAR-1.jpg",
+                    "caption": "1208 Kantibhai Parmar 1"
+                }
+            ]
         },
         {
             "slug": "1212-arvindbhai-parmar-back-2",
@@ -1188,6 +1372,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "back",
             "summary": "Interior & architecture visual — 1212 Arvindbhai Parmar Back 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1212-ARVINDBHAI%20PARMAR_BACK-2.jpg\" alt=\"Arvindbhai Parmar_back\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1212-ARVINDBHAI%20PARMAR_BACK-2.jpg",
@@ -1200,7 +1385,13 @@
             "sortOrder": 27,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1212-ARVINDBHAI%20PARMAR_BACK-2.jpg",
+                    "caption": "1212 Arvindbhai Parmar Back 2"
+                }
+            ]
         },
         {
             "slug": "1212-arvindbhai-parmar-front-2",
@@ -1208,6 +1399,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "front",
             "summary": "Interior & architecture visual — 1212 Arvindbhai Parmar Front 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1212-ARVINDBHAI%20PARMAR_FRONT-2.jpg\" alt=\"Arvindbhai Parmar_front\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1212-ARVINDBHAI%20PARMAR_FRONT-2.jpg",
@@ -1220,7 +1412,13 @@
             "sortOrder": 28,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1212-ARVINDBHAI%20PARMAR_FRONT-2.jpg",
+                    "caption": "1212 Arvindbhai Parmar Front 2"
+                }
+            ]
         },
         {
             "slug": "1213-sanjaysinh-jadeja-plot-54-2",
@@ -1228,6 +1426,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "plot",
             "summary": "Interior & architecture visual — 1213 Sanjaysinh Jadeja Plot 54 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1213-SANJAYSINH%20JADEJA_PLOT-54-2.jpg\" alt=\"Sanjaysinh Jadeja_plot\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1213-SANJAYSINH%20JADEJA_PLOT-54-2.jpg",
@@ -1240,7 +1439,13 @@
             "sortOrder": 29,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1213-SANJAYSINH%20JADEJA_PLOT-54-2.jpg",
+                    "caption": "1213 Sanjaysinh Jadeja Plot 54 2"
+                }
+            ]
         },
         {
             "slug": "1213-sanjaysinh-jadeja-plot-62-1",
@@ -1248,6 +1453,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "plot",
             "summary": "Interior & architecture visual — 1213 Sanjaysinh Jadeja Plot 62 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1213-SANJAYSINH%20JADEJA_PLOT-62-1.jpg\" alt=\"Sanjaysinh Jadeja_plot\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1213-SANJAYSINH%20JADEJA_PLOT-62-1.jpg",
@@ -1260,7 +1466,13 @@
             "sortOrder": 30,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1213-SANJAYSINH%20JADEJA_PLOT-62-1.jpg",
+                    "caption": "1213 Sanjaysinh Jadeja Plot 62 1"
+                }
+            ]
         },
         {
             "slug": "1213-sanjaysinh-jadeja-plot-62-2",
@@ -1268,6 +1480,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "plot",
             "summary": "Interior & architecture visual — 1213 Sanjaysinh Jadeja Plot 62 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1213-SANJAYSINH%20JADEJA_PLOT-62-2.jpg\" alt=\"Sanjaysinh Jadeja_plot\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1213-SANJAYSINH%20JADEJA_PLOT-62-2.jpg",
@@ -1280,7 +1493,13 @@
             "sortOrder": 31,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1213-SANJAYSINH%20JADEJA_PLOT-62-2.jpg",
+                    "caption": "1213 Sanjaysinh Jadeja Plot 62 2"
+                }
+            ]
         },
         {
             "slug": "1224-vinodbhai-vaghela-ghanteshwar-2",
@@ -1288,6 +1507,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1224 Vinodbhai Vaghela (ghanteshwar) 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1224-VINODBHAI%20VAGHELA%20%28GHANTESHWAR%29-2.jpg\" alt=\"Vinodbhai Vaghela (ghanteshwar)\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1224-VINODBHAI%20VAGHELA%20%28GHANTESHWAR%29-2.jpg",
@@ -1300,7 +1520,13 @@
             "sortOrder": 32,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1224-VINODBHAI%20VAGHELA%20%28GHANTESHWAR%29-2.jpg",
+                    "caption": "1224 Vinodbhai Vaghela (ghanteshwar) 2"
+                }
+            ]
         },
         {
             "slug": "1228-diyabedroom-3",
@@ -1308,6 +1534,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Diyabedroom 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-DIYABEDROOM_3.jpg\" alt=\"Diyabedroom\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-DIYABEDROOM_3.jpg",
@@ -1320,7 +1547,13 @@
             "sortOrder": 33,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-DIYABEDROOM_3.jpg",
+                    "caption": "1228 Diyabedroom 3"
+                }
+            ]
         },
         {
             "slug": "1228-diyabedroom-wordrob",
@@ -1328,6 +1561,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Diyabedroom Wordrob.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-DIYABEDROOM_WORDROB.jpg\" alt=\"Diyabedroom_wordrob\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-DIYABEDROOM_WORDROB.jpg",
@@ -1340,7 +1574,13 @@
             "sortOrder": 34,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-DIYABEDROOM_WORDROB.jpg",
+                    "caption": "1228 Diyabedroom Wordrob"
+                }
+            ]
         },
         {
             "slug": "1228-foram-bed-room-1",
@@ -1348,6 +1588,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Foram Bed Room 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-FORAM_BED_ROOM-1.jpg\" alt=\"Foram_bed_room\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-FORAM_BED_ROOM-1.jpg",
@@ -1360,7 +1601,13 @@
             "sortOrder": 35,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-FORAM_BED_ROOM-1.jpg",
+                    "caption": "1228 Foram Bed Room 1"
+                }
+            ]
         },
         {
             "slug": "1228-foram-bed-room-2",
@@ -1368,6 +1615,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Foram Bed Room 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-FORAM_BED_ROOM-2.jpg\" alt=\"Foram_bed_room\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-FORAM_BED_ROOM-2.jpg",
@@ -1380,7 +1628,13 @@
             "sortOrder": 36,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-FORAM_BED_ROOM-2.jpg",
+                    "caption": "1228 Foram Bed Room 2"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-bed-room-1",
@@ -1388,6 +1642,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Bed Room 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-HARESHBHAI_BED_ROOM-1.jpg\" alt=\"Hareshbhai_bed_room\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-HARESHBHAI_BED_ROOM-1.jpg",
@@ -1400,7 +1655,13 @@
             "sortOrder": 37,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-HARESHBHAI_BED_ROOM-1.jpg",
+                    "caption": "1228 Hareshbhai Bed Room 1"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-bed-room-2",
@@ -1408,6 +1669,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Bed Room 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-HARESHBHAI_BED_ROOM-2.jpg\" alt=\"Hareshbhai_bed_room\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-HARESHBHAI_BED_ROOM-2.jpg",
@@ -1420,7 +1682,13 @@
             "sortOrder": 38,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-HARESHBHAI_BED_ROOM-2.jpg",
+                    "caption": "1228 Hareshbhai Bed Room 2"
+                }
+            ]
         },
         {
             "slug": "1228-mandir-2",
@@ -1428,6 +1696,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "mandir",
             "summary": "Interior & architecture visual — 1228 Mandir 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-MANDIR-2.jpg\" alt=\"Mandir\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-MANDIR-2.jpg",
@@ -1440,7 +1709,13 @@
             "sortOrder": 39,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-MANDIR-2.jpg",
+                    "caption": "1228 Mandir 2"
+                }
+            ]
         },
         {
             "slug": "1228-paryul-bed-room-1",
@@ -1448,6 +1723,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Paryul Bed Room 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-PARYUL_BED_ROOM-1.jpg\" alt=\"Paryul_bed_room\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-PARYUL_BED_ROOM-1.jpg",
@@ -1460,7 +1736,13 @@
             "sortOrder": 40,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-PARYUL_BED_ROOM-1.jpg",
+                    "caption": "1228 Paryul Bed Room 1"
+                }
+            ]
         },
         {
             "slug": "1228-paryul-bed-room-2",
@@ -1468,6 +1750,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — 1228 Paryul Bed Room 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-PARYUL_BED_ROOM-2.jpg\" alt=\"Paryul_bed_room\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-PARYUL_BED_ROOM-2.jpg",
@@ -1480,7 +1763,13 @@
             "sortOrder": 41,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-PARYUL_BED_ROOM-2.jpg",
+                    "caption": "1228 Paryul Bed Room 2"
+                }
+            ]
         },
         {
             "slug": "1228-paryul-front-view",
@@ -1488,6 +1777,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "front",
             "summary": "Interior & architecture visual — 1228 Paryul Front View.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228-PARYUL_FRONT_VIEW.jpg\" alt=\"Paryul_front_view\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228-PARYUL_FRONT_VIEW.jpg",
@@ -1500,7 +1790,13 @@
             "sortOrder": 42,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228-PARYUL_FRONT_VIEW.jpg",
+                    "caption": "1228 Paryul Front View"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-1",
@@ -1508,6 +1804,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_1.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_1.jpg",
@@ -1520,7 +1817,13 @@
             "sortOrder": 43,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_1.jpg",
+                    "caption": "1228 Hareshbhai Living 1"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-2",
@@ -1528,6 +1831,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_2.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_2.jpg",
@@ -1540,7 +1844,13 @@
             "sortOrder": 44,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_2.jpg",
+                    "caption": "1228 Hareshbhai Living 2"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-3",
@@ -1548,6 +1858,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_3.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_3.jpg",
@@ -1560,7 +1871,13 @@
             "sortOrder": 45,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_3.jpg",
+                    "caption": "1228 Hareshbhai Living 3"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-4",
@@ -1568,6 +1885,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_4.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_4.jpg",
@@ -1580,7 +1898,13 @@
             "sortOrder": 46,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_4.jpg",
+                    "caption": "1228 Hareshbhai Living 4"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-5",
@@ -1588,6 +1912,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 5.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_5.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_5.jpg",
@@ -1600,7 +1925,13 @@
             "sortOrder": 47,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_5.jpg",
+                    "caption": "1228 Hareshbhai Living 5"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-6",
@@ -1608,6 +1939,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 6.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_6.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_6.jpg",
@@ -1620,7 +1952,13 @@
             "sortOrder": 48,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_6.jpg",
+                    "caption": "1228 Hareshbhai Living 6"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-7",
@@ -1628,6 +1966,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 7.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_7.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_7.jpg",
@@ -1640,7 +1979,13 @@
             "sortOrder": 49,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_7.jpg",
+                    "caption": "1228 Hareshbhai Living 7"
+                }
+            ]
         },
         {
             "slug": "1228-hareshbhai-living-8",
@@ -1648,6 +1993,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — 1228 Hareshbhai Living 8.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1228_HARESHBHAI_LIVING_8.jpg\" alt=\"Hareshbhai_living\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1228_HARESHBHAI_LIVING_8.jpg",
@@ -1660,7 +2006,13 @@
             "sortOrder": 50,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1228_HARESHBHAI_LIVING_8.jpg",
+                    "caption": "1228 Hareshbhai Living 8"
+                }
+            ]
         },
         {
             "slug": "1450-manojbhai-4",
@@ -1668,6 +2020,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1450 Manojbhai 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1450-MANOJBHAI-4.jpg\" alt=\"Manojbhai\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1450-MANOJBHAI-4.jpg",
@@ -1680,7 +2033,13 @@
             "sortOrder": 51,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1450-MANOJBHAI-4.jpg",
+                    "caption": "1450 Manojbhai 4"
+                }
+            ]
         },
         {
             "slug": "1456-mansukhbhai-sakariya-1",
@@ -1688,6 +2047,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1456 Mansukhbhai Sakariya 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1456-MANSUKHBHAI%20SAKARIYA-1.jpg\" alt=\"Mansukhbhai Sakariya\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1456-MANSUKHBHAI%20SAKARIYA-1.jpg",
@@ -1700,7 +2060,13 @@
             "sortOrder": 52,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1456-MANSUKHBHAI%20SAKARIYA-1.jpg",
+                    "caption": "1456 Mansukhbhai Sakariya 1"
+                }
+            ]
         },
         {
             "slug": "1466-maheshbhai-rathod-1",
@@ -1708,6 +2074,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1466 Maheshbhai Rathod 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1466-MAHESHBHAI%20RATHOD-1.jpg\" alt=\"Maheshbhai Rathod\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1466-MAHESHBHAI%20RATHOD-1.jpg",
@@ -1720,7 +2087,13 @@
             "sortOrder": 53,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1466-MAHESHBHAI%20RATHOD-1.jpg",
+                    "caption": "1466 Maheshbhai Rathod 1"
+                }
+            ]
         },
         {
             "slug": "1466-maheshbhai-rathod-4",
@@ -1728,6 +2101,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1466 Maheshbhai Rathod 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1466-MAHESHBHAI%20RATHOD-4.jpg\" alt=\"Maheshbhai Rathod\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1466-MAHESHBHAI%20RATHOD-4.jpg",
@@ -1740,7 +2114,13 @@
             "sortOrder": 54,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1466-MAHESHBHAI%20RATHOD-4.jpg",
+                    "caption": "1466 Maheshbhai Rathod 4"
+                }
+            ]
         },
         {
             "slug": "1474-sanjaysinh-jadeja-20-11-2025-7",
@@ -1748,6 +2128,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1474 Sanjaysinh Jadeja (20 11 2025) 7.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1474-SANJAYSINH%20JADEJA%20%2820-11-2025%29-7.jpg\" alt=\"Sanjaysinh Jadeja (20-11-2025)\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1474-SANJAYSINH%20JADEJA%20%2820-11-2025%29-7.jpg",
@@ -1760,7 +2141,13 @@
             "sortOrder": 55,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1474-SANJAYSINH%20JADEJA%20%2820-11-2025%29-7.jpg",
+                    "caption": "1474 Sanjaysinh Jadeja (20 11 2025) 7"
+                }
+            ]
         },
         {
             "slug": "1489-pareshbhai-ladumor-3",
@@ -1768,6 +2155,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1489 Pareshbhai Ladumor 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1489-PARESHBHAI%20LADUMOR-3.jpg\" alt=\"Pareshbhai Ladumor\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1489-PARESHBHAI%20LADUMOR-3.jpg",
@@ -1780,7 +2168,13 @@
             "sortOrder": 56,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1489-PARESHBHAI%20LADUMOR-3.jpg",
+                    "caption": "1489 Pareshbhai Ladumor 3"
+                }
+            ]
         },
         {
             "slug": "1489-pareshbhai-ladumor-3-er",
@@ -1788,6 +2182,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1489 Pareshbhai Ladumor 3 Er.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1489-PARESHBHAI%20LADUMOR-3_ER.jpg\" alt=\"Pareshbhai Ladumor-3_er\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1489-PARESHBHAI%20LADUMOR-3_ER.jpg",
@@ -1800,7 +2195,13 @@
             "sortOrder": 57,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1489-PARESHBHAI%20LADUMOR-3_ER.jpg",
+                    "caption": "1489 Pareshbhai Ladumor 3 Er"
+                }
+            ]
         },
         {
             "slug": "1515-gauravbhai-1",
@@ -1808,6 +2209,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1515 Gauravbhai 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1515-GAURAVBHAI-1.jpg\" alt=\"Gauravbhai\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1515-GAURAVBHAI-1.jpg",
@@ -1820,7 +2222,13 @@
             "sortOrder": 58,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1515-GAURAVBHAI-1.jpg",
+                    "caption": "1515 Gauravbhai 1"
+                }
+            ]
         },
         {
             "slug": "1515-gauravbhai-1-er-jpg",
@@ -1828,6 +2236,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1515 Gauravbhai 1 Er.jpg.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1515-GAURAVBHAI-1_ER.jpg.jpeg\" alt=\"Gauravbhai-1_er.jpg\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1515-GAURAVBHAI-1_ER.jpg.jpeg",
@@ -1840,7 +2249,13 @@
             "sortOrder": 59,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1515-GAURAVBHAI-1_ER.jpg.jpeg",
+                    "caption": "1515 Gauravbhai 1 Er.jpg"
+                }
+            ]
         },
         {
             "slug": "1523-harshitbhai-5-er-jpg",
@@ -1848,6 +2263,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1523 Harshitbhai 5 Er.jpg.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1523-HARSHITBHAI-5_ER.jpg.jpeg\" alt=\"Harshitbhai-5_er.jpg\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1523-HARSHITBHAI-5_ER.jpg.jpeg",
@@ -1860,7 +2276,13 @@
             "sortOrder": 60,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1523-HARSHITBHAI-5_ER.jpg.jpeg",
+                    "caption": "1523 Harshitbhai 5 Er.jpg"
+                }
+            ]
         },
         {
             "slug": "1551-kishorbhai-chotaliya-2-er",
@@ -1868,6 +2290,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 1551 Kishorbhai Chotaliya 2 Er.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/1551-KISHORBHAI%20CHOTALIYA-2_ER.jpg\" alt=\"Kishorbhai Chotaliya-2_er\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/1551-KISHORBHAI%20CHOTALIYA-2_ER.jpg",
@@ -1880,7 +2303,13 @@
             "sortOrder": 61,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/1551-KISHORBHAI%20CHOTALIYA-2_ER.jpg",
+                    "caption": "1551 Kishorbhai Chotaliya 2 Er"
+                }
+            ]
         },
         {
             "slug": "2005-naimishbhai-rupareliya-2",
@@ -1888,6 +2317,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 2005 Naimishbhai Rupareliya 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/2005-NAIMISHBHAI%20RUPARELIYA-2.jpg\" alt=\"Naimishbhai Rupareliya\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/2005-NAIMISHBHAI%20RUPARELIYA-2.jpg",
@@ -1900,7 +2330,13 @@
             "sortOrder": 62,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/2005-NAIMISHBHAI%20RUPARELIYA-2.jpg",
+                    "caption": "2005 Naimishbhai Rupareliya 2"
+                }
+            ]
         },
         {
             "slug": "2005-naimishbhai-rupareliya-6",
@@ -1908,6 +2344,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 2005 Naimishbhai Rupareliya 6.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/2005-NAIMISHBHAI%20RUPARELIYA-6.jpg\" alt=\"Naimishbhai Rupareliya\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/2005-NAIMISHBHAI%20RUPARELIYA-6.jpg",
@@ -1920,7 +2357,13 @@
             "sortOrder": 63,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/2005-NAIMISHBHAI%20RUPARELIYA-6.jpg",
+                    "caption": "2005 Naimishbhai Rupareliya 6"
+                }
+            ]
         },
         {
             "slug": "2013-rajbha-parmar-3",
@@ -1928,6 +2371,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 2013 Rajbha Parmar 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/2013-RAJBHA%20PARMAR-3.jpg\" alt=\"Rajbha Parmar\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/2013-RAJBHA%20PARMAR-3.jpg",
@@ -1940,7 +2384,13 @@
             "sortOrder": 64,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/2013-RAJBHA%20PARMAR-3.jpg",
+                    "caption": "2013 Rajbha Parmar 3"
+                }
+            ]
         },
         {
             "slug": "2015-ashishbhai-mehta-1",
@@ -1948,6 +2398,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — 2015 Ashishbhai Mehta 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/2015-ASHISHBHAI%20MEHTA-1.jpg\" alt=\"Ashishbhai Mehta\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/2015-ASHISHBHAI%20MEHTA-1.jpg",
@@ -1960,7 +2411,13 @@
             "sortOrder": 65,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/2015-ASHISHBHAI%20MEHTA-1.jpg",
+                    "caption": "2015 Ashishbhai Mehta 1"
+                }
+            ]
         },
         {
             "slug": "camera-01-1",
@@ -1968,6 +2425,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Camera 01 (1).",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/camera%2001%20%281%29.jpg\" alt=\"Camera 01 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/camera%2001%20%281%29.jpg",
@@ -1980,7 +2438,13 @@
             "sortOrder": 66,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/camera%2001%20%281%29.jpg",
+                    "caption": "Camera 01 (1)"
+                }
+            ]
         },
         {
             "slug": "camera-01",
@@ -1988,6 +2452,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Camera 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/camera%2001.jpg\" alt=\"Camera 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/camera%2001.jpg",
@@ -2000,7 +2465,13 @@
             "sortOrder": 67,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/camera%2001.jpg",
+                    "caption": "Camera 01"
+                }
+            ]
         },
         {
             "slug": "devanshi-bedroom-1",
@@ -2008,6 +2479,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Devanshi Bedroom 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/DEVANSHI_BEDROOM_1.jpg\" alt=\"Devanshi Bedroom 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/DEVANSHI_BEDROOM_1.jpg",
@@ -2020,7 +2492,13 @@
             "sortOrder": 68,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/DEVANSHI_BEDROOM_1.jpg",
+                    "caption": "Devanshi Bedroom 1"
+                }
+            ]
         },
         {
             "slug": "devanshi-bedroom-2",
@@ -2028,6 +2506,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Devanshi Bedroom 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/DEVANSHI_BEDROOM_2.jpg\" alt=\"Devanshi Bedroom 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/DEVANSHI_BEDROOM_2.jpg",
@@ -2040,7 +2519,13 @@
             "sortOrder": 69,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/DEVANSHI_BEDROOM_2.jpg",
+                    "caption": "Devanshi Bedroom 2"
+                }
+            ]
         },
         {
             "slug": "dining-01",
@@ -2048,6 +2533,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "dining",
             "summary": "Interior & architecture visual — Dining 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/DINING%2001.jpg\" alt=\"Dining 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/DINING%2001.jpg",
@@ -2060,7 +2546,13 @@
             "sortOrder": 70,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/DINING%2001.jpg",
+                    "caption": "Dining 01"
+                }
+            ]
         },
         {
             "slug": "entrance-1",
@@ -2068,6 +2560,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Entrance 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/ENTRANCE_1.jpg\" alt=\"Entrance 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/ENTRANCE_1.jpg",
@@ -2080,7 +2573,13 @@
             "sortOrder": 71,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/ENTRANCE_1.jpg",
+                    "caption": "Entrance 1"
+                }
+            ]
         },
         {
             "slug": "entry",
@@ -2088,6 +2587,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "foyer",
             "summary": "Interior & architecture visual — Entry.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/ENTRY.jpg\" alt=\"Entry\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/ENTRY.jpg",
@@ -2100,7 +2600,13 @@
             "sortOrder": 72,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/ENTRY.jpg",
+                    "caption": "Entry"
+                }
+            ]
         },
         {
             "slug": "finnle-editing-rajnikbhai",
@@ -2108,6 +2614,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Finnle Editing Rajnikbhai.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/Finnle%20Editing%20Rajnikbhai.jpg\" alt=\"Finnle Editing Rajnikbhai\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/Finnle%20Editing%20Rajnikbhai.jpg",
@@ -2120,7 +2627,13 @@
             "sortOrder": 73,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/Finnle%20Editing%20Rajnikbhai.jpg",
+                    "caption": "Finnle Editing Rajnikbhai"
+                }
+            ]
         },
         {
             "slug": "forma-1",
@@ -2128,6 +2641,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Forma 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/FORMA_1.jpg\" alt=\"Forma 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/FORMA_1.jpg",
@@ -2140,7 +2654,13 @@
             "sortOrder": 74,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/FORMA_1.jpg",
+                    "caption": "Forma 1"
+                }
+            ]
         },
         {
             "slug": "forma-2",
@@ -2148,6 +2668,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Forma 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/FORMA_2.jpg\" alt=\"Forma 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/FORMA_2.jpg",
@@ -2160,7 +2681,13 @@
             "sortOrder": 75,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/FORMA_2.jpg",
+                    "caption": "Forma 2"
+                }
+            ]
         },
         {
             "slug": "gf-bedroom-01",
@@ -2168,6 +2695,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Gf Bedroom 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/GF%20BEDROOM%2001.jpg\" alt=\"Gf Bedroom 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/GF%20BEDROOM%2001.jpg",
@@ -2180,7 +2708,13 @@
             "sortOrder": 76,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/GF%20BEDROOM%2001.jpg",
+                    "caption": "Gf Bedroom 01"
+                }
+            ]
         },
         {
             "slug": "gf-bedroom-02",
@@ -2188,6 +2722,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Gf Bedroom 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/GF%20BEDROOM%2002.jpg\" alt=\"Gf Bedroom 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/GF%20BEDROOM%2002.jpg",
@@ -2200,7 +2735,13 @@
             "sortOrder": 77,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/GF%20BEDROOM%2002.jpg",
+                    "caption": "Gf Bedroom 02"
+                }
+            ]
         },
         {
             "slug": "gf-bedroom-03",
@@ -2208,6 +2749,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Gf Bedroom 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/GF%20BEDROOM%2003.jpg\" alt=\"Gf Bedroom 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/GF%20BEDROOM%2003.jpg",
@@ -2220,7 +2762,13 @@
             "sortOrder": 78,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/GF%20BEDROOM%2003.jpg",
+                    "caption": "Gf Bedroom 03"
+                }
+            ]
         },
         {
             "slug": "gf-bedroom-04",
@@ -2228,6 +2776,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Gf Bedroom 04.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/GF%20BEDROOM%2004.jpg\" alt=\"Gf Bedroom 04\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/GF%20BEDROOM%2004.jpg",
@@ -2240,7 +2789,13 @@
             "sortOrder": 79,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/GF%20BEDROOM%2004.jpg",
+                    "caption": "Gf Bedroom 04"
+                }
+            ]
         },
         {
             "slug": "girishbhai",
@@ -2248,6 +2803,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Girishbhai.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/girishbhai.jpg\" alt=\"Girishbhai\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/girishbhai.jpg",
@@ -2260,7 +2816,13 @@
             "sortOrder": 80,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/girishbhai.jpg",
+                    "caption": "Girishbhai"
+                }
+            ]
         },
         {
             "slug": "hareshbhai-bed-room-1",
@@ -2268,6 +2830,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Hareshbhai Bed Room 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/HARESHBHAI_BED_ROOM_1.jpg\" alt=\"Hareshbhai Bed Room 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/HARESHBHAI_BED_ROOM_1.jpg",
@@ -2280,7 +2843,13 @@
             "sortOrder": 81,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/HARESHBHAI_BED_ROOM_1.jpg",
+                    "caption": "Hareshbhai Bed Room 1"
+                }
+            ]
         },
         {
             "slug": "hareshbhai-bed-room-2",
@@ -2288,6 +2857,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Hareshbhai Bed Room 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/HARESHBHAI_BED_ROOM_2.jpg\" alt=\"Hareshbhai Bed Room 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/HARESHBHAI_BED_ROOM_2.jpg",
@@ -2300,7 +2870,13 @@
             "sortOrder": 82,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/HARESHBHAI_BED_ROOM_2.jpg",
+                    "caption": "Hareshbhai Bed Room 2"
+                }
+            ]
         },
         {
             "slug": "ip-002-01-01",
@@ -2308,6 +2884,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 01 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-01_01.jpg\" alt=\"Ip 002 01 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-01_01.jpg",
@@ -2320,7 +2897,13 @@
             "sortOrder": 83,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-01_01.jpg",
+                    "caption": "Ip 002 01 01"
+                }
+            ]
         },
         {
             "slug": "ip-002-01-02",
@@ -2328,6 +2911,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 01 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-01_02.jpg\" alt=\"Ip 002 01 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-01_02.jpg",
@@ -2340,7 +2924,13 @@
             "sortOrder": 84,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-01_02.jpg",
+                    "caption": "Ip 002 01 02"
+                }
+            ]
         },
         {
             "slug": "ip-002-01-03",
@@ -2348,6 +2938,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 01 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-01_03.jpg\" alt=\"Ip 002 01 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-01_03.jpg",
@@ -2360,7 +2951,13 @@
             "sortOrder": 85,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-01_03.jpg",
+                    "caption": "Ip 002 01 03"
+                }
+            ]
         },
         {
             "slug": "ip-002-01-04",
@@ -2368,6 +2965,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 01 04.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-01_04.jpg\" alt=\"Ip 002 01 04\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-01_04.jpg",
@@ -2380,7 +2978,13 @@
             "sortOrder": 86,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-01_04.jpg",
+                    "caption": "Ip 002 01 04"
+                }
+            ]
         },
         {
             "slug": "ip-002-01-05",
@@ -2388,6 +2992,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 01 05.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-01_05.jpg\" alt=\"Ip 002 01 05\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-01_05.jpg",
@@ -2400,7 +3005,13 @@
             "sortOrder": 87,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-01_05.jpg",
+                    "caption": "Ip 002 01 05"
+                }
+            ]
         },
         {
             "slug": "ip-002-01-06",
@@ -2408,6 +3019,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 01 06.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-01_06.jpg\" alt=\"Ip 002 01 06\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-01_06.jpg",
@@ -2420,7 +3032,13 @@
             "sortOrder": 88,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-01_06.jpg",
+                    "caption": "Ip 002 01 06"
+                }
+            ]
         },
         {
             "slug": "ip-002-02-01",
@@ -2428,6 +3046,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 02 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-02-01.jpg\" alt=\"Ip 002 02 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-02-01.jpg",
@@ -2440,7 +3059,13 @@
             "sortOrder": 89,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-02-01.jpg",
+                    "caption": "Ip 002 02 01"
+                }
+            ]
         },
         {
             "slug": "ip-002-02-02",
@@ -2448,6 +3073,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 02 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-02-02.jpg\" alt=\"Ip 002 02 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-02-02.jpg",
@@ -2460,7 +3086,13 @@
             "sortOrder": 90,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-02-02.jpg",
+                    "caption": "Ip 002 02 02"
+                }
+            ]
         },
         {
             "slug": "ip-002-02-03",
@@ -2468,6 +3100,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 02 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-02-03.jpg\" alt=\"Ip 002 02 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-02-03.jpg",
@@ -2480,7 +3113,13 @@
             "sortOrder": 91,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-02-03.jpg",
+                    "caption": "Ip 002 02 03"
+                }
+            ]
         },
         {
             "slug": "ip-002-02-04",
@@ -2488,6 +3127,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 02 04.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-02-04.jpg\" alt=\"Ip 002 02 04\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-02-04.jpg",
@@ -2500,7 +3140,13 @@
             "sortOrder": 92,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-02-04.jpg",
+                    "caption": "Ip 002 02 04"
+                }
+            ]
         },
         {
             "slug": "ip-002-03-01",
@@ -2508,6 +3154,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 03 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-03-01.jpg\" alt=\"Ip 002 03 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-03-01.jpg",
@@ -2520,7 +3167,13 @@
             "sortOrder": 93,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-03-01.jpg",
+                    "caption": "Ip 002 03 01"
+                }
+            ]
         },
         {
             "slug": "ip-002-03-02",
@@ -2528,6 +3181,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 03 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-03-02.jpg\" alt=\"Ip 002 03 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-03-02.jpg",
@@ -2540,7 +3194,13 @@
             "sortOrder": 94,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-03-02.jpg",
+                    "caption": "Ip 002 03 02"
+                }
+            ]
         },
         {
             "slug": "ip-002-03-03",
@@ -2548,6 +3208,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 03 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-03-03.jpg\" alt=\"Ip 002 03 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-03-03.jpg",
@@ -2560,7 +3221,13 @@
             "sortOrder": 95,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-03-03.jpg",
+                    "caption": "Ip 002 03 03"
+                }
+            ]
         },
         {
             "slug": "ip-002-05-01",
@@ -2568,6 +3235,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 05 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-05-01.jpg\" alt=\"Ip 002 05 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-05-01.jpg",
@@ -2580,7 +3248,13 @@
             "sortOrder": 96,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-05-01.jpg",
+                    "caption": "Ip 002 05 01"
+                }
+            ]
         },
         {
             "slug": "ip-002-05-02",
@@ -2588,6 +3262,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 002 05 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-002-05-02.jpg\" alt=\"Ip 002 05 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-002-05-02.jpg",
@@ -2600,7 +3275,13 @@
             "sortOrder": 97,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-002-05-02.jpg",
+                    "caption": "Ip 002 05 02"
+                }
+            ]
         },
         {
             "slug": "ip-005-sidharth-siyani-1",
@@ -2608,6 +3289,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 005 Sidharth Siyani 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-005-SIDHARTH%20SIYANI-1.jpg\" alt=\"Ip 005 Sidharth Siyani 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-005-SIDHARTH%20SIYANI-1.jpg",
@@ -2620,7 +3302,13 @@
             "sortOrder": 98,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-005-SIDHARTH%20SIYANI-1.jpg",
+                    "caption": "Ip 005 Sidharth Siyani 1"
+                }
+            ]
         },
         {
             "slug": "ip-005-sidharth-siyani-2",
@@ -2628,6 +3316,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 005 Sidharth Siyani 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-005-SIDHARTH%20SIYANI-2.jpg\" alt=\"Ip 005 Sidharth Siyani 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-005-SIDHARTH%20SIYANI-2.jpg",
@@ -2640,7 +3329,13 @@
             "sortOrder": 99,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-005-SIDHARTH%20SIYANI-2.jpg",
+                    "caption": "Ip 005 Sidharth Siyani 2"
+                }
+            ]
         },
         {
             "slug": "ip-005-sidharth-siyani-3",
@@ -2648,6 +3343,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 005 Sidharth Siyani 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-005-SIDHARTH%20SIYANI-3.jpg\" alt=\"Ip 005 Sidharth Siyani 3\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-005-SIDHARTH%20SIYANI-3.jpg",
@@ -2660,7 +3356,13 @@
             "sortOrder": 100,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-005-SIDHARTH%20SIYANI-3.jpg",
+                    "caption": "Ip 005 Sidharth Siyani 3"
+                }
+            ]
         },
         {
             "slug": "ip-005-sidharth-siyani-4",
@@ -2668,6 +3370,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Ip 005 Sidharth Siyani 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/IP-005-SIDHARTH%20SIYANI-4.jpg\" alt=\"Ip 005 Sidharth Siyani 4\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/IP-005-SIDHARTH%20SIYANI-4.jpg",
@@ -2680,7 +3383,13 @@
             "sortOrder": 101,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/IP-005-SIDHARTH%20SIYANI-4.jpg",
+                    "caption": "Ip 005 Sidharth Siyani 4"
+                }
+            ]
         },
         {
             "slug": "kitchen-01",
@@ -2688,6 +3397,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "kitchen",
             "summary": "Interior & architecture visual — Kitchen 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/KITCHEN%2001.jpg\" alt=\"Kitchen 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/KITCHEN%2001.jpg",
@@ -2700,7 +3410,13 @@
             "sortOrder": 102,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/KITCHEN%2001.jpg",
+                    "caption": "Kitchen 01"
+                }
+            ]
         },
         {
             "slug": "kitchen-02",
@@ -2708,6 +3424,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "kitchen",
             "summary": "Interior & architecture visual — Kitchen 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/KITCHEN%2002.jpg\" alt=\"Kitchen 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/KITCHEN%2002.jpg",
@@ -2720,7 +3437,13 @@
             "sortOrder": 103,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/KITCHEN%2002.jpg",
+                    "caption": "Kitchen 02"
+                }
+            ]
         },
         {
             "slug": "kitchen-03",
@@ -2728,6 +3451,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "kitchen",
             "summary": "Interior & architecture visual — Kitchen 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/KITCHEN%2003.jpg\" alt=\"Kitchen 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/KITCHEN%2003.jpg",
@@ -2740,7 +3464,13 @@
             "sortOrder": 104,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/KITCHEN%2003.jpg",
+                    "caption": "Kitchen 03"
+                }
+            ]
         },
         {
             "slug": "living-01",
@@ -2748,6 +3478,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING%2001.jpg\" alt=\"Living 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING%2001.jpg",
@@ -2760,7 +3491,13 @@
             "sortOrder": 105,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING%2001.jpg",
+                    "caption": "Living 01"
+                }
+            ]
         },
         {
             "slug": "living-02",
@@ -2768,6 +3505,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING%2002.jpg\" alt=\"Living 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING%2002.jpg",
@@ -2780,7 +3518,13 @@
             "sortOrder": 106,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING%2002.jpg",
+                    "caption": "Living 02"
+                }
+            ]
         },
         {
             "slug": "living-03",
@@ -2788,6 +3532,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING%2003.jpg\" alt=\"Living 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING%2003.jpg",
@@ -2800,7 +3545,13 @@
             "sortOrder": 107,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING%2003.jpg",
+                    "caption": "Living 03"
+                }
+            ]
         },
         {
             "slug": "living-04",
@@ -2808,6 +3559,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living 04.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING%2004.jpg\" alt=\"Living 04\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING%2004.jpg",
@@ -2820,7 +3572,13 @@
             "sortOrder": 108,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING%2004.jpg",
+                    "caption": "Living 04"
+                }
+            ]
         },
         {
             "slug": "living-05",
@@ -2828,6 +3586,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living 05.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING%2005.jpg\" alt=\"Living 05\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING%2005.jpg",
@@ -2840,7 +3599,13 @@
             "sortOrder": 109,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING%2005.jpg",
+                    "caption": "Living 05"
+                }
+            ]
         },
         {
             "slug": "living-room-1-1",
@@ -2848,6 +3613,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 1 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_1-1.jpg\" alt=\"Living Room 1 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_1-1.jpg",
@@ -2860,7 +3626,13 @@
             "sortOrder": 110,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_1-1.jpg",
+                    "caption": "Living Room 1 1"
+                }
+            ]
         },
         {
             "slug": "living-room-1",
@@ -2868,6 +3640,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_1.jpg\" alt=\"Living Room 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_1.jpg",
@@ -2880,7 +3653,13 @@
             "sortOrder": 111,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_1.jpg",
+                    "caption": "Living Room 1"
+                }
+            ]
         },
         {
             "slug": "living-room-2-1",
@@ -2888,6 +3667,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 2 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_2-1.jpg\" alt=\"Living Room 2 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_2-1.jpg",
@@ -2900,7 +3680,13 @@
             "sortOrder": 112,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_2-1.jpg",
+                    "caption": "Living Room 2 1"
+                }
+            ]
         },
         {
             "slug": "living-room-2",
@@ -2908,6 +3694,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_2.jpg\" alt=\"Living Room 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_2.jpg",
@@ -2920,7 +3707,13 @@
             "sortOrder": 113,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_2.jpg",
+                    "caption": "Living Room 2"
+                }
+            ]
         },
         {
             "slug": "living-room-3-1",
@@ -2928,6 +3721,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 3 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_3-1.jpg\" alt=\"Living Room 3 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_3-1.jpg",
@@ -2940,7 +3734,13 @@
             "sortOrder": 114,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_3-1.jpg",
+                    "caption": "Living Room 3 1"
+                }
+            ]
         },
         {
             "slug": "living-room-3",
@@ -2948,6 +3748,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 3.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_3.jpg\" alt=\"Living Room 3\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_3.jpg",
@@ -2960,7 +3761,13 @@
             "sortOrder": 115,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_3.jpg",
+                    "caption": "Living Room 3"
+                }
+            ]
         },
         {
             "slug": "living-room-4-1",
@@ -2968,6 +3775,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 4 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_4-1.jpg\" alt=\"Living Room 4 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_4-1.jpg",
@@ -2980,7 +3788,13 @@
             "sortOrder": 116,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_4-1.jpg",
+                    "caption": "Living Room 4 1"
+                }
+            ]
         },
         {
             "slug": "living-room-4",
@@ -2988,6 +3802,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 4.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_4.jpg\" alt=\"Living Room 4\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_4.jpg",
@@ -3000,7 +3815,13 @@
             "sortOrder": 117,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_4.jpg",
+                    "caption": "Living Room 4"
+                }
+            ]
         },
         {
             "slug": "living-room-5-1",
@@ -3008,6 +3829,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 5 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_5-1.jpg\" alt=\"Living Room 5 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_5-1.jpg",
@@ -3020,7 +3842,13 @@
             "sortOrder": 118,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_5-1.jpg",
+                    "caption": "Living Room 5 1"
+                }
+            ]
         },
         {
             "slug": "living-room-5",
@@ -3028,6 +3856,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 5.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_5.jpg\" alt=\"Living Room 5\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_5.jpg",
@@ -3040,7 +3869,13 @@
             "sortOrder": 119,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_5.jpg",
+                    "caption": "Living Room 5"
+                }
+            ]
         },
         {
             "slug": "living-room-6-1",
@@ -3048,6 +3883,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 6 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_6-1.jpg\" alt=\"Living Room 6 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_6-1.jpg",
@@ -3060,7 +3896,13 @@
             "sortOrder": 120,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_6-1.jpg",
+                    "caption": "Living Room 6 1"
+                }
+            ]
         },
         {
             "slug": "living-room-6",
@@ -3068,6 +3910,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 6.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_6.jpg\" alt=\"Living Room 6\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_6.jpg",
@@ -3080,7 +3923,13 @@
             "sortOrder": 121,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_6.jpg",
+                    "caption": "Living Room 6"
+                }
+            ]
         },
         {
             "slug": "living-room-7-1",
@@ -3088,6 +3937,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 7 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_7-1.jpg\" alt=\"Living Room 7 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_7-1.jpg",
@@ -3100,7 +3950,13 @@
             "sortOrder": 122,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_7-1.jpg",
+                    "caption": "Living Room 7 1"
+                }
+            ]
         },
         {
             "slug": "living-room-7",
@@ -3108,6 +3964,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 7.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_7.jpg\" alt=\"Living Room 7\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_7.jpg",
@@ -3120,7 +3977,13 @@
             "sortOrder": 123,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_7.jpg",
+                    "caption": "Living Room 7"
+                }
+            ]
         },
         {
             "slug": "living-room-8-1",
@@ -3128,6 +3991,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 8 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_8-1.jpg\" alt=\"Living Room 8 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_8-1.jpg",
@@ -3140,7 +4004,13 @@
             "sortOrder": 124,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_8-1.jpg",
+                    "caption": "Living Room 8 1"
+                }
+            ]
         },
         {
             "slug": "living-room-8",
@@ -3148,6 +4018,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Living Room 8.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/LIVING_ROOM_8.jpg\" alt=\"Living Room 8\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/LIVING_ROOM_8.jpg",
@@ -3160,7 +4031,13 @@
             "sortOrder": 125,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/LIVING_ROOM_8.jpg",
+                    "caption": "Living Room 8"
+                }
+            ]
         },
         {
             "slug": "mandir-01",
@@ -3168,6 +4045,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "mandir",
             "summary": "Interior & architecture visual — Mandir 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MANDIR%2001.jpg\" alt=\"Mandir 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MANDIR%2001.jpg",
@@ -3180,7 +4058,13 @@
             "sortOrder": 126,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MANDIR%2001.jpg",
+                    "caption": "Mandir 01"
+                }
+            ]
         },
         {
             "slug": "master-bedroom-01",
@@ -3188,6 +4072,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Master Bedroom 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MASTER%20BEDROOM%2001.jpg\" alt=\"Master Bedroom 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MASTER%20BEDROOM%2001.jpg",
@@ -3200,7 +4085,13 @@
             "sortOrder": 127,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MASTER%20BEDROOM%2001.jpg",
+                    "caption": "Master Bedroom 01"
+                }
+            ]
         },
         {
             "slug": "master-bedroom-02",
@@ -3208,6 +4099,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Master Bedroom 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MASTER%20BEDROOM%2002.jpg\" alt=\"Master Bedroom 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MASTER%20BEDROOM%2002.jpg",
@@ -3220,7 +4112,13 @@
             "sortOrder": 128,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MASTER%20BEDROOM%2002.jpg",
+                    "caption": "Master Bedroom 02"
+                }
+            ]
         },
         {
             "slug": "master-bedroom-03",
@@ -3228,6 +4126,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Master Bedroom 03.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MASTER%20BEDROOM%2003.jpg\" alt=\"Master Bedroom 03\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MASTER%20BEDROOM%2003.jpg",
@@ -3240,7 +4139,13 @@
             "sortOrder": 129,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MASTER%20BEDROOM%2003.jpg",
+                    "caption": "Master Bedroom 03"
+                }
+            ]
         },
         {
             "slug": "retail-jewellery-showcase",
@@ -3248,6 +4153,7 @@
             "location": "Rajkot, Gujarat",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Luxury retail interior with display lighting and bespoke joinery.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Jewellery showroom\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Jewellery showroom\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Jewellery showroom\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-jewellery-showroom.jpg",
@@ -3260,7 +4166,8 @@
             "sortOrder": 130,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "master-bedroom-04",
@@ -3268,6 +4175,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Master Bedroom 04.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MASTER%20BEDROOM%2004.jpg\" alt=\"Master Bedroom 04\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MASTER%20BEDROOM%2004.jpg",
@@ -3280,7 +4188,13 @@
             "sortOrder": 130,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MASTER%20BEDROOM%2004.jpg",
+                    "caption": "Master Bedroom 04"
+                }
+            ]
         },
         {
             "slug": "retail-fashion-boutique",
@@ -3288,6 +4202,7 @@
             "location": "Ahmedabad, Gujarat",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Boutique fit-out — merchandising walls, trial rooms, and brand-led atmosphere.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Fashion boutique\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Fashion boutique\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-fashion-boutique.jpg",
@@ -3300,7 +4215,8 @@
             "sortOrder": 131,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "mukeshbhai-bedroom-1",
@@ -3308,6 +4224,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Mukeshbhai Bedroom 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MUKESHBHAI_BEDROOM_1.jpg\" alt=\"Mukeshbhai Bedroom 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MUKESHBHAI_BEDROOM_1.jpg",
@@ -3320,7 +4237,13 @@
             "sortOrder": 131,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MUKESHBHAI_BEDROOM_1.jpg",
+                    "caption": "Mukeshbhai Bedroom 1"
+                }
+            ]
         },
         {
             "slug": "retail-furniture-showroom",
@@ -3328,6 +4251,7 @@
             "location": "Surat, Gujarat",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Open-plan showroom zoning with feature displays and customer circulation.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Furniture showroom\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Furniture showroom\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-furniture-showroom.jpg",
@@ -3340,7 +4264,8 @@
             "sortOrder": 132,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "mukeshbhai-bedroom-2",
@@ -3348,6 +4273,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "bedroom",
             "summary": "Interior & architecture visual — Mukeshbhai Bedroom 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/MUKESHBHAI_BEDROOM_2.jpg\" alt=\"Mukeshbhai Bedroom 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/MUKESHBHAI_BEDROOM_2.jpg",
@@ -3360,7 +4286,13 @@
             "sortOrder": 132,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/MUKESHBHAI_BEDROOM_2.jpg",
+                    "caption": "Mukeshbhai Bedroom 2"
+                }
+            ]
         },
         {
             "slug": "retail-cafe-lounge",
@@ -3368,6 +4300,7 @@
             "location": "Vadodara, Gujarat",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "living",
             "summary": "Hybrid café-retail concept — hospitality finishes with product display.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Café &amp; retail lounge\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Café &amp; retail lounge\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-cafe-lounge.jpg",
@@ -3380,7 +4313,8 @@
             "sortOrder": 133,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "paryul-1",
@@ -3388,6 +4322,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Paryul 1.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/PARYUL_1.jpg\" alt=\"Paryul 1\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/PARYUL_1.jpg",
@@ -3400,7 +4335,13 @@
             "sortOrder": 133,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/PARYUL_1.jpg",
+                    "caption": "Paryul 1"
+                }
+            ]
         },
         {
             "slug": "retail-electronics-store",
@@ -3408,6 +4349,7 @@
             "location": "Rajkot, Gujarat",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Clean-lined retail shell with modular fixtures and accent lighting.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Electronics retail\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Electronics retail\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-electronics-store.jpg",
@@ -3420,7 +4362,8 @@
             "sortOrder": 134,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "paryul-2",
@@ -3428,6 +4371,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Paryul 2.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/PARYUL_2.jpg\" alt=\"Paryul 2\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/PARYUL_2.jpg",
@@ -3440,7 +4384,13 @@
             "sortOrder": 134,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/PARYUL_2.jpg",
+                    "caption": "Paryul 2"
+                }
+            ]
         },
         {
             "slug": "retail-cosmetics-counter",
@@ -3448,6 +4398,7 @@
             "location": "Gandhinagar, Gujarat",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Premium beauty retail — illuminated counters and material-rich surfaces.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Cosmetics counter\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Cosmetics counter\" loading=\"lazy\" decoding=\"async\" /></figure><figure class=\"project-photo\"><img src=\"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80\" alt=\"Cosmetics counter\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-cosmetics-counter.jpg",
@@ -3460,7 +4411,8 @@
             "sortOrder": 135,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": []
         },
         {
             "slug": "passage-01",
@@ -3468,6 +4420,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Passage 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/PASSAGE%2001.jpg\" alt=\"Passage 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/PASSAGE%2001.jpg",
@@ -3480,7 +4433,13 @@
             "sortOrder": 135,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/PASSAGE%2001.jpg",
+                    "caption": "Passage 01"
+                }
+            ]
         },
         {
             "slug": "retail-cafe-lounge-2",
@@ -3488,6 +4447,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "living",
             "summary": "Interior & architecture visual — Retail Cafe Lounge.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/retail/retail-cafe-lounge.jpg\" alt=\"Retail Cafe Lounge\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-cafe-lounge.jpg",
@@ -3500,7 +4460,13 @@
             "sortOrder": 136,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/retail/retail-cafe-lounge.jpg",
+                    "caption": "Retail Cafe Lounge"
+                }
+            ]
         },
         {
             "slug": "retail-cosmetics-counter-2",
@@ -3508,6 +4474,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Retail Cosmetics Counter.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/retail/retail-cosmetics-counter.jpg\" alt=\"Retail Cosmetics Counter\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-cosmetics-counter.jpg",
@@ -3520,7 +4487,13 @@
             "sortOrder": 137,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/retail/retail-cosmetics-counter.jpg",
+                    "caption": "Retail Cosmetics Counter"
+                }
+            ]
         },
         {
             "slug": "retail-electronics-store-2",
@@ -3528,6 +4501,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Retail Electronics Store.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/retail/retail-electronics-store.jpg\" alt=\"Retail Electronics Store\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-electronics-store.jpg",
@@ -3540,7 +4514,13 @@
             "sortOrder": 138,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/retail/retail-electronics-store.jpg",
+                    "caption": "Retail Electronics Store"
+                }
+            ]
         },
         {
             "slug": "retail-fashion-boutique-2",
@@ -3548,6 +4528,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Retail Fashion Boutique.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/retail/retail-fashion-boutique.jpg\" alt=\"Retail Fashion Boutique\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-fashion-boutique.jpg",
@@ -3560,7 +4541,13 @@
             "sortOrder": 139,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/retail/retail-fashion-boutique.jpg",
+                    "caption": "Retail Fashion Boutique"
+                }
+            ]
         },
         {
             "slug": "retail-furniture-showroom-2",
@@ -3568,6 +4555,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Retail Furniture Showroom.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/retail/retail-furniture-showroom.jpg\" alt=\"Retail Furniture Showroom\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-furniture-showroom.jpg",
@@ -3580,7 +4568,13 @@
             "sortOrder": 140,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/retail/retail-furniture-showroom.jpg",
+                    "caption": "Retail Furniture Showroom"
+                }
+            ]
         },
         {
             "slug": "retail-jewellery-showroom",
@@ -3588,6 +4582,7 @@
             "location": "Gujarat, India",
             "category": "commercial",
             "projectType": "commercial",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Retail Jewellery Showroom.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/retail/retail-jewellery-showroom.jpg\" alt=\"Retail Jewellery Showroom\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/retail/retail-jewellery-showroom.jpg",
@@ -3600,7 +4595,13 @@
             "sortOrder": 141,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/retail/retail-jewellery-showroom.jpg",
+                    "caption": "Retail Jewellery Showroom"
+                }
+            ]
         },
         {
             "slug": "stair-case-storage-01",
@@ -3608,6 +4609,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Stair Case Storage 01.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/STAIR%20CASE%20STORAGE%2001.jpg\" alt=\"Stair Case Storage 01\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/STAIR%20CASE%20STORAGE%2001.jpg",
@@ -3620,7 +4622,13 @@
             "sortOrder": 142,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/STAIR%20CASE%20STORAGE%2001.jpg",
+                    "caption": "Stair Case Storage 01"
+                }
+            ]
         },
         {
             "slug": "stair-case-storage-02",
@@ -3628,6 +4636,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — Stair Case Storage 02.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/STAIR%20CASE%20STORAGE%2002.jpg\" alt=\"Stair Case Storage 02\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/STAIR%20CASE%20STORAGE%2002.jpg",
@@ -3640,7 +4649,13 @@
             "sortOrder": 143,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/STAIR%20CASE%20STORAGE%2002.jpg",
+                    "caption": "Stair Case Storage 02"
+                }
+            ]
         },
         {
             "slug": "view-02-night",
@@ -3648,6 +4663,7 @@
             "location": "Gujarat, India",
             "category": "residential",
             "projectType": "residential",
+            "spaceType": "",
             "summary": "Interior & architecture visual — View 02 Night.",
             "bodyHtml": "<div class=\"project-gallery-grid\"><figure class=\"project-photo\"><img src=\"uploads/View%2002-night.jpg\" alt=\"View 02 Night\" loading=\"lazy\" decoding=\"async\" /></figure></div>",
             "heroImage": "uploads/View%2002-night.jpg",
@@ -3660,7 +4676,13 @@
             "sortOrder": 144,
             "area": "",
             "year": null,
-            "servicesProvided": ""
+            "servicesProvided": "",
+            "galleryImages": [
+                {
+                    "src": "uploads/View%2002-night.jpg",
+                    "caption": "View 02 Night"
+                }
+            ]
         }
     ],
     "servicesHome": [
