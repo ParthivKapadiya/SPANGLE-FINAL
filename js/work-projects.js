@@ -644,18 +644,27 @@
       storyLine('Approach', p.storyApproach) +
       storyLine('Result', p.storyResult);
 
-    var imgTag =
-      '<img src="' +
-      img +
-      '" alt="' +
-      title +
-      '" class="is-loaded" loading="lazy" width="480" height="360" decoding="async"' +
-      ' data-rimg-primary="' +
-      img +
-      '"' +
-      (p.heroSrcset ? ' srcset="' + esc(p.heroSrcset) + '"' : '') +
-      (p.heroSizes ? ' sizes="' + esc(p.heroSizes) + '"' : '') +
-      ' />';
+    var imgTag;
+    if (window.SpangleContent && window.SpangleContent.pictureImgHtml && window.SpangleContent.responsiveBundleFromProject) {
+      var bundle = window.SpangleContent.responsiveBundleFromProject(p, window.__SPANGLE_SITE__ || {}, '(max-width: 900px) 50vw, 480px');
+      imgTag = window.SpangleContent.pictureImgHtml(
+        bundle,
+        ' alt="' + title + '" class="is-loaded" loading="lazy" width="480" height="360" decoding="async" data-rimg-primary="' + img + '"'
+      );
+    } else {
+      imgTag =
+        '<img src="' +
+        img +
+        '" alt="' +
+        title +
+        '" class="is-loaded" loading="lazy" width="480" height="360" decoding="async"' +
+        ' data-rimg-primary="' +
+        img +
+        '"' +
+        (p.heroSrcset ? ' srcset="' + esc(p.heroSrcset) + '"' : '') +
+        (p.heroSizes ? ' sizes="' + esc(p.heroSizes) + '"' : '') +
+        ' />';
+    }
 
     return (
       '<article class="work-card wrk-card ' +

@@ -21,7 +21,9 @@
     curtain.setAttribute('aria-hidden', 'true');
     document.body.prepend(curtain);
 
-    var heroImg = document.querySelector('#hero-slider img.hero-slide.active');
+    var heroImg =
+      document.querySelector('#hero-slider picture.hero-slide-media img.hero-slide.active') ||
+      document.querySelector('#hero-slider img.hero-slide.active');
 
     function heroPainted() {
       return heroImg && heroImg.complete && heroImg.naturalWidth > 0;

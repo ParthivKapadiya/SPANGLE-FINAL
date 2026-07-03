@@ -215,6 +215,8 @@ final class SiteContent
                 'bodyHtml' => $row['body_html'] ?? '',
                 'heroImage' => $img['src'],
                 'heroSrcset' => $img['srcset'],
+                'heroSrcsetWebp' => $img['srcsetWebp'],
+                'heroSrcsetAvif' => $img['srcsetAvif'],
                 'heroSizes' => $img['sizes'],
                 'linkUrl' => $row['link_url'] ?: ('project.php?slug=' . rawurlencode((string) $row['slug'])),
                 'homeHighlight' => (bool) $row['home_highlight'],

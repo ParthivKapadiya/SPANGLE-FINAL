@@ -106,6 +106,147 @@
     return p.replace(/\.(jpe?g|png)$/i, '.webp');
   }
 
+  function imageStem(path) {
+    return publicMediaPath(path).replace(/\.(jpe?g|png|webp|avif)$/i, '');
+  }
+
+  function masterImageExt(path) {
+    var m = String(publicMediaPath(path)).match(/\.(jpe?g|png)$/i);
+    if (!m) return 'jpg';
+    var ext = m[1].toLowerCase();
+    return ext === 'jpeg' ? 'jpg' : ext;
+  }
+
+  function responsiveBundleFromPath(path, data, sizes) {
+    sizes = sizes || '(max-width: 768px) 100vw, 50vw';
+    var base = publicMediaPath(path);
+    if (!base || /^https?:\/\//i.test(base)) {
+      return {
+        src: mediaSrc(path, data),
+        srcset: '',
+        srcsetWebp: '',
+        srcsetAvif: '',
+        sizes: sizes,
+      };
+    }
+    var stem = imageStem(base);
+    var masterExt = masterImageExt(base);
+    function u(suffix) {
+      return mediaSrc(stem + suffix, data);
+    }
+    function formatSrcset(ext) {
+      return (
+        u('-640w.' + ext) +
+        ' 640w, ' +
+        u('-1280w.' + ext) +
+        ' 1280w, ' +
+        u('.' + ext) +
+        ' 1920w'
+      );
+    }
+    return {
+      src: mediaSrc(base, data),
+      srcset: formatSrcset(masterExt),
+      srcsetWebp: formatSrcset('webp'),
+      srcsetAvif: formatSrcset('avif'),
+      sizes: sizes,
+    };
+  }
+
+  function responsiveBundleFromProject(p, data, defaultSizes) {
+    defaultSizes = defaultSizes || '(max-width: 900px) 100vw, 50vw';
+    if (p && (p.heroSrcset || p.heroSrcsetWebp || p.heroSrcsetAvif)) {
+      return {
+        src: p.heroImage || '',
+        srcset: p.heroSrcset || '',
+        srcsetWebp: p.heroSrcsetWebp || '',
+        srcsetAvif: p.heroSrcsetAvif || '',
+        sizes: p.heroSizes || defaultSizes,
+      };
+    }
+    return responsiveBundleFromPath((p && p.heroImage) || '', data, (p && p.heroSizes) || defaultSizes);
+  }
+
+  function pictureImgHtml(bundle, imgAttrs) {
+    imgAttrs = imgAttrs || '';
+    var html = '<picture class="responsive-picture">';
+    if (bundle.srcsetAvif) {
+      html +=
+        '<source type="image/avif" srcset="' +
+        esc(bundle.srcsetAvif) +
+        '" sizes="' +
+        esc(bundle.sizes) +
+        '">';
+    }
+    if (bundle.srcsetWebp) {
+      html +=
+        '<source type="image/webp" srcset="' +
+        esc(bundle.srcsetWebp) +
+        '" sizes="' +
+        esc(bundle.sizes) +
+        '">';
+    }
+    html += '<img src="' + esc(bundle.src) + '"';
+    if (bundle.srcset) html += ' srcset="' + esc(bundle.srcset) + '"';
+    if (bundle.sizes) html += ' sizes="' + esc(bundle.sizes) + '"';
+    html += imgAttrs + ' /></picture>';
+    return html;
+  }
+
+  function mountHeroSlide(slider, anchor, slide, index, data) {
+    var slideSrc = publicMediaPath(slide.src);
+    var bundle = responsiveBundleFromPath(slideSrc, data, '100vw');
+    var cls = 'hero-slide' + (index === 0 ? ' active' : '');
+    var alt = slide.alt || slide.description || 'Archevo Design architecture and interior project';
+    var next = null;
+
+    if (index === 0) {
+      var pic = document.createElement('picture');
+      pic.className = 'hero-slide-media';
+      if (bundle.srcsetAvif) {
+        var avif = document.createElement('source');
+        avif.type = 'image/avif';
+        avif.srcset = bundle.srcsetAvif;
+        avif.sizes = bundle.sizes;
+        pic.appendChild(avif);
+      }
+      if (bundle.srcsetWebp) {
+        var webp = document.createElement('source');
+        webp.type = 'image/webp';
+        webp.srcset = bundle.srcsetWebp;
+        webp.sizes = bundle.sizes;
+        pic.appendChild(webp);
+      }
+      var img = document.createElement('img');
+      img.className = cls;
+      img.src = bundle.src;
+      if (bundle.srcset) img.setAttribute('srcset', bundle.srcset);
+      img.setAttribute('sizes', bundle.sizes);
+      img.alt = alt;
+      img.width = 1920;
+      img.height = 1080;
+      img.decoding = 'sync';
+      img.setAttribute('fetchpriority', 'high');
+      img.setAttribute('aria-hidden', 'false');
+      pic.appendChild(img);
+      slider.insertBefore(pic, anchor);
+      return img;
+    }
+
+    var lazyImg = document.createElement('img');
+    lazyImg.className = cls;
+    lazyImg.setAttribute('data-lazy-src', bundle.src);
+    lazyImg.setAttribute('data-lazy-srcset', bundle.srcset);
+    lazyImg.setAttribute('data-lazy-sizes', bundle.sizes);
+    lazyImg.alt = alt;
+    lazyImg.width = 1920;
+    lazyImg.height = 1080;
+    lazyImg.decoding = 'async';
+    lazyImg.setAttribute('aria-hidden', 'true');
+    slider.insertBefore(lazyImg, anchor);
+    return lazyImg;
+  }
+
   function mediaBaseUrl(data) {
     var root = typeof document !== 'undefined' ? document.documentElement : null;
     var explicit = root ? root.getAttribute('data-media-base') || '' : '';
@@ -555,7 +696,7 @@
         var cat = categoryLabel(p.category);
         var extra = layoutClass(p.homeLayout, idx, highlights.length);
         var cls = 'project-tile home-reveal' + (extra === 'lg' ? ' project-tile-lg' : extra === 'wide' ? ' project-tile-wide' : '');
-        var imgSrc = mediaSrc(p.heroImage || '', data);
+        var bundle = responsiveBundleFromProject(p, data, '(max-width: 900px) 100vw, 50vw');
         var title = esc(p.title);
         var loc = esc(p.location);
         var link = esc(p.linkUrl || 'work.html');
@@ -569,17 +710,15 @@
         var metricsHtml = metrics.length
           ? '<div class="project-metrics">' + metrics.map(function (m) { return '<span>' + m + '</span>'; }).join('') + '</div>'
           : '';
-        var imgAttrs = responsiveImgAttrs({
-          src: imgSrc,
-          alt: p.title,
-          srcset: p.heroSrcset || '',
-          sizes: p.heroSizes || '(max-width: 900px) 100vw, 50vw',
-          width: 640,
-          height: 480,
-        });
+        var imgAttrs =
+          ' alt="' +
+          esc(p.title) +
+          '" loading="lazy" decoding="async" width="640" height="480" data-rimg-primary="' +
+          esc(bundle.src) +
+          '"';
         return (
           '<a href="' + link + '" class="' + cls + '" data-category="' + esc(catKey) + '" data-work-slug="' + slug + '" title="' + esc(sum) + '">' +
-          '<img' + imgAttrs + ' />' +
+          pictureImgHtml(bundle, imgAttrs) +
           '<div class="project-hover">' +
           '<span class="project-cat">' + cat + '</span>' +
           '<h3>' + title + '</h3>' +
@@ -614,10 +753,11 @@
     }
     wrap.innerHTML = items
       .map(function (g) {
+        var bundle = responsiveBundleFromPath(g.src || '', data, '(max-width: 900px) 50vw, 400px');
         return (
           '<figure class="site-gallery-card">' +
-          '<button type="button" class="site-gallery-open" data-src="' + esc(mediaSrc(g.src, data)) + '" data-alt="' + esc(g.alt || '') + '">' +
-          '<img src="' + esc(mediaSrc(g.src, data)) + '" alt="' + esc(g.alt || '') + '" loading="lazy" width="800" height="600" decoding="async" />' +
+          '<button type="button" class="site-gallery-open" data-src="' + esc(bundle.src) + '" data-alt="' + esc(g.alt || '') + '">' +
+          pictureImgHtml(bundle, ' alt="' + esc(g.alt || '') + '" loading="lazy" width="800" height="600" decoding="async"') +
           '</button>' +
           (g.caption ? '<figcaption>' + esc(g.caption) + '</figcaption>' : '') +
           '</figure>'
@@ -682,14 +822,14 @@
           idAttr = ' id="' + cat + '"';
         }
         var link = esc(p.linkUrl || 'contact.html');
-        var img = esc(mediaSrc(p.heroImage || '', data));
         var title = esc(p.title);
         var loc = esc(p.location || '');
         var sum = esc(p.summary || '');
         var catLab = categoryLabel(cat);
+        var bundle = responsiveBundleFromProject(p, data, '(max-width: 900px) 50vw, 33vw');
         return (
           '<a href="' + link + '" class="work-card"' + idAttr + ' data-work-cat="' + esc(cat) + '">' +
-          '<img src="' + img + '" alt="' + title + '" loading="lazy" width="600" height="450" />' +
+          pictureImgHtml(bundle, ' alt="' + title + '" loading="lazy" width="600" height="450" decoding="async"') +
           '<div class="work-card-body"><span>' + catLab + '</span><h3>' + title + '</h3>' +
           '<p>' + esc(loc + (sum ? ' — ' + sum : '')) + '</p></div></a>'
         );
@@ -716,20 +856,14 @@
   }
 
   function heroSrcsetFor(path, data) {
-    var base = publicMediaPath(path);
-    if (!base || /\.webp$/i.test(base)) return { src: mediaSrc(base, data), srcset: '', sizes: '' };
-    var stem = base.replace(/\.(jpe?g|png)$/i, '');
-    var w1280 = mediaSrc(stem + '-1280w.jpg', data);
-    var master = mediaSrc(base, data);
-    return {
-      src: master,
-      srcset: w1280 + ' 1280w, ' + master + ' 1920w',
-      sizes: '100vw',
-    };
+    return responsiveBundleFromPath(path, data, '100vw');
   }
 
   function activeHeroMatchesCms(slider, slides) {
-    var active = slider.querySelector('img.hero-slide.active') || slider.querySelector('img.hero-slide');
+    var active =
+      slider.querySelector('img.hero-slide.active') ||
+      slider.querySelector('picture.hero-slide-media img.hero-slide') ||
+      slider.querySelector('img.hero-slide');
     if (!active || !slides[0] || !slides[0].src) return false;
     var activeSrc =
       active.getAttribute('src') ||
@@ -755,36 +889,13 @@
       return;
     }
 
-    $$('img.hero-slide', slider).forEach(function (img) {
-      img.remove();
+    $$('picture.hero-slide-media, img.hero-slide', slider).forEach(function (node) {
+      node.remove();
     });
 
     var anchor = slider.querySelector('.hero-scrim') || slider.firstChild;
     slides.forEach(function (s, i) {
-      var img = document.createElement('img');
-      var slideSrc = publicMediaPath(s.src);
-      var hero = heroSrcsetFor(slideSrc, data);
-      var slideUrl = hero.src;
-      img.className = 'hero-slide' + (i === 0 ? ' active' : '');
-      if (i === 0) {
-        img.src = slideUrl;
-        if (hero.srcset) {
-          img.setAttribute('srcset', hero.srcset);
-          img.setAttribute('sizes', hero.sizes);
-        }
-        img.setAttribute('decoding', 'sync');
-      } else {
-        img.setAttribute('data-lazy-src', slideUrl);
-        img.setAttribute('decoding', 'async');
-      }
-      img.alt = s.alt || s.description || 'Archevo Design architecture and interior project';
-      img.width = 1920;
-      img.height = 1080;
-      if (i === 0) img.setAttribute('fetchpriority', 'high');
-      img.setAttribute('aria-hidden', i === 0 ? 'false' : 'true');
-      var next = slides[(i + 1) % slides.length];
-      if (next && next.src) img.setAttribute('data-hero-fallback', publicMediaPath(next.src));
-      slider.insertBefore(img, anchor);
+      mountHeroSlide(slider, anchor, s, i, data);
     });
 
     setTimeout(function () {
@@ -1201,6 +1312,9 @@
     attachResponsiveImgFallback: attachResponsiveImgFallback,
     mediaSrc: mediaSrc,
     publicMediaPath: publicMediaPath,
+    responsiveBundleFromPath: responsiveBundleFromPath,
+    responsiveBundleFromProject: responsiveBundleFromProject,
+    pictureImgHtml: pictureImgHtml,
   };
 
   function loadConversionAssets() {

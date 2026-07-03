@@ -279,35 +279,69 @@ function public_upload_url(string $path): string
 }
 
 /**
- * Responsive image bundle for front-end (optional -640w / -1280w variants).
+ * Responsive image bundle for front-end (JPEG + WebP + AVIF srcsets when variants exist).
  *
- * @return array{src: string, srcset: string, sizes: string}
+ * @return array{src: string, srcset: string, srcsetWebp: string, srcsetAvif: string, sizes: string}
  */
 function image_responsive_bundle(string $relPath, string $sizes = '(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw'): array
 {
     $relPath = trim(str_replace('\\', '/', $relPath));
     $src = public_upload_url($relPath);
+    $empty = ['src' => $src, 'srcset' => '', 'srcsetWebp' => '', 'srcsetAvif' => '', 'sizes' => $sizes];
     if ($relPath === '' || preg_match('#^https?://#i', $relPath)) {
-        return ['src' => $src, 'srcset' => '', 'sizes' => $sizes];
+        return $empty;
     }
 
     require_once SPANGLE_ROOT . '/includes/ImageOptimizer.php';
 
     if (!ImageOptimizer::variantsEnabled()) {
-        return ['src' => $src, 'srcset' => '', 'sizes' => ''];
+        $webp = ImageOptimizer::modernSiblingRelativePath($relPath, 'webp');
+        $avif = ImageOptimizer::modernSiblingRelativePath($relPath, 'avif');
+        $bundle = $empty;
+        if (is_file(SPANGLE_ROOT . '/' . $webp)) {
+            $bundle['srcsetWebp'] = public_upload_url($webp) . ' 1x';
+        }
+        if (is_file(SPANGLE_ROOT . '/' . $avif)) {
+            $bundle['srcsetAvif'] = public_upload_url($avif) . ' 1x';
+        }
+
+        return $bundle;
     }
+
+    return [
+        'src' => $src,
+        'srcset' => image_format_srcset($relPath, null),
+        'srcsetWebp' => image_format_srcset($relPath, 'webp'),
+        'srcsetAvif' => image_format_srcset($relPath, 'avif'),
+        'sizes' => $sizes,
+    ];
+}
+
+function image_format_srcset(string $relPath, ?string $formatExt): string
+{
+    require_once SPANGLE_ROOT . '/includes/ImageOptimizer.php';
 
     $parts = [];
     $masterAbs = SPANGLE_ROOT . '/' . $relPath;
-    if (is_file($masterAbs)) {
+    $masterCheck = $formatExt
+        ? SPANGLE_ROOT . '/' . ImageOptimizer::modernSiblingRelativePath($relPath, $formatExt)
+        : $masterAbs;
+    $masterUrl = public_upload_url(
+        $formatExt ? ImageOptimizer::modernSiblingRelativePath($relPath, $formatExt) : $relPath
+    );
+
+    if (is_file($masterCheck)) {
         $info = @getimagesize($masterAbs);
-        if ($info && $info[0] > 0) {
-            $parts[] = $src . ' ' . $info[0] . 'w';
+        $width = $info[0] ?? 0;
+        if ($width > 0) {
+            $parts[] = $masterUrl . ' ' . $width . 'w';
         }
     }
 
     foreach (ImageOptimizer::VARIANT_WIDTHS as $width) {
-        $variantRel = ImageOptimizer::variantRelativePath($relPath, $width);
+        $variantRel = $formatExt
+            ? ImageOptimizer::variantRelativePath($relPath, $width, $formatExt)
+            : ImageOptimizer::variantRelativePath($relPath, $width);
         if (is_file(SPANGLE_ROOT . '/' . $variantRel)) {
             $parts[] = public_upload_url($variantRel) . ' ' . $width . 'w';
         }
@@ -321,11 +355,7 @@ function image_responsive_bundle(string $relPath, string $sizes = '(max-width: 7
         return ((int) ($ma[1] ?? 0)) <=> ((int) ($mb[1] ?? 0));
     });
 
-    return [
-        'src' => $src,
-        'srcset' => implode(', ', $parts),
-        'sizes' => $sizes,
-    ];
+    return implode(', ', $parts);
 }
 
 function normalize_upload_relative_path(string $path): string

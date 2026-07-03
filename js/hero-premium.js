@@ -301,7 +301,13 @@
       var slide = currentSlides[index];
       if (!slide || slide.getAttribute('src')) return;
       var lazy = slide.dataset.lazySrc;
-      if (lazy) slide.setAttribute('src', lazy);
+      if (lazy) {
+        slide.setAttribute('src', lazy);
+        if (slide.dataset.lazySrcset) {
+          slide.setAttribute('srcset', slide.dataset.lazySrcset);
+          slide.setAttribute('sizes', slide.dataset.lazySizes || '100vw');
+        }
+      }
     }
     document.addEventListener('spangle:hero-slide-change', function (e) {
       var idx = e.detail && e.detail.index;

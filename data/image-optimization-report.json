@@ -1,0 +1,1397 @@
+{
+    "generated_at": "2026-07-03T12:00:07+00:00",
+    "totals": {
+        "masters": 173,
+        "before": 75477205,
+        "after_delivery": 10260496,
+        "skipped": 11,
+        "errors": 0
+    },
+    "estimated_page_savings_bytes": 65216709,
+    "files": [
+        {
+            "file": "uploads/branding/introbg2.png",
+            "before_bytes": 2181017,
+            "after_master_bytes": 2104691,
+            "best_delivery_bytes": 3356,
+            "saved_bytes": 2177661,
+            "saved_percent": 99.8
+        },
+        {
+            "file": "uploads/747-1.jpg",
+            "before_bytes": 1069863,
+            "after_master_bytes": 1042050,
+            "best_delivery_bytes": 48943,
+            "saved_bytes": 1020920,
+            "saved_percent": 95.4
+        },
+        {
+            "file": "uploads/1159-VISALBHAI RAMPARIYA-5.jpg",
+            "before_bytes": 994286,
+            "after_master_bytes": 967229,
+            "best_delivery_bytes": 53175,
+            "saved_bytes": 941111,
+            "saved_percent": 94.7
+        },
+        {
+            "file": "uploads/985-3.jpg",
+            "before_bytes": 918844,
+            "after_master_bytes": 893892,
+            "best_delivery_bytes": 48234,
+            "saved_bytes": 870610,
+            "saved_percent": 94.8
+        },
+        {
+            "file": "uploads/066-UPENDRASINH-3D-3.jpg",
+            "before_bytes": 916330,
+            "after_master_bytes": 893952,
+            "best_delivery_bytes": 45950,
+            "saved_bytes": 870380,
+            "saved_percent": 95
+        },
+        {
+            "file": "uploads/camera 01 (1).jpg",
+            "before_bytes": 913232,
+            "after_master_bytes": 886764,
+            "best_delivery_bytes": 52016,
+            "saved_bytes": 861216,
+            "saved_percent": 94.3
+        },
+        {
+            "file": "uploads/1466-MAHESHBHAI RATHOD-1.jpg",
+            "before_bytes": 874025,
+            "after_master_bytes": 848652,
+            "best_delivery_bytes": 49244,
+            "saved_bytes": 824781,
+            "saved_percent": 94.4
+        },
+        {
+            "file": "uploads/1208-KANTIBHAI PARMAR-1.jpg",
+            "before_bytes": 870808,
+            "after_master_bytes": 841726,
+            "best_delivery_bytes": 49525,
+            "saved_bytes": 821283,
+            "saved_percent": 94.3
+        },
+        {
+            "file": "uploads/1128-FLOOR_AUNTY_MANDIR.jpg",
+            "before_bytes": 821747,
+            "after_master_bytes": 798527,
+            "best_delivery_bytes": 31037,
+            "saved_bytes": 790710,
+            "saved_percent": 96.2
+        },
+        {
+            "file": "uploads/camera 01.jpg",
+            "before_bytes": 834151,
+            "after_master_bytes": 809717,
+            "best_delivery_bytes": 45871,
+            "saved_bytes": 788280,
+            "saved_percent": 94.5
+        },
+        {
+            "file": "uploads/1456-MANSUKHBHAI SAKARIYA-1.jpg",
+            "before_bytes": 824578,
+            "after_master_bytes": 802846,
+            "best_delivery_bytes": 42874,
+            "saved_bytes": 781704,
+            "saved_percent": 94.8
+        },
+        {
+            "file": "uploads/1228-MANDIR-2.jpg",
+            "before_bytes": 819331,
+            "after_master_bytes": 796306,
+            "best_delivery_bytes": 41518,
+            "saved_bytes": 777813,
+            "saved_percent": 94.9
+        },
+        {
+            "file": "uploads/1466-MAHESHBHAI RATHOD-4.jpg",
+            "before_bytes": 798804,
+            "after_master_bytes": 777520,
+            "best_delivery_bytes": 45083,
+            "saved_bytes": 753721,
+            "saved_percent": 94.4
+        },
+        {
+            "file": "uploads/1002-6.jpg",
+            "before_bytes": 780391,
+            "after_master_bytes": 759348,
+            "best_delivery_bytes": 38399,
+            "saved_bytes": 741992,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/2015-ASHISHBHAI MEHTA-1.jpg",
+            "before_bytes": 766172,
+            "after_master_bytes": 746771,
+            "best_delivery_bytes": 37817,
+            "saved_bytes": 728355,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/1213-SANJAYSINH JADEJA_PLOT-54-2.jpg",
+            "before_bytes": 739025,
+            "after_master_bytes": 716468,
+            "best_delivery_bytes": 36397,
+            "saved_bytes": 702628,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/1213-SANJAYSINH JADEJA_PLOT-62-1.jpg",
+            "before_bytes": 700418,
+            "after_master_bytes": 682266,
+            "best_delivery_bytes": 36808,
+            "saved_bytes": 663610,
+            "saved_percent": 94.7
+        },
+        {
+            "file": "uploads/1213-SANJAYSINH JADEJA_PLOT-62-2.jpg",
+            "before_bytes": 678386,
+            "after_master_bytes": 657669,
+            "best_delivery_bytes": 33643,
+            "saved_bytes": 644743,
+            "saved_percent": 95
+        },
+        {
+            "file": "uploads/1489-PARESHBHAI LADUMOR-3_ER.jpg",
+            "before_bytes": 675915,
+            "after_master_bytes": 658893,
+            "best_delivery_bytes": 32446,
+            "saved_bytes": 643469,
+            "saved_percent": 95.2
+        },
+        {
+            "file": "uploads/1489-PARESHBHAI LADUMOR-3.jpg",
+            "before_bytes": 674633,
+            "after_master_bytes": 657697,
+            "best_delivery_bytes": 32229,
+            "saved_bytes": 642404,
+            "saved_percent": 95.2
+        },
+        {
+            "file": "uploads/1224-VINODBHAI VAGHELA (GHANTESHWAR)-2.jpg",
+            "before_bytes": 670861,
+            "after_master_bytes": 651302,
+            "best_delivery_bytes": 35995,
+            "saved_bytes": 634866,
+            "saved_percent": 94.6
+        },
+        {
+            "file": "uploads/1090-MAHESHBHAI JADAV-2.jpg",
+            "before_bytes": 672389,
+            "after_master_bytes": 653962,
+            "best_delivery_bytes": 37775,
+            "saved_bytes": 634614,
+            "saved_percent": 94.4
+        },
+        {
+            "file": "uploads/1212-ARVINDBHAI PARMAR_BACK-2.jpg",
+            "before_bytes": 670261,
+            "after_master_bytes": 650026,
+            "best_delivery_bytes": 36685,
+            "saved_bytes": 633576,
+            "saved_percent": 94.5
+        },
+        {
+            "file": "uploads/043-DHARMESHBHAI-3.jpg",
+            "before_bytes": 663744,
+            "after_master_bytes": 646455,
+            "best_delivery_bytes": 36161,
+            "saved_bytes": 627583,
+            "saved_percent": 94.6
+        },
+        {
+            "file": "uploads/1204-VINODBHAI VAGHELA-3.jpg",
+            "before_bytes": 656223,
+            "after_master_bytes": 637083,
+            "best_delivery_bytes": 30549,
+            "saved_bytes": 625674,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/1212-ARVINDBHAI PARMAR_FRONT-2.jpg",
+            "before_bytes": 659450,
+            "after_master_bytes": 639914,
+            "best_delivery_bytes": 36019,
+            "saved_bytes": 623431,
+            "saved_percent": 94.5
+        },
+        {
+            "file": "uploads/1138-JITESHBHAI CHAUHAN (KHAROD)-1.jpg",
+            "before_bytes": 651516,
+            "after_master_bytes": 634850,
+            "best_delivery_bytes": 34487,
+            "saved_bytes": 617029,
+            "saved_percent": 94.7
+        },
+        {
+            "file": "uploads/girishbhai.jpg",
+            "before_bytes": 656585,
+            "after_master_bytes": 637967,
+            "best_delivery_bytes": 41886,
+            "saved_bytes": 614699,
+            "saved_percent": 93.6
+        },
+        {
+            "file": "uploads/1134-JITESHBHAI-1.jpg",
+            "before_bytes": 631310,
+            "after_master_bytes": 613735,
+            "best_delivery_bytes": 31627,
+            "saved_bytes": 599683,
+            "saved_percent": 95
+        },
+        {
+            "file": "uploads/2013-RAJBHA PARMAR-3.jpg",
+            "before_bytes": 623734,
+            "after_master_bytes": 606876,
+            "best_delivery_bytes": 33107,
+            "saved_bytes": 590627,
+            "saved_percent": 94.7
+        },
+        {
+            "file": "uploads/View 02-night.jpg",
+            "before_bytes": 600555,
+            "after_master_bytes": 584659,
+            "best_delivery_bytes": 24027,
+            "saved_bytes": 576528,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/Finnle Editing Rajnikbhai.jpg",
+            "before_bytes": 605015,
+            "after_master_bytes": 587470,
+            "best_delivery_bytes": 30854,
+            "saved_bytes": 574161,
+            "saved_percent": 94.9
+        },
+        {
+            "file": "uploads/1551-KISHORBHAI CHOTALIYA-2_ER.jpg",
+            "before_bytes": 588684,
+            "after_master_bytes": 574131,
+            "best_delivery_bytes": 24228,
+            "saved_bytes": 564456,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/1450-MANOJBHAI-4.jpg",
+            "before_bytes": 583857,
+            "after_master_bytes": 568640,
+            "best_delivery_bytes": 28743,
+            "saved_bytes": 555114,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/1523-HARSHITBHAI-5_ER.jpg.jpeg",
+            "before_bytes": 579775,
+            "after_master_bytes": 565292,
+            "best_delivery_bytes": 27408,
+            "saved_bytes": 552367,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/ENTRY.jpg",
+            "before_bytes": 571858,
+            "after_master_bytes": 556582,
+            "best_delivery_bytes": 23322,
+            "saved_bytes": 548536,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/retail/retail-jewellery-showroom.jpg",
+            "before_bytes": 573385,
+            "after_master_bytes": 561030,
+            "best_delivery_bytes": 33798,
+            "saved_bytes": 539587,
+            "saved_percent": 94.1
+        },
+        {
+            "file": "uploads/085-JITESHBHAI KOSAMBA-5.jpg.jpeg",
+            "before_bytes": 547766,
+            "after_master_bytes": 531630,
+            "best_delivery_bytes": 29711,
+            "saved_bytes": 518055,
+            "saved_percent": 94.6
+        },
+        {
+            "file": "uploads/2005-NAIMISHBHAI RUPARELIYA-6.jpg",
+            "before_bytes": 538740,
+            "after_master_bytes": 523662,
+            "best_delivery_bytes": 29445,
+            "saved_bytes": 509295,
+            "saved_percent": 94.5
+        },
+        {
+            "file": "uploads/1186-YASH VEGAD-1.jpg",
+            "before_bytes": 529924,
+            "after_master_bytes": 515216,
+            "best_delivery_bytes": 29915,
+            "saved_bytes": 500009,
+            "saved_percent": 94.4
+        },
+        {
+            "file": "uploads/ENTRANCE_1.jpg",
+            "before_bytes": 512667,
+            "after_master_bytes": 502083,
+            "best_delivery_bytes": 15968,
+            "saved_bytes": 496699,
+            "saved_percent": 96.9
+        },
+        {
+            "file": "uploads/KITCHEN 01.jpg",
+            "before_bytes": 514218,
+            "after_master_bytes": 501468,
+            "best_delivery_bytes": 24718,
+            "saved_bytes": 489500,
+            "saved_percent": 95.2
+        },
+        {
+            "file": "uploads/3.jpg",
+            "before_bytes": 505777,
+            "after_master_bytes": 492894,
+            "best_delivery_bytes": 17660,
+            "saved_bytes": 488117,
+            "saved_percent": 96.5
+        },
+        {
+            "file": "uploads/2005-NAIMISHBHAI RUPARELIYA-2.jpg",
+            "before_bytes": 512699,
+            "after_master_bytes": 498756,
+            "best_delivery_bytes": 26572,
+            "saved_bytes": 486127,
+            "saved_percent": 94.8
+        },
+        {
+            "file": "uploads/IP-005-SIDHARTH SIYANI-3.jpg",
+            "before_bytes": 501821,
+            "after_master_bytes": 489248,
+            "best_delivery_bytes": 16994,
+            "saved_bytes": 484827,
+            "saved_percent": 96.6
+        },
+        {
+            "file": "uploads/1474-SANJAYSINH JADEJA (20-11-2025)-7.jpg",
+            "before_bytes": 507563,
+            "after_master_bytes": 495040,
+            "best_delivery_bytes": 26787,
+            "saved_bytes": 480776,
+            "saved_percent": 94.7
+        },
+        {
+            "file": "uploads/1184-RAJESHBHAI CHOTHANI-1.jpg",
+            "before_bytes": 493173,
+            "after_master_bytes": 479059,
+            "best_delivery_bytes": 28110,
+            "saved_bytes": 465063,
+            "saved_percent": 94.3
+        },
+        {
+            "file": "uploads/LIVING_ROOM_1.jpg",
+            "before_bytes": 452541,
+            "after_master_bytes": 440765,
+            "best_delivery_bytes": 21956,
+            "saved_bytes": 430585,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/IP-002-05-01.jpg",
+            "before_bytes": 440038,
+            "after_master_bytes": 430339,
+            "best_delivery_bytes": 13839,
+            "saved_bytes": 426199,
+            "saved_percent": 96.9
+        },
+        {
+            "file": "uploads/LIVING 03.jpg",
+            "before_bytes": 439501,
+            "after_master_bytes": 429491,
+            "best_delivery_bytes": 20812,
+            "saved_bytes": 418689,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/4.jpg",
+            "before_bytes": 434839,
+            "after_master_bytes": 423673,
+            "best_delivery_bytes": 17804,
+            "saved_bytes": 417035,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/IP-002-01_06.jpg",
+            "before_bytes": 431565,
+            "after_master_bytes": 417294,
+            "best_delivery_bytes": 14827,
+            "saved_bytes": 416738,
+            "saved_percent": 96.6
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_1.jpg",
+            "before_bytes": 431104,
+            "after_master_bytes": 421134,
+            "best_delivery_bytes": 16184,
+            "saved_bytes": 414920,
+            "saved_percent": 96.2
+        },
+        {
+            "file": "uploads/2.jpg",
+            "before_bytes": 432810,
+            "after_master_bytes": 420080,
+            "best_delivery_bytes": 18176,
+            "saved_bytes": 414634,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/IP-005-SIDHARTH SIYANI-4.jpg",
+            "before_bytes": 428717,
+            "after_master_bytes": 417407,
+            "best_delivery_bytes": 17078,
+            "saved_bytes": 411639,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/IP-005-SIDHARTH SIYANI-2.jpg",
+            "before_bytes": 428148,
+            "after_master_bytes": 415454,
+            "best_delivery_bytes": 17486,
+            "saved_bytes": 410662,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/DINING 01.jpg",
+            "before_bytes": 426389,
+            "after_master_bytes": 417287,
+            "best_delivery_bytes": 19367,
+            "saved_bytes": 407022,
+            "saved_percent": 95.5
+        },
+        {
+            "file": "uploads/IP-002-03-02.jpg",
+            "before_bytes": 422838,
+            "after_master_bytes": 411642,
+            "best_delivery_bytes": 19214,
+            "saved_bytes": 403624,
+            "saved_percent": 95.5
+        },
+        {
+            "file": "uploads/PARYUL_1.jpg",
+            "before_bytes": 420597,
+            "after_master_bytes": 410449,
+            "best_delivery_bytes": 17436,
+            "saved_bytes": 403161,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/IP-002-03-03.jpg",
+            "before_bytes": 422626,
+            "after_master_bytes": 412108,
+            "best_delivery_bytes": 20505,
+            "saved_bytes": 402121,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/LIVING 02.jpg",
+            "before_bytes": 419175,
+            "after_master_bytes": 410790,
+            "best_delivery_bytes": 18568,
+            "saved_bytes": 400607,
+            "saved_percent": 95.6
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_4.jpg",
+            "before_bytes": 416222,
+            "after_master_bytes": 406515,
+            "best_delivery_bytes": 17610,
+            "saved_bytes": 398612,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_8.jpg",
+            "before_bytes": 412558,
+            "after_master_bytes": 402521,
+            "best_delivery_bytes": 20973,
+            "saved_bytes": 391585,
+            "saved_percent": 94.9
+        },
+        {
+            "file": "uploads/1.jpg",
+            "before_bytes": 409849,
+            "after_master_bytes": 399212,
+            "best_delivery_bytes": 19971,
+            "saved_bytes": 389878,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_5.jpg",
+            "before_bytes": 408394,
+            "after_master_bytes": 399480,
+            "best_delivery_bytes": 19081,
+            "saved_bytes": 389313,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/IP-002-01_02.jpg",
+            "before_bytes": 400928,
+            "after_master_bytes": 390659,
+            "best_delivery_bytes": 13770,
+            "saved_bytes": 387158,
+            "saved_percent": 96.6
+        },
+        {
+            "file": "uploads/IP-005-SIDHARTH SIYANI-1.jpg",
+            "before_bytes": 404386,
+            "after_master_bytes": 393733,
+            "best_delivery_bytes": 19319,
+            "saved_bytes": 385067,
+            "saved_percent": 95.2
+        },
+        {
+            "file": "uploads/LIVING_ROOM_5.jpg",
+            "before_bytes": 400752,
+            "after_master_bytes": 391248,
+            "best_delivery_bytes": 15853,
+            "saved_bytes": 384899,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/IP-002-01_01.jpg",
+            "before_bytes": 399576,
+            "after_master_bytes": 388623,
+            "best_delivery_bytes": 17813,
+            "saved_bytes": 381763,
+            "saved_percent": 95.5
+        },
+        {
+            "file": "uploads/PARYUL_2.jpg",
+            "before_bytes": 394601,
+            "after_master_bytes": 385823,
+            "best_delivery_bytes": 14473,
+            "saved_bytes": 380128,
+            "saved_percent": 96.3
+        },
+        {
+            "file": "uploads/IP-002-01_03.jpg",
+            "before_bytes": 395805,
+            "after_master_bytes": 384563,
+            "best_delivery_bytes": 16623,
+            "saved_bytes": 379182,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/IP-002-05-02.jpg",
+            "before_bytes": 394913,
+            "after_master_bytes": 385579,
+            "best_delivery_bytes": 16173,
+            "saved_bytes": 378740,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/IP-002-02-03.jpg",
+            "before_bytes": 395563,
+            "after_master_bytes": 386091,
+            "best_delivery_bytes": 19939,
+            "saved_bytes": 375624,
+            "saved_percent": 95
+        },
+        {
+            "file": "uploads/IP-002-01_04.jpg",
+            "before_bytes": 386248,
+            "after_master_bytes": 377282,
+            "best_delivery_bytes": 11367,
+            "saved_bytes": 374881,
+            "saved_percent": 97.1
+        },
+        {
+            "file": "uploads/1071-SANJAYSINH JADEJA_4.jpg",
+            "before_bytes": 396901,
+            "after_master_bytes": 384768,
+            "best_delivery_bytes": 23500,
+            "saved_bytes": 373401,
+            "saved_percent": 94.1
+        },
+        {
+            "file": "uploads/058-PRAKASHBHAI TANK-3D-2.jpg",
+            "before_bytes": 397488,
+            "after_master_bytes": 386226,
+            "best_delivery_bytes": 24392,
+            "saved_bytes": 373096,
+            "saved_percent": 93.9
+        },
+        {
+            "file": "uploads/IP-002-01_05.jpg",
+            "before_bytes": 385263,
+            "after_master_bytes": 375283,
+            "best_delivery_bytes": 12771,
+            "saved_bytes": 372492,
+            "saved_percent": 96.7
+        },
+        {
+            "file": "uploads/STAIR CASE STORAGE 02.jpg",
+            "before_bytes": 387722,
+            "after_master_bytes": 378606,
+            "best_delivery_bytes": 15928,
+            "saved_bytes": 371794,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/1228-PARYUL_FRONT_VIEW.jpg",
+            "before_bytes": 387846,
+            "after_master_bytes": 378434,
+            "best_delivery_bytes": 16737,
+            "saved_bytes": 371109,
+            "saved_percent": 95.7
+        },
+        {
+            "file": "uploads/054-KANTILAL-3D-6.jpg",
+            "before_bytes": 388798,
+            "after_master_bytes": 378315,
+            "best_delivery_bytes": 21214,
+            "saved_bytes": 367584,
+            "saved_percent": 94.5
+        },
+        {
+            "file": "uploads/IP-002-02-02.jpg",
+            "before_bytes": 378466,
+            "after_master_bytes": 369328,
+            "best_delivery_bytes": 15530,
+            "saved_bytes": 362936,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/1228-DIYABEDROOM_3.jpg",
+            "before_bytes": 375373,
+            "after_master_bytes": 367527,
+            "best_delivery_bytes": 14066,
+            "saved_bytes": 361307,
+            "saved_percent": 96.3
+        },
+        {
+            "file": "uploads/MASTER BEDROOM 04.jpg",
+            "before_bytes": 374983,
+            "after_master_bytes": 366396,
+            "best_delivery_bytes": 14145,
+            "saved_bytes": 360838,
+            "saved_percent": 96.2
+        },
+        {
+            "file": "uploads/KITCHEN 02.jpg",
+            "before_bytes": 376142,
+            "after_master_bytes": 367112,
+            "best_delivery_bytes": 15799,
+            "saved_bytes": 360343,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/IP-002-03-01.jpg",
+            "before_bytes": 374325,
+            "after_master_bytes": 365213,
+            "best_delivery_bytes": 17488,
+            "saved_bytes": 356837,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/LIVING 04.jpg",
+            "before_bytes": 374252,
+            "after_master_bytes": 365723,
+            "best_delivery_bytes": 17691,
+            "saved_bytes": 356561,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/IP-002-02-01.jpg",
+            "before_bytes": 367916,
+            "after_master_bytes": 358990,
+            "best_delivery_bytes": 14769,
+            "saved_bytes": 353147,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/1515-GAURAVBHAI-1_ER.jpg.jpeg",
+            "before_bytes": 368922,
+            "after_master_bytes": 360028,
+            "best_delivery_bytes": 18186,
+            "saved_bytes": 350736,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/054-KANTILAL-3D-5.jpg",
+            "before_bytes": 371138,
+            "after_master_bytes": 361450,
+            "best_delivery_bytes": 21227,
+            "saved_bytes": 349911,
+            "saved_percent": 94.3
+        },
+        {
+            "file": "uploads/1515-GAURAVBHAI-1.jpg",
+            "before_bytes": 367373,
+            "after_master_bytes": 358568,
+            "best_delivery_bytes": 18012,
+            "saved_bytes": 349361,
+            "saved_percent": 95.1
+        },
+        {
+            "file": "uploads/IP-002-02-04.jpg",
+            "before_bytes": 359078,
+            "after_master_bytes": 350598,
+            "best_delivery_bytes": 12602,
+            "saved_bytes": 346476,
+            "saved_percent": 96.5
+        },
+        {
+            "file": "uploads/PASSAGE 01.jpg",
+            "before_bytes": 356980,
+            "after_master_bytes": 348597,
+            "best_delivery_bytes": 12734,
+            "saved_bytes": 344246,
+            "saved_percent": 96.4
+        },
+        {
+            "file": "uploads/LIVING_ROOM_3.jpg",
+            "before_bytes": 353451,
+            "after_master_bytes": 344510,
+            "best_delivery_bytes": 16092,
+            "saved_bytes": 337359,
+            "saved_percent": 95.4
+        },
+        {
+            "file": "uploads/STAIR CASE STORAGE 01.jpg",
+            "before_bytes": 349427,
+            "after_master_bytes": 341513,
+            "best_delivery_bytes": 15462,
+            "saved_bytes": 333965,
+            "saved_percent": 95.6
+        },
+        {
+            "file": "uploads/LIVING_ROOM_6.jpg",
+            "before_bytes": 352723,
+            "after_master_bytes": 343977,
+            "best_delivery_bytes": 19879,
+            "saved_bytes": 332844,
+            "saved_percent": 94.4
+        },
+        {
+            "file": "uploads/LIVING_ROOM_2.jpg",
+            "before_bytes": 347139,
+            "after_master_bytes": 338628,
+            "best_delivery_bytes": 18199,
+            "saved_bytes": 328940,
+            "saved_percent": 94.8
+        },
+        {
+            "file": "uploads/GF BEDROOM 03.jpg",
+            "before_bytes": 339154,
+            "after_master_bytes": 330548,
+            "best_delivery_bytes": 15892,
+            "saved_bytes": 323262,
+            "saved_percent": 95.3
+        },
+        {
+            "file": "uploads/02 BEDROOM 2.jpg",
+            "before_bytes": 336456,
+            "after_master_bytes": 329584,
+            "best_delivery_bytes": 14266,
+            "saved_bytes": 322190,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_2.jpg",
+            "before_bytes": 334695,
+            "after_master_bytes": 327178,
+            "best_delivery_bytes": 13251,
+            "saved_bytes": 321444,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/MASTER BEDROOM 01.jpg",
+            "before_bytes": 331762,
+            "after_master_bytes": 324558,
+            "best_delivery_bytes": 11631,
+            "saved_bytes": 320131,
+            "saved_percent": 96.5
+        },
+        {
+            "file": "uploads/HARESHBHAI_BED_ROOM_1.jpg",
+            "before_bytes": 331733,
+            "after_master_bytes": 324133,
+            "best_delivery_bytes": 11663,
+            "saved_bytes": 320070,
+            "saved_percent": 96.5
+        },
+        {
+            "file": "uploads/LIVING_ROOM_2-1.jpg",
+            "before_bytes": 330685,
+            "after_master_bytes": 323422,
+            "best_delivery_bytes": 11372,
+            "saved_bytes": 319313,
+            "saved_percent": 96.6
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_3.jpg",
+            "before_bytes": 331839,
+            "after_master_bytes": 324250,
+            "best_delivery_bytes": 12617,
+            "saved_bytes": 319222,
+            "saved_percent": 96.2
+        },
+        {
+            "file": "uploads/GF BEDROOM 04.jpg",
+            "before_bytes": 326918,
+            "after_master_bytes": 318931,
+            "best_delivery_bytes": 12845,
+            "saved_bytes": 314073,
+            "saved_percent": 96.1
+        },
+        {
+            "file": "uploads/branding/SPANGLEFINALLOGO.png",
+            "before_bytes": 321105,
+            "after_master_bytes": 209673,
+            "best_delivery_bytes": 8940,
+            "saved_bytes": 312165,
+            "saved_percent": 97.2
+        },
+        {
+            "file": "uploads/02 BEDROOM 3.jpg",
+            "before_bytes": 324796,
+            "after_master_bytes": 317417,
+            "best_delivery_bytes": 13910,
+            "saved_bytes": 310886,
+            "saved_percent": 95.7
+        },
+        {
+            "file": "uploads/02 BEDROOM 1.jpg",
+            "before_bytes": 320546,
+            "after_master_bytes": 313064,
+            "best_delivery_bytes": 14091,
+            "saved_bytes": 306455,
+            "saved_percent": 95.6
+        },
+        {
+            "file": "uploads/LIVING_ROOM_6-1.jpg",
+            "before_bytes": 320006,
+            "after_master_bytes": 312100,
+            "best_delivery_bytes": 14387,
+            "saved_bytes": 305619,
+            "saved_percent": 95.5
+        },
+        {
+            "file": "uploads/MASTER BEDROOM 02.jpg",
+            "before_bytes": 316325,
+            "after_master_bytes": 309270,
+            "best_delivery_bytes": 10811,
+            "saved_bytes": 305514,
+            "saved_percent": 96.6
+        },
+        {
+            "file": "uploads/FORMA_1.jpg",
+            "before_bytes": 317345,
+            "after_master_bytes": 309720,
+            "best_delivery_bytes": 13084,
+            "saved_bytes": 304261,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/LIVING 01.jpg",
+            "before_bytes": 318044,
+            "after_master_bytes": 311056,
+            "best_delivery_bytes": 14726,
+            "saved_bytes": 303318,
+            "saved_percent": 95.4
+        },
+        {
+            "file": "uploads/1228-PARYUL_BED_ROOM-1.jpg",
+            "before_bytes": 309859,
+            "after_master_bytes": 302025,
+            "best_delivery_bytes": 13215,
+            "saved_bytes": 296644,
+            "saved_percent": 95.7
+        },
+        {
+            "file": "uploads/LIVING_ROOM_4.jpg",
+            "before_bytes": 306821,
+            "after_master_bytes": 299444,
+            "best_delivery_bytes": 12349,
+            "saved_bytes": 294472,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/HARESHBHAI_BED_ROOM_2.jpg",
+            "before_bytes": 303561,
+            "after_master_bytes": 297024,
+            "best_delivery_bytes": 9139,
+            "saved_bytes": 294422,
+            "saved_percent": 97
+        },
+        {
+            "file": "uploads/MASTER BEDROOM 03.jpg",
+            "before_bytes": 303448,
+            "after_master_bytes": 296759,
+            "best_delivery_bytes": 9305,
+            "saved_bytes": 294143,
+            "saved_percent": 96.9
+        },
+        {
+            "file": "uploads/FORMA_2.jpg",
+            "before_bytes": 301164,
+            "after_master_bytes": 294216,
+            "best_delivery_bytes": 8769,
+            "saved_bytes": 292395,
+            "saved_percent": 97.1
+        },
+        {
+            "file": "uploads/MUKESHBHAI_BEDROOM_2.jpg",
+            "before_bytes": 303890,
+            "after_master_bytes": 297520,
+            "best_delivery_bytes": 12012,
+            "saved_bytes": 291878,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/LIVING_ROOM_1-1.jpg",
+            "before_bytes": 301351,
+            "after_master_bytes": 293632,
+            "best_delivery_bytes": 12563,
+            "saved_bytes": 288788,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/DEVANSHI_BEDROOM_2.jpg",
+            "before_bytes": 301298,
+            "after_master_bytes": 294167,
+            "best_delivery_bytes": 13034,
+            "saved_bytes": 288264,
+            "saved_percent": 95.7
+        },
+        {
+            "file": "uploads/1228-HARESHBHAI_BED_ROOM-1.jpg",
+            "before_bytes": 297142,
+            "after_master_bytes": 290157,
+            "best_delivery_bytes": 10896,
+            "saved_bytes": 286246,
+            "saved_percent": 96.3
+        },
+        {
+            "file": "uploads/GF BEDROOM 01.jpg",
+            "before_bytes": 297755,
+            "after_master_bytes": 290783,
+            "best_delivery_bytes": 12048,
+            "saved_bytes": 285707,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/1228-HARESHBHAI_BED_ROOM-2.jpg",
+            "before_bytes": 295486,
+            "after_master_bytes": 288342,
+            "best_delivery_bytes": 10640,
+            "saved_bytes": 284846,
+            "saved_percent": 96.4
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_6.jpg",
+            "before_bytes": 295072,
+            "after_master_bytes": 287349,
+            "best_delivery_bytes": 12027,
+            "saved_bytes": 283045,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/GF BEDROOM 02.jpg",
+            "before_bytes": 288188,
+            "after_master_bytes": 281482,
+            "best_delivery_bytes": 10922,
+            "saved_bytes": 277266,
+            "saved_percent": 96.2
+        },
+        {
+            "file": "uploads/LIVING_ROOM_5-1.jpg",
+            "before_bytes": 283690,
+            "after_master_bytes": 277500,
+            "best_delivery_bytes": 11414,
+            "saved_bytes": 272276,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/1228-DIYABEDROOM_WORDROB.jpg",
+            "before_bytes": 280986,
+            "after_master_bytes": 275208,
+            "best_delivery_bytes": 10036,
+            "saved_bytes": 270950,
+            "saved_percent": 96.4
+        },
+        {
+            "file": "uploads/1228-PARYUL_BED_ROOM-2.jpg",
+            "before_bytes": 283271,
+            "after_master_bytes": 275778,
+            "best_delivery_bytes": 13576,
+            "saved_bytes": 269695,
+            "saved_percent": 95.2
+        },
+        {
+            "file": "uploads/DEVANSHI_BEDROOM_1.jpg",
+            "before_bytes": 280125,
+            "after_master_bytes": 273440,
+            "best_delivery_bytes": 11560,
+            "saved_bytes": 268565,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/KITCHEN 03.jpg",
+            "before_bytes": 275518,
+            "after_master_bytes": 269286,
+            "best_delivery_bytes": 7701,
+            "saved_bytes": 267817,
+            "saved_percent": 97.2
+        },
+        {
+            "file": "uploads/1228_HARESHBHAI_LIVING_7.jpg",
+            "before_bytes": 276399,
+            "after_master_bytes": 269170,
+            "best_delivery_bytes": 9812,
+            "saved_bytes": 266587,
+            "saved_percent": 96.5
+        },
+        {
+            "file": "uploads/LIVING_ROOM_7.jpg",
+            "before_bytes": 277624,
+            "after_master_bytes": 270619,
+            "best_delivery_bytes": 11698,
+            "saved_bytes": 265926,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/retail/retail-cafe-lounge.jpg",
+            "before_bytes": 293543,
+            "after_master_bytes": 286471,
+            "best_delivery_bytes": 30854,
+            "saved_bytes": 262689,
+            "saved_percent": 89.5
+        },
+        {
+            "file": "uploads/LIVING 05.jpg",
+            "before_bytes": 272672,
+            "after_master_bytes": 266884,
+            "best_delivery_bytes": 10385,
+            "saved_bytes": 262287,
+            "saved_percent": 96.2
+        },
+        {
+            "file": "uploads/1228-FORAM_BED_ROOM-1.jpg",
+            "before_bytes": 265098,
+            "after_master_bytes": 258867,
+            "best_delivery_bytes": 10349,
+            "saved_bytes": 254749,
+            "saved_percent": 96.1
+        },
+        {
+            "file": "uploads/02 BEDROOM 4.jpg",
+            "before_bytes": 265064,
+            "after_master_bytes": 259414,
+            "best_delivery_bytes": 10675,
+            "saved_bytes": 254389,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/LIVING_ROOM_8-1.jpg",
+            "before_bytes": 262152,
+            "after_master_bytes": 256527,
+            "best_delivery_bytes": 8549,
+            "saved_bytes": 253603,
+            "saved_percent": 96.7
+        },
+        {
+            "file": "uploads/LIVING_ROOM_3-1.jpg",
+            "before_bytes": 262652,
+            "after_master_bytes": 256785,
+            "best_delivery_bytes": 11714,
+            "saved_bytes": 250938,
+            "saved_percent": 95.5
+        },
+        {
+            "file": "uploads/MUKESHBHAI_BEDROOM_1.jpg",
+            "before_bytes": 256127,
+            "after_master_bytes": 250744,
+            "best_delivery_bytes": 8779,
+            "saved_bytes": 247348,
+            "saved_percent": 96.6
+        },
+        {
+            "file": "uploads/LIVING_ROOM_7-1.jpg",
+            "before_bytes": 254357,
+            "after_master_bytes": 249062,
+            "best_delivery_bytes": 7217,
+            "saved_bytes": 247140,
+            "saved_percent": 97.2
+        },
+        {
+            "file": "uploads/LIVING_ROOM_4-1.jpg",
+            "before_bytes": 253517,
+            "after_master_bytes": 247662,
+            "best_delivery_bytes": 10629,
+            "saved_bytes": 242888,
+            "saved_percent": 95.8
+        },
+        {
+            "file": "uploads/retail/retail-cosmetics-counter.jpg",
+            "before_bytes": 260930,
+            "after_master_bytes": 254891,
+            "best_delivery_bytes": 21477,
+            "saved_bytes": 239453,
+            "saved_percent": 91.8
+        },
+        {
+            "file": "uploads/MANDIR 01.jpg",
+            "before_bytes": 236433,
+            "after_master_bytes": 230856,
+            "best_delivery_bytes": 9515,
+            "saved_bytes": 226918,
+            "saved_percent": 96
+        },
+        {
+            "file": "uploads/1228-FORAM_BED_ROOM-2.jpg",
+            "before_bytes": 233628,
+            "after_master_bytes": 228237,
+            "best_delivery_bytes": 7766,
+            "saved_bytes": 225862,
+            "saved_percent": 96.7
+        },
+        {
+            "file": "uploads/LIVING_ROOM_8.jpg",
+            "before_bytes": 231004,
+            "after_master_bytes": 224958,
+            "best_delivery_bytes": 8515,
+            "saved_bytes": 222489,
+            "saved_percent": 96.3
+        },
+        {
+            "file": "uploads/retail/retail-furniture-showroom.jpg",
+            "before_bytes": 218485,
+            "after_master_bytes": 214877,
+            "best_delivery_bytes": 8979,
+            "saved_bytes": 209506,
+            "saved_percent": 95.9
+        },
+        {
+            "file": "uploads/retail/retail-fashion-boutique.jpg",
+            "before_bytes": 223189,
+            "after_master_bytes": 217750,
+            "best_delivery_bytes": 20767,
+            "saved_bytes": 202422,
+            "saved_percent": 90.7
+        },
+        {
+            "file": "uploads/retail/retail-electronics-store.jpg",
+            "before_bytes": 134374,
+            "after_master_bytes": 131326,
+            "best_delivery_bytes": 9092,
+            "saved_bytes": 125282,
+            "saved_percent": 93.2
+        },
+        {
+            "file": "uploads/branding/archevo-logo-light.png",
+            "before_bytes": 106344,
+            "after_master_bytes": 61851,
+            "best_delivery_bytes": 1926,
+            "saved_bytes": 104418,
+            "saved_percent": 98.2
+        },
+        {
+            "file": "uploads/branding/archevo-logo.png",
+            "before_bytes": 106344,
+            "after_master_bytes": 61851,
+            "best_delivery_bytes": 1926,
+            "saved_bytes": 104418,
+            "saved_percent": 98.2
+        },
+        {
+            "file": "uploads/branding/archevo-logo-dark.png",
+            "before_bytes": 105985,
+            "after_master_bytes": 62932,
+            "best_delivery_bytes": 4686,
+            "saved_bytes": 101299,
+            "saved_percent": 95.6
+        },
+        {
+            "file": "uploads/archevo design_02.png",
+            "before_bytes": 61851,
+            "after_master_bytes": 61851,
+            "best_delivery_bytes": 1926,
+            "saved_bytes": 59925,
+            "saved_percent": 96.9
+        },
+        {
+            "file": "uploads/archevo design_01.png",
+            "before_bytes": 62932,
+            "after_master_bytes": 62932,
+            "best_delivery_bytes": 4686,
+            "saved_bytes": 58246,
+            "saved_percent": 92.6
+        },
+        {
+            "file": "uploads/branding/archevo-icon.png",
+            "before_bytes": 46876,
+            "after_master_bytes": 45376,
+            "best_delivery_bytes": 2430,
+            "saved_bytes": 44446,
+            "saved_percent": 94.8
+        },
+        {
+            "file": "uploads/general/20260607_220035_e9e6ae47.jpg",
+            "before_bytes": 320548,
+            "after_master_bytes": 320548,
+            "best_delivery_bytes": 320548,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_231055_3796f3a0.png",
+            "before_bytes": 957113,
+            "after_master_bytes": 957113,
+            "best_delivery_bytes": 957113,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_000655_83f9076f.jpg",
+            "before_bytes": 60963,
+            "after_master_bytes": 60963,
+            "best_delivery_bytes": 60963,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_154911_c0527071.jpg",
+            "before_bytes": 320596,
+            "after_master_bytes": 320596,
+            "best_delivery_bytes": 320596,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_220343_2cae4ffd.jpg",
+            "before_bytes": 336699,
+            "after_master_bytes": 336699,
+            "best_delivery_bytes": 336699,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_000007_0afb0744.jpg",
+            "before_bytes": 246931,
+            "after_master_bytes": 246931,
+            "best_delivery_bytes": 246931,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_000036_f2ed4839.jpg",
+            "before_bytes": 672449,
+            "after_master_bytes": 672449,
+            "best_delivery_bytes": 672449,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_160126_10c7146d.jpg",
+            "before_bytes": 320596,
+            "after_master_bytes": 320596,
+            "best_delivery_bytes": 320596,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260617_213301_7fa25bd1.png",
+            "before_bytes": 1682879,
+            "after_master_bytes": 1682879,
+            "best_delivery_bytes": 1682879,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_233612_b8071150.jpg",
+            "before_bytes": 246931,
+            "after_master_bytes": 246931,
+            "best_delivery_bytes": 246931,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_153927_f901f6d9.jpg",
+            "before_bytes": 55633,
+            "after_master_bytes": 55633,
+            "best_delivery_bytes": 55633,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_113209_523de22f.jpg",
+            "before_bytes": 168917,
+            "after_master_bytes": 168917,
+            "best_delivery_bytes": 168917,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260608_121920_02445f1c.jpg",
+            "before_bytes": 58010,
+            "after_master_bytes": 58010,
+            "best_delivery_bytes": 58010,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_220404_699871cf.jpg",
+            "before_bytes": 91286,
+            "after_master_bytes": 91286,
+            "best_delivery_bytes": 91286,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_120300_084ee2a2.png",
+            "before_bytes": 31094,
+            "after_master_bytes": 31094,
+            "best_delivery_bytes": 31094,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_231230_2351f5fa.jpg",
+            "before_bytes": 247961,
+            "after_master_bytes": 247961,
+            "best_delivery_bytes": 247961,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_120800_5d5cb950.jpg",
+            "before_bytes": 450234,
+            "after_master_bytes": 450234,
+            "best_delivery_bytes": 450234,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/general/20260607_220127_5bbe4b49.jpg",
+            "before_bytes": 54130,
+            "after_master_bytes": 54130,
+            "best_delivery_bytes": 54130,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/about/20260607_214101_a922a4f1.jpg",
+            "before_bytes": 450234,
+            "after_master_bytes": 450234,
+            "best_delivery_bytes": 450234,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        },
+        {
+            "file": "uploads/about/20260607_214119_ddef4943.jpg",
+            "before_bytes": 408492,
+            "after_master_bytes": 408492,
+            "best_delivery_bytes": 408492,
+            "saved_bytes": 0,
+            "saved_percent": 0
+        }
+    ]
+}

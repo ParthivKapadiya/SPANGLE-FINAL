@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Resize uploads and generate width variants for responsive srcset.
+ * Resize uploads and generate responsive AVIF / WebP / JPEG variants.
  */
 final class ImageOptimizer
 {
@@ -11,7 +11,11 @@ final class ImageOptimizer
 
     public const MAX_MASTER_WIDTH = 1920;
 
-    public const JPEG_QUALITY = 84;
+    public const JPEG_QUALITY = 82;
+
+    public const WEBP_QUALITY = 82;
+
+    public const AVIF_QUALITY = 50;
 
     public static function isSupported(string $absPath): bool
     {
@@ -34,19 +38,19 @@ final class ImageOptimizer
             return;
         }
 
-    self::resizeToMaxWidth($absPath, self::MAX_MASTER_WIDTH);
-    self::generateWebpSibling($absPath);
-    if (self::variantsEnabled()) {
+        self::resizeToMaxWidth($absPath, self::MAX_MASTER_WIDTH);
+        self::generateModernSiblings($absPath);
+        if (self::variantsEnabled()) {
             self::generateVariants($absPath);
         }
     }
 
     /**
-     * @return array{processed: int, skipped: int, errors: int}
+     * @return array{processed: int, skipped: int, errors: int, bytes_before: int, bytes_after: int}
      */
     public static function optimizeDirectory(string $absDir, bool $recursive = true): array
     {
-        $stats = ['processed' => 0, 'skipped' => 0, 'errors' => 0];
+        $stats = ['processed' => 0, 'skipped' => 0, 'errors' => 0, 'bytes_before' => 0, 'bytes_after' => 0];
         if (!is_dir($absDir)) {
             return $stats;
         }
@@ -60,7 +64,7 @@ final class ImageOptimizer
                 continue;
             }
             $path = $file->getPathname();
-            if (preg_match('/-\d+w\.(jpe?g|png|webp)$/i', $path)) {
+            if (preg_match('/-\d+w\.(jpe?g|png|webp|avif)$/i', $path) || preg_match('/\.(avif|webp)$/i', $path)) {
                 continue;
             }
             if (!self::isSupported($path)) {
@@ -69,11 +73,15 @@ final class ImageOptimizer
                 continue;
             }
             try {
+                $before = (int) @filesize($path);
+                $stats['bytes_before'] += $before;
                 self::resizeToMaxWidth($path, self::MAX_MASTER_WIDTH);
-                self::generateWebpSibling($path);
+                self::generateModernSiblings($path);
                 if (self::variantsEnabled()) {
                     self::generateVariants($path);
                 }
+                $stats['bytes_after'] += (int) @filesize($path);
+                $stats['bytes_after'] += self::siblingBytesForMaster($path);
                 $stats['processed']++;
             } catch (Throwable $e) {
                 $stats['errors']++;
@@ -83,15 +91,29 @@ final class ImageOptimizer
         return $stats;
     }
 
-    public static function variantRelativePath(string $relPath, int $width): string
+    public static function variantRelativePath(string $relPath, int $width, ?string $formatExt = null): string
     {
         $relPath = str_replace('\\', '/', $relPath);
         $dot = strrpos($relPath, '.');
         if ($dot === false) {
-            return $relPath . '-' . $width . 'w';
+            $suffix = $formatExt ? '.' . ltrim($formatExt, '.') : '';
+
+            return $relPath . '-' . $width . 'w' . $suffix;
+        }
+
+        if ($formatExt !== null) {
+            return substr($relPath, 0, $dot) . '-' . $width . 'w.' . ltrim($formatExt, '.');
         }
 
         return substr($relPath, 0, $dot) . '-' . $width . 'w' . substr($relPath, $dot);
+    }
+
+    public static function modernSiblingRelativePath(string $relPath, string $formatExt): string
+    {
+        $relPath = str_replace('\\', '/', $relPath);
+        $replaced = preg_replace('/\.(jpe?g|png|webp|avif)$/i', '.' . ltrim($formatExt, '.'), $relPath);
+
+        return $replaced ?? $relPath;
     }
 
     public static function resizeToMaxWidth(string $absPath, int $maxWidth): void
@@ -118,28 +140,10 @@ final class ImageOptimizer
         self::saveImage($image, $absPath);
     }
 
-    public static function generateWebpSibling(string $absPath): void
+    public static function generateModernSiblings(string $absPath): void
     {
-        if (!function_exists('imagewebp') || !self::isSupported($absPath)) {
-            return;
-        }
-        $info = @getimagesize($absPath);
-        if ($info === false || (int) $info[2] === IMAGETYPE_WEBP) {
-            return;
-        }
-        $webpPath = preg_replace('/\.(jpe?g|png)$/i', '.webp', $absPath);
-        if ($webpPath === null || $webpPath === $absPath) {
-            return;
-        }
-        if (is_file($webpPath) && filemtime($webpPath) >= filemtime($absPath)) {
-            return;
-        }
-        $image = self::loadImage($absPath);
-        if ($image === null) {
-            return;
-        }
-        self::preserveAlpha($image, $absPath);
-        imagewebp($image, $webpPath, self::JPEG_QUALITY);
+        self::encodeSibling($absPath, 'webp');
+        self::encodeSibling($absPath, 'avif');
     }
 
     public static function generateVariants(string $absPath): void
@@ -176,7 +180,89 @@ final class ImageOptimizer
             self::preserveAlpha($resized, $absPath);
             imagecopyresampled($resized, $image, 0, 0, 0, 0, $targetW, $newH, $width, $height);
             self::saveImage($resized, $variantAbs);
+            self::encodeSibling($variantAbs, 'webp', $resized);
+            self::encodeSibling($variantAbs, 'avif', $resized);
         }
+    }
+
+    private static function encodeSibling(string $sourceAbs, string $format, ?GdImage $image = null): void
+    {
+        $destAbs = preg_replace('/\.(jpe?g|png|webp|avif)$/i', '.' . $format, $sourceAbs);
+        if ($destAbs === null || $destAbs === $sourceAbs) {
+            return;
+        }
+        if (is_file($destAbs) && filemtime($destAbs) >= filemtime($sourceAbs)) {
+            return;
+        }
+
+        $owned = false;
+        if ($image === null) {
+            $image = self::loadImage($sourceAbs);
+            $owned = true;
+        }
+        if ($image === null) {
+            return;
+        }
+
+        self::preserveAlpha($image, $sourceAbs);
+        $dir = dirname($destAbs);
+        if (!is_dir($dir)) {
+            @mkdir($dir, 0775, true);
+        }
+
+        if ($format === 'webp' && function_exists('imagewebp')) {
+            imagewebp($image, $destAbs, self::WEBP_QUALITY);
+
+            return;
+        }
+        if ($format === 'avif' && function_exists('imageavif')) {
+            imageavif($image, $destAbs, self::AVIF_QUALITY);
+
+            return;
+        }
+        if ($format === 'avif') {
+            self::encodeAvifViaCli($sourceAbs, $destAbs);
+        }
+    }
+
+    private static function encodeAvifViaCli(string $sourceAbs, string $destAbs): void
+    {
+        $avifenc = trim((string) shell_exec('command -v avifenc 2>/dev/null'));
+        if ($avifenc === '') {
+            return;
+        }
+        $cmd = escapeshellarg($avifenc) . ' -q ' . (int) self::AVIF_QUALITY
+            . ' --speed 6 ' . escapeshellarg($sourceAbs) . ' ' . escapeshellarg($destAbs) . ' 2>/dev/null';
+        @exec($cmd);
+    }
+
+    private static function siblingBytesForMaster(string $absPath): int
+    {
+        $bytes = 0;
+        foreach (['webp', 'avif'] as $ext) {
+            $sibling = preg_replace('/\.(jpe?g|png|webp|avif)$/i', '.' . $ext, $absPath);
+            if ($sibling && is_file($sibling)) {
+                $bytes += (int) @filesize($sibling);
+            }
+            $rel = self::relativeFromAbsolute($absPath);
+            if ($rel === '') {
+                continue;
+            }
+            foreach (self::VARIANT_WIDTHS as $width) {
+                foreach (['jpg', 'jpeg', 'png', 'webp', 'avif'] as $variantExt) {
+                    $variantRel = self::variantRelativePath($rel, $width, $variantExt === 'jpg' ? null : $variantExt);
+                    if ($variantExt === 'jpg') {
+                        $variantRel = self::variantRelativePath($rel, $width);
+                    }
+                    $variantAbs = SPANGLE_ROOT . '/' . $variantRel;
+                    if (is_file($variantAbs)) {
+                        $bytes += (int) @filesize($variantAbs);
+                    }
+                }
+            }
+        }
+
+        return $bytes;
     }
 
     private static function relativeFromAbsolute(string $absPath): string
@@ -227,7 +313,7 @@ final class ImageOptimizer
             return;
         }
         if ($type === IMAGETYPE_WEBP && function_exists('imagewebp')) {
-            imagewebp($image, $absPath, self::JPEG_QUALITY);
+            imagewebp($image, $absPath, self::WEBP_QUALITY);
 
             return;
         }
