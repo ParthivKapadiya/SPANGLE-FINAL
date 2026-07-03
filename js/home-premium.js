@@ -28,9 +28,18 @@
       }, 1200);
     }
 
+    var heroImg = document.querySelector('#hero-slider img.hero-slide.active');
+    if (heroImg && heroImg.complete && heroImg.naturalWidth > 0) {
+      done();
+      return;
+    }
+    if (heroImg) {
+      heroImg.addEventListener('load', done, { once: true });
+      heroImg.addEventListener('error', done, { once: true });
+    }
     if (document.readyState === 'complete') done();
-    else window.addEventListener('load', done, { once: true });
-    window.setTimeout(done, 3200);
+    else document.addEventListener('DOMContentLoaded', done, { once: true });
+    window.setTimeout(done, 2000);
   }
 
   /* —— Trust strip —— */

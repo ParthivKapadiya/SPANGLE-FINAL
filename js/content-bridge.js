@@ -100,6 +100,12 @@
       .join('/');
   }
 
+  function webpPathFor(path) {
+    var p = String(path || '').trim();
+    if (!p || /^https?:\/\//i.test(p) || /\.webp$/i.test(p)) return p;
+    return p.replace(/\.(jpe?g|png)$/i, '.webp');
+  }
+
   function mediaBaseUrl(data) {
     var root = typeof document !== 'undefined' ? document.documentElement : null;
     var explicit = root ? root.getAttribute('data-media-base') || '' : '';
@@ -149,9 +155,10 @@
     }
 
     var base = appBase();
-    var apiUrl = base + '/api/public-content.php?_=' + Date.now();
+    var cacheMode = isLocalHost() ? 'no-store' : 'default';
+    var apiUrl = base + '/api/public-content.php';
 
-    return fetch(apiUrl, { credentials: 'same-origin', cache: 'no-store' })
+    return fetch(apiUrl, { credentials: 'same-origin', cache: cacheMode })
       .then(function (r) {
         if (!r.ok) throw new Error('api');
         return r.json();
@@ -166,7 +173,7 @@
         return data;
       })
       .catch(function () {
-        return fetch(base + '/content/site.json?_=' + Date.now(), { credentials: 'same-origin', cache: 'no-store' })
+        return fetch(base + '/content/site.json', { credentials: 'same-origin', cache: cacheMode })
           .then(function (r2) {
             if (!r2.ok) throw new Error('site.json');
             return r2.json();
@@ -714,15 +721,21 @@
     slides.forEach(function (s, i) {
       var img = document.createElement('img');
       var slideSrc = publicMediaPath(s.src);
+      var slideUrl = mediaSrc(slideSrc, data);
+      var webpUrl = mediaSrc(webpPathFor(slideSrc), data);
       img.className = 'hero-slide' + (i === 0 ? ' active' : '');
-      img.src = slideSrc;
+      if (i === 0) {
+        img.src = webpUrl;
+        img.setAttribute('data-img-fallback', slideUrl);
+      } else {
+        img.setAttribute('data-lazy-src', slideUrl);
+      }
       img.alt = s.alt || s.description || 'Archevo Design architecture and interior project';
       img.width = 1920;
       img.height = 1080;
       img.decoding = 'async';
-      if (i !== 0) img.loading = 'lazy';
-      img.setAttribute('aria-hidden', i === 0 ? 'false' : 'true');
       if (i === 0) img.setAttribute('fetchpriority', 'high');
+      img.setAttribute('aria-hidden', i === 0 ? 'false' : 'true');
       var next = slides[(i + 1) % slides.length];
       if (next && next.src) img.setAttribute('data-hero-fallback', publicMediaPath(next.src));
       slider.insertBefore(img, anchor);
@@ -730,6 +743,9 @@
 
     setTimeout(function () {
       document.dispatchEvent(new CustomEvent('spangle:hero-slides-rendered', { detail: { count: slides.length } }));
+      if (window.SpanglePerf && window.SpanglePerf.wireImgFallbacks) {
+        window.SpanglePerf.wireImgFallbacks();
+      }
     }, 0);
   }
 

@@ -8,7 +8,7 @@ declare(strict_types=1);
 require_once dirname(__DIR__) . '/includes/bootstrap.php';
 
 header('Content-Type: application/javascript; charset=UTF-8');
-header('Cache-Control: no-store, no-cache, must-revalidate');
+header('Cache-Control: public, max-age=300, stale-while-revalidate=600');
 
 try {
     $pdo = Database::connection($configDb);

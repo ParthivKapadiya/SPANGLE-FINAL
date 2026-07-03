@@ -34,8 +34,9 @@ final class ImageOptimizer
             return;
         }
 
-        self::resizeToMaxWidth($absPath, self::MAX_MASTER_WIDTH);
-        if (self::variantsEnabled()) {
+    self::resizeToMaxWidth($absPath, self::MAX_MASTER_WIDTH);
+    self::generateWebpSibling($absPath);
+    if (self::variantsEnabled()) {
             self::generateVariants($absPath);
         }
     }
@@ -69,6 +70,7 @@ final class ImageOptimizer
             }
             try {
                 self::resizeToMaxWidth($path, self::MAX_MASTER_WIDTH);
+                self::generateWebpSibling($path);
                 if (self::variantsEnabled()) {
                     self::generateVariants($path);
                 }
@@ -114,6 +116,30 @@ final class ImageOptimizer
         }
 
         self::saveImage($image, $absPath);
+    }
+
+    public static function generateWebpSibling(string $absPath): void
+    {
+        if (!function_exists('imagewebp') || !self::isSupported($absPath)) {
+            return;
+        }
+        $info = @getimagesize($absPath);
+        if ($info === false || (int) $info[2] === IMAGETYPE_WEBP) {
+            return;
+        }
+        $webpPath = preg_replace('/\.(jpe?g|png)$/i', '.webp', $absPath);
+        if ($webpPath === null || $webpPath === $absPath) {
+            return;
+        }
+        if (is_file($webpPath) && filemtime($webpPath) >= filemtime($absPath)) {
+            return;
+        }
+        $image = self::loadImage($absPath);
+        if ($image === null) {
+            return;
+        }
+        self::preserveAlpha($image, $absPath);
+        imagewebp($image, $webpPath, self::JPEG_QUALITY);
     }
 
     public static function generateVariants(string $absPath): void

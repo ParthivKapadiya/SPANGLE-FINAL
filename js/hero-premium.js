@@ -291,9 +291,9 @@
     var slides = slider.querySelectorAll('img.hero-slide');
     slides.forEach(function (img, i) {
       if (i === 0) return;
-      var src = img.getAttribute('src');
-      if (!src) return;
-      img.dataset.lazySrc = src;
+      var lazy = img.getAttribute('data-lazy-src') || img.getAttribute('src');
+      if (!lazy) return;
+      img.dataset.lazySrc = lazy;
       img.removeAttribute('src');
     });
     function loadNext(index) {
@@ -713,6 +713,10 @@
   initCtaInteractions();
   initScrollLuxury();
   observeImpactStats();
+  lazyHeroSlides();
+  if (window.SpanglePerf && window.SpanglePerf.wireImgFallbacks) {
+    window.SpanglePerf.wireImgFallbacks();
+  }
 
   window.SpangleHero = {
     renderGlassStats: renderGlassStats,

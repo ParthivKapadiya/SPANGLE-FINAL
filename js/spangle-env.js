@@ -1,5 +1,6 @@
 /**
- * Sets data-public-base (localhost) and data-media-base (Vercel/static demo) before site scripts run.
+ * Sets data-public-base (localhost) and data-media-base (Vercel/static demo).
+ * Wires WebP → JPEG fallbacks for images with data-img-fallback.
  */
 (function () {
   'use strict';
@@ -31,36 +32,58 @@
     return mediaBase.replace(/\/$/, '');
   }
 
-  if (isStaticDemo) {
-    root.setAttribute('data-media-base', readMediaBase());
-    return;
-  }
-
-  if (!isLocal) {
-    return;
-  }
-
-  var scripts = document.getElementsByTagName('script');
-  var i;
-  var src;
-  var base;
-
-  for (i = scripts.length - 1; i >= 0; i--) {
-    src = scripts[i].getAttribute('src') || '';
-    if (src.indexOf('content-bridge') !== -1 || src.indexOf('site-data') !== -1) {
-      try {
-        base = new URL(src, window.location.href).href.replace(
-          /\/(js\/content-bridge\.js|api\/site-data\.js\.php|js\/site-data-bootstrap\.js)(\?.*)?$/i,
-          ''
+  function wireImgFallbacks() {
+    var imgs = document.querySelectorAll('img[data-img-fallback]');
+    for (var i = 0; i < imgs.length; i++) {
+      (function (img) {
+        if (img.getAttribute('data-img-fb-wired') === '1') return;
+        img.setAttribute('data-img-fb-wired', '1');
+        img.addEventListener(
+          'error',
+          function () {
+            var fb = img.getAttribute('data-img-fallback');
+            if (!fb || img.getAttribute('src') === fb) return;
+            img.setAttribute('src', fb);
+          },
+          { once: true }
         );
-        root.setAttribute('data-public-base', base);
-        return;
-      } catch (e) {
-        break;
-      }
+      })(imgs[i]);
     }
   }
 
-  base = window.location.origin + window.location.pathname.replace(/\/[^/]*$/, '');
-  root.setAttribute('data-public-base', base.replace(/\/$/, ''));
+  if (isStaticDemo) {
+    root.setAttribute('data-media-base', readMediaBase());
+  } else if (isLocal) {
+    var scripts = document.getElementsByTagName('script');
+    var base;
+    var src;
+    var j;
+    for (j = scripts.length - 1; j >= 0; j--) {
+      src = scripts[j].getAttribute('src') || '';
+      if (src.indexOf('spangle-env') !== -1 || src.indexOf('content-bridge') !== -1) {
+        try {
+          base = new URL(src, window.location.href).href.replace(
+            /\/(js\/spangle-env\.js|js\/content-bridge\.js)(\?.*)?$/i,
+            ''
+          );
+          root.setAttribute('data-public-base', base);
+          break;
+        } catch (e) {
+          break;
+        }
+      }
+    }
+    if (!root.getAttribute('data-public-base')) {
+      base = window.location.origin + window.location.pathname.replace(/\/[^/]*$/, '');
+      root.setAttribute('data-public-base', base.replace(/\/$/, ''));
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', wireImgFallbacks);
+  } else {
+    wireImgFallbacks();
+  }
+
+  window.SpanglePerf = { wireImgFallbacks: wireImgFallbacks };
 })();

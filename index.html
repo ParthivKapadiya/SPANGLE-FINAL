@@ -19,17 +19,20 @@
   <link rel="icon" href="uploads/branding/archevo-icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="uploads/branding/archevo-icon.png" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preload" href="uploads/ENTRY.webp" as="image" type="image/webp" fetchpriority="high" />
   <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="fonts/fonts.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="style.css?v=20" />
-  <link rel="stylesheet" href="css/header-lux.css?v=30" />
-  <link rel="stylesheet" href="css/hero-premium.css?v=18" />
-  <link rel="stylesheet" href="css/home-premium.css?v=22" />
-  <link rel="stylesheet" href="css/work-projects.css?v=15" />
-  <link rel="stylesheet" href="css/conversion-ux.css?v=11" />
+  <link rel="stylesheet" href="style.css?v=21" />
+  <link rel="stylesheet" href="css/header-lux.css?v=31" />
+  <link rel="stylesheet" href="css/hero-premium.css?v=19" />
+  <link rel="stylesheet" href="css/home-premium.css?v=23" />
+  <link rel="stylesheet" href="css/work-projects.css?v=16" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="css/work-projects.css?v=16" /></noscript>
+  <link rel="stylesheet" href="css/conversion-ux.css?v=12" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="css/conversion-ux.css?v=12" /></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -103,10 +106,10 @@
         <div class="hero-media-wrap" aria-hidden="true">
           <video class="hero-video" id="hero-video" muted loop playsinline poster="uploads/ENTRY.jpg" preload="none"></video>
         </div>
-        <img src="uploads/ENTRY.jpg" class="hero-slide active" alt="Archevo Design — entry and foyer" width="1920" height="1080" fetchpriority="high" decoding="async" data-hero-fallback="uploads/1228_HARESHBHAI_LIVING_5.jpg" />
-        <img src="uploads/1228_HARESHBHAI_LIVING_5.jpg" class="hero-slide" alt="Living room interior by Archevo Design" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg" />
-        <img src="uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg" class="hero-slide" alt="Residential interior project" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/LIVING%2001.jpg" />
-        <img src="uploads/LIVING%2001.jpg" class="hero-slide" alt="Modern living space" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/ENTRY.jpg" />
+        <img src="uploads/ENTRY.webp" data-img-fallback="uploads/ENTRY.jpg" class="hero-slide active" alt="Archevo Design — entry and foyer" width="1920" height="1080" fetchpriority="high" decoding="async" data-hero-fallback="uploads/1228_HARESHBHAI_LIVING_5.jpg" />
+        <img data-lazy-src="uploads/1228_HARESHBHAI_LIVING_5.jpg" class="hero-slide" alt="Living room interior by Archevo Design" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg" />
+        <img data-lazy-src="uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg" class="hero-slide" alt="Residential interior project" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/LIVING%2001.jpg" />
+        <img data-lazy-src="uploads/LIVING%2001.jpg" class="hero-slide" alt="Modern living space" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/ENTRY.jpg" />
         <div class="hero-scrim" aria-hidden="true"></div>
         <div class="hero-vignette" aria-hidden="true"></div>
         <div class="hero-bottom-fade" aria-hidden="true"></div>
@@ -684,16 +687,14 @@
   <link rel="stylesheet" href="css/admin-access.css?v=8" />
   <script src="js/admin-access.js?v=8" defer></script>
 
-  <script src="js/spangle-env.js?v=12"></script>
-  <script src="js/site-data-bootstrap.js?v=1"></script>
-  <script src="api/site-data.js.php"></script>
-  <script src="site.js?v=11" defer></script>
-  <script src="js/motion.js?v=11" defer></script>
-  <script src="js/ux.js?v=11" defer></script>
-  <script src="js/work-projects.js?v=21" defer></script>
-  <script src="js/content-bridge.js?v=25" defer></script>
-  <script src="js/consultation-modal.js?v=11" defer></script>
-  <script src="js/hero-premium.js?v=20" defer></script>
-  <script src="js/home-premium.js?v=21" defer></script>
+  <script src="js/spangle-env.js?v=13" defer></script>
+  <script src="site.js?v=12" defer></script>
+  <script src="js/motion.js?v=12" defer></script>
+  <script src="js/ux.js?v=12" defer></script>
+  <script src="js/work-projects.js?v=23" defer></script>
+  <script src="js/content-bridge.js?v=26" defer></script>
+  <script src="js/consultation-modal.js?v=12" defer></script>
+  <script src="js/hero-premium.js?v=21" defer></script>
+  <script src="js/home-premium.js?v=22" defer></script>
 </body>
 </html>
