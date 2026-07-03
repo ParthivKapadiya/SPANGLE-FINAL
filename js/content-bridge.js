@@ -704,6 +704,41 @@
     });
   }
 
+  function normalizeHeroFile(path) {
+    var name = String(path || '').trim().replace(/\\/g, '/');
+    if (name.indexOf('/') !== -1) name = name.split('/').pop() || name;
+    try {
+      name = decodeURIComponent(name);
+    } catch (e) {
+      /* keep */
+    }
+    return name.toLowerCase().replace(/\.(jpe?g|png|webp)$/i, '');
+  }
+
+  function heroSrcsetFor(path, data) {
+    var base = publicMediaPath(path);
+    if (!base || /\.webp$/i.test(base)) return { src: mediaSrc(base, data), srcset: '', sizes: '' };
+    var stem = base.replace(/\.(jpe?g|png)$/i, '');
+    var w1280 = mediaSrc(stem + '-1280w.jpg', data);
+    var master = mediaSrc(base, data);
+    return {
+      src: master,
+      srcset: w1280 + ' 1280w, ' + master + ' 1920w',
+      sizes: '100vw',
+    };
+  }
+
+  function activeHeroMatchesCms(slider, slides) {
+    var active = slider.querySelector('img.hero-slide.active') || slider.querySelector('img.hero-slide');
+    if (!active || !slides[0] || !slides[0].src) return false;
+    var activeSrc =
+      active.getAttribute('src') ||
+      active.getAttribute('data-img-fallback') ||
+      active.getAttribute('data-lazy-src') ||
+      '';
+    return normalizeHeroFile(activeSrc) === normalizeHeroFile(slides[0].src);
+  }
+
   function renderHeroSlides(data) {
     var slider = $('#hero-slider');
     if (!slider || !data.heroSlides || !data.heroSlides.length) return;
@@ -713,6 +748,13 @@
     });
     if (!slides.length) return;
 
+    if (activeHeroMatchesCms(slider, slides)) {
+      setTimeout(function () {
+        document.dispatchEvent(new CustomEvent('spangle:hero-slides-rendered', { detail: { count: slides.length } }));
+      }, 0);
+      return;
+    }
+
     $$('img.hero-slide', slider).forEach(function (img) {
       img.remove();
     });
@@ -721,19 +763,23 @@
     slides.forEach(function (s, i) {
       var img = document.createElement('img');
       var slideSrc = publicMediaPath(s.src);
-      var slideUrl = mediaSrc(slideSrc, data);
-      var webpUrl = mediaSrc(webpPathFor(slideSrc), data);
+      var hero = heroSrcsetFor(slideSrc, data);
+      var slideUrl = hero.src;
       img.className = 'hero-slide' + (i === 0 ? ' active' : '');
       if (i === 0) {
-        img.src = webpUrl;
-        img.setAttribute('data-img-fallback', slideUrl);
+        img.src = slideUrl;
+        if (hero.srcset) {
+          img.setAttribute('srcset', hero.srcset);
+          img.setAttribute('sizes', hero.sizes);
+        }
+        img.setAttribute('decoding', 'sync');
       } else {
         img.setAttribute('data-lazy-src', slideUrl);
+        img.setAttribute('decoding', 'async');
       }
       img.alt = s.alt || s.description || 'Archevo Design architecture and interior project';
       img.width = 1920;
       img.height = 1080;
-      img.decoding = 'async';
       if (i === 0) img.setAttribute('fetchpriority', 'high');
       img.setAttribute('aria-hidden', i === 0 ? 'false' : 'true');
       var next = slides[(i + 1) % slides.length];

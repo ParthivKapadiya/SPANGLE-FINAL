@@ -19,9 +19,8 @@
   <link rel="icon" href="uploads/branding/archevo-icon.png" type="image/png" />
   <link rel="apple-touch-icon" href="uploads/branding/archevo-icon.png" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-  <link rel="preload" href="uploads/ENTRY.webp" as="image" type="image/webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="uploads/ENTRY.jpg" imagesrcset="uploads/ENTRY-1280w.jpg 1280w, uploads/ENTRY.jpg 1920w" imagesizes="100vw" fetchpriority="high" />
   <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="fonts/fonts.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /></noscript>
@@ -106,7 +105,7 @@
         <div class="hero-media-wrap" aria-hidden="true">
           <video class="hero-video" id="hero-video" muted loop playsinline poster="uploads/ENTRY.jpg" preload="none"></video>
         </div>
-        <img src="uploads/ENTRY.webp" data-img-fallback="uploads/ENTRY.jpg" class="hero-slide active" alt="Archevo Design — entry and foyer" width="1920" height="1080" fetchpriority="high" decoding="async" data-hero-fallback="uploads/1228_HARESHBHAI_LIVING_5.jpg" />
+        <img src="uploads/ENTRY.jpg" srcset="uploads/ENTRY-1280w.jpg 1280w, uploads/ENTRY.jpg 1920w" sizes="100vw" class="hero-slide active" alt="Archevo Design — entry and foyer" width="1920" height="1080" fetchpriority="high" decoding="sync" data-hero-fallback="uploads/1228_HARESHBHAI_LIVING_5.jpg" />
         <img data-lazy-src="uploads/1228_HARESHBHAI_LIVING_5.jpg" class="hero-slide" alt="Living room interior by Archevo Design" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg" />
         <img data-lazy-src="uploads/1159-VISALBHAI%20RAMPARIYA-5.jpg" class="hero-slide" alt="Residential interior project" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/LIVING%2001.jpg" />
         <img data-lazy-src="uploads/LIVING%2001.jpg" class="hero-slide" alt="Modern living space" width="1920" height="1080" decoding="async" data-hero-fallback="uploads/ENTRY.jpg" />
@@ -692,9 +691,9 @@
   <script src="js/motion.js?v=12" defer></script>
   <script src="js/ux.js?v=12" defer></script>
   <script src="js/work-projects.js?v=23" defer></script>
-  <script src="js/content-bridge.js?v=26" defer></script>
+  <script src="js/content-bridge.js?v=27" defer></script>
   <script src="js/consultation-modal.js?v=12" defer></script>
-  <script src="js/hero-premium.js?v=21" defer></script>
-  <script src="js/home-premium.js?v=22" defer></script>
+  <script src="js/hero-premium.js?v=22" defer></script>
+  <script src="js/home-premium.js?v=23" defer></script>
 </body>
 </html>

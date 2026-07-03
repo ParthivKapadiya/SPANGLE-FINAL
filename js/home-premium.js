@@ -21,6 +21,12 @@
     curtain.setAttribute('aria-hidden', 'true');
     document.body.prepend(curtain);
 
+    var heroImg = document.querySelector('#hero-slider img.hero-slide.active');
+
+    function heroPainted() {
+      return heroImg && heroImg.complete && heroImg.naturalWidth > 0;
+    }
+
     function done() {
       document.body.classList.add('is-loaded');
       window.setTimeout(function () {
@@ -28,18 +34,16 @@
       }, 1200);
     }
 
-    var heroImg = document.querySelector('#hero-slider img.hero-slide.active');
-    if (heroImg && heroImg.complete && heroImg.naturalWidth > 0) {
+    if (heroPainted()) {
       done();
       return;
     }
     if (heroImg) {
       heroImg.addEventListener('load', done, { once: true });
-      heroImg.addEventListener('error', done, { once: true });
     }
-    if (document.readyState === 'complete') done();
-    else document.addEventListener('DOMContentLoaded', done, { once: true });
-    window.setTimeout(done, 2000);
+    window.setTimeout(function () {
+      if (!document.body.classList.contains('is-loaded')) done();
+    }, 2500);
   }
 
   /* —— Trust strip —— */

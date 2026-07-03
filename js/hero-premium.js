@@ -717,6 +717,24 @@
   if (window.SpanglePerf && window.SpanglePerf.wireImgFallbacks) {
     window.SpanglePerf.wireImgFallbacks();
   }
+  wireHeroSrcsetFallback();
+
+  function wireHeroSrcsetFallback() {
+    var img = document.querySelector('#hero-slider img.hero-slide.active');
+    if (!img || img.getAttribute('data-srcset-fb') === '1') return;
+    img.setAttribute('data-srcset-fb', '1');
+    img.addEventListener(
+      'error',
+      function () {
+        if (!img.getAttribute('srcset')) return;
+        var fallback = img.getAttribute('src') || 'uploads/ENTRY.jpg';
+        img.removeAttribute('srcset');
+        img.removeAttribute('sizes');
+        img.src = fallback;
+      },
+      { once: true }
+    );
+  }
 
   window.SpangleHero = {
     renderGlassStats: renderGlassStats,
