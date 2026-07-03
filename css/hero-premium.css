@@ -115,6 +115,14 @@
   display: block;
 }
 
+.hero--premium img.hero-slide-media.hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
 .hero--premium picture.hero-slide-media img.hero-slide {
   position: absolute;
   inset: 0;

@@ -298,6 +298,7 @@ final class SiteContent
         return [
             'version' => 2,
             'source' => 'mysql',
+            'modernImageDelivery' => (bool) app_config('modern_image_delivery', false),
             'publicBase' => local_public_base(trim((string) ($s['public_base'] ?? ''))),
             'siteName' => $s['site_name'] ?? 'Archevo Design',
             'tagline' => $s['tagline'] ?? 'Architecture & Interiors',

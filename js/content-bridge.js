@@ -117,9 +117,25 @@
     return ext === 'jpeg' ? 'jpg' : ext;
   }
 
+  function modernImagesEnabled() {
+    var data = window.__SPANGLE_SITE__ || {};
+    if (data.modernImageDelivery === true) return true;
+    return document.documentElement.getAttribute('data-modern-images') === '1';
+  }
+
   function responsiveBundleFromPath(path, data, sizes) {
     sizes = sizes || '(max-width: 768px) 100vw, 50vw';
     var base = publicMediaPath(path);
+    var masterSrc = mediaSrc(base || path, data);
+    if (!modernImagesEnabled()) {
+      return {
+        src: masterSrc,
+        srcset: '',
+        srcsetWebp: '',
+        srcsetAvif: '',
+        sizes: sizes,
+      };
+    }
     if (!base || /^https?:\/\//i.test(base)) {
       return {
         src: mediaSrc(path, data),
@@ -155,6 +171,15 @@
 
   function responsiveBundleFromProject(p, data, defaultSizes) {
     defaultSizes = defaultSizes || '(max-width: 900px) 100vw, 50vw';
+    if (!modernImagesEnabled()) {
+      return {
+        src: (p && p.heroImage) || '',
+        srcset: '',
+        srcsetWebp: '',
+        srcsetAvif: '',
+        sizes: (p && p.heroSizes) || defaultSizes,
+      };
+    }
     if (p && (p.heroSrcset || p.heroSrcsetWebp || p.heroSrcsetAvif)) {
       return {
         src: p.heroImage || '',
@@ -169,6 +194,9 @@
 
   function pictureImgHtml(bundle, imgAttrs) {
     imgAttrs = imgAttrs || '';
+    if (!modernImagesEnabled()) {
+      return '<img src="' + esc(bundle.src) + '"' + imgAttrs + ' />';
+    }
     var html = '<picture class="responsive-picture">';
     if (bundle.srcsetAvif) {
       html +=
@@ -200,7 +228,7 @@
     var alt = slide.alt || slide.description || 'Archevo Design architecture and interior project';
     var next = null;
 
-    if (index === 0) {
+    if (index === 0 && modernImagesEnabled()) {
       var pic = document.createElement('picture');
       pic.className = 'hero-slide-media';
       if (bundle.srcsetAvif) {
