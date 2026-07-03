@@ -170,6 +170,20 @@
     return (window.location.origin + path).replace(/\/$/, '');
   }
 
+  function mediaBase() {
+    var root = document.documentElement;
+    var explicit = root.getAttribute('data-media-base') || '';
+    var data = window.__SPANGLE_SITE__ || {};
+    if (!explicit && data.mediaBase) {
+      explicit = data.mediaBase;
+    }
+    explicit = String(explicit || '').trim().replace(/\/$/, '');
+    if (explicit) {
+      return explicit;
+    }
+    return publicBase();
+  }
+
   function imageSrc(path) {
     if (!path) path = 'uploads/ENTRY.jpg';
     var p = String(path).trim();
@@ -185,6 +199,11 @@
       }
     });
     var rel = parts.join('/');
+    var external = mediaBase();
+    var pageOrigin = window.location.origin.replace(/\/$/, '');
+    if (external && external !== pageOrigin && external !== publicBase()) {
+      return external + '/' + rel;
+    }
     if (!isLocalHost() && /^uploads\//i.test(rel)) {
       return '/' + rel;
     }

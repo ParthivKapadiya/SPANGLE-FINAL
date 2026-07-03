@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://www.archevoinfra.com/uploads/:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

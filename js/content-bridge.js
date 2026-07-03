@@ -100,11 +100,24 @@
       .join('/');
   }
 
+  function mediaBaseUrl(data) {
+    var root = typeof document !== 'undefined' ? document.documentElement : null;
+    var explicit = root ? root.getAttribute('data-media-base') || '' : '';
+    if (!explicit && data && data.mediaBase) {
+      explicit = data.mediaBase;
+    }
+    explicit = String(explicit || '').trim().replace(/\/$/, '');
+    if (explicit) {
+      return explicit;
+    }
+    return baseUrl(data);
+  }
+
   function mediaSrc(path, data) {
     if (!path) return '';
     var p = publicMediaPath(path);
     if (/^https?:\/\//i.test(p)) return p;
-    var b = baseUrl(data || window.__SPANGLE_SITE__ || {}).replace(/\/$/, '');
+    var b = mediaBaseUrl(data || window.__SPANGLE_SITE__ || {}).replace(/\/$/, '');
     if (!b) return p;
     return b + '/' + p.replace(/^\//, '');
   }
