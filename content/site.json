@@ -1,0 +1,798 @@
+{
+    "version": 2,
+    "source": "mysql",
+    "modernImageDelivery": false,
+    "publicBase": "http://localhost",
+    "siteName": "Archevo Design",
+    "tagline": "Architecture & Interiors",
+    "branding": {
+        "logo": "uploads/branding/archevo-logo.png",
+        "logoLight": "uploads/branding/archevo-logo-light.png",
+        "logoDark": "uploads/branding/archevo-logo-dark.png",
+        "favicon": "uploads/branding/archevo-icon.png",
+        "brandName": "SPANGLE",
+        "brandLine": "Integrated Design & Build",
+        "footerBlurbHtml": "<p>Archevo Design — end-to-end architecture, civil construction, interiors, and turnkey project management from Rajkot, Gujarat.</p>",
+        "footerCopyright": "© 2026 Archevo Design · Archevo Infra Edge Pvt Ltd",
+        "footerAgencyCredit": ""
+    },
+    "navigation": {
+        "studio": {
+            "label": "Studio",
+            "href": "studio.html"
+        },
+        "services": {
+            "label": "Services",
+            "href": "services.html"
+        },
+        "work": {
+            "label": "Work",
+            "href": "work.html"
+        },
+        "process": {
+            "label": "Process",
+            "href": "process.html"
+        },
+        "contact": {
+            "label": "Contact",
+            "href": "contact.html"
+        },
+        "enquire": {
+            "label": "Enquire",
+            "href": "contact.html"
+        }
+    },
+    "contact": {
+        "phoneE164": "",
+        "phoneDisplay": "",
+        "email": "",
+        "addressLine": "",
+        "whatsappDigits": "",
+        "whatsappPrefill": "",
+        "contactSectionTitle": "",
+        "contactSectionLead": "",
+        "contactPageTitle": "",
+        "contactPageLead": "",
+        "websiteUrl": ""
+    },
+    "social": {
+        "instagram": "",
+        "facebook": "",
+        "linkedin": "",
+        "youtube": ""
+    },
+    "analytics": {
+        "gaId": "",
+        "gscMeta": ""
+    },
+    "maps": {
+        "embedUrl": "",
+        "title": ""
+    },
+    "seo": {
+        "organizationDescription": "",
+        "defaultOgImage": ""
+    },
+    "copy": {
+        "home_hero_btn_primary_text": "Start Your Project",
+        "home_hero_btn_primary_url": "#consult",
+        "home_hero_btn_secondary_text": "View Our Work",
+        "home_hero_btn_secondary_url": "work.html",
+        "home_hero_scroll_text": "Discover",
+        "home_link_about_text": "Meet the studio",
+        "home_link_about_url": "studio.html",
+        "home_link_services_text": "Explore services",
+        "home_link_services_url": "services.html",
+        "home_link_work_text": "Full portfolio",
+        "home_link_work_url": "work.html",
+        "home_link_process_text": "Detailed methodology",
+        "home_link_process_url": "process.html",
+        "studio_cta_text": "See how we translate intent into drawings, models, and built work.",
+        "studio_cta_btn_text": "Book a consultation",
+        "studio_cta_btn_url": "contact.html",
+        "studio_cta_btn2_text": "View our work",
+        "studio_cta_btn2_url": "work.html",
+        "services_cta_eyebrow": "Next project",
+        "services_cta_title": "Let's Build Something Extraordinary.",
+        "services_cta_lead": "Share your site, scope, and timeline — we will recommend design-only, approval support, or full turnkey delivery.",
+        "services_cta_sub": "Architecture · Interiors · Construction · Turnkey Delivery",
+        "services_cta_btn_text": "Book consultation",
+        "services_cta_btn_url": "contact.html",
+        "services_cta_btn2_text": "Get project estimate",
+        "services_cta_btn2_url": "contact.html",
+        "services_faq_eyebrow": "",
+        "services_faq_title": "",
+        "work_cta_text": "Discuss a commission with the studio.",
+        "work_cta_btn_text": "Start a project",
+        "work_cta_btn_url": "contact.html",
+        "work_cta_final_eyebrow": "Next project",
+        "work_cta_final_title": "Ready To Build Something Exceptional?",
+        "work_cta_final_sub": "Architecture.\nInteriors.\nConstruction.\nTurnkey Delivery.",
+        "work_cta_final_btn_text": "Start Your Project",
+        "work_cta_final_btn2_text": "Book Consultation",
+        "work_featured_eyebrow": "Featured commission",
+        "work_stats_eyebrow": "Experience",
+        "work_stats_title": "Built on measurable impact",
+        "work_categories_eyebrow": "Disciplines",
+        "work_categories_title": "Explore by category",
+        "work_testimonials_eyebrow": "Clients",
+        "work_testimonials_title": "Trusted for execution & design",
+        "work_timeline_eyebrow": "Growth",
+        "work_timeline_title": "A decade of delivery",
+        "work_timeline_intro": "Projects completed year by year — evidence of sustained practice and expanding scope.",
+        "work_trust_eyebrow": "Why Archevo",
+        "work_trust_title": "Why clients choose Archevo",
+        "work_filter_all": "All",
+        "work_filter_residential": "Residential",
+        "work_filter_commercial": "Commercial",
+        "work_filter_retail": "Retail",
+        "process_cta_eyebrow": "Next step",
+        "process_cta_title": "Let's Build With Confidence.",
+        "process_cta_sub": "Architecture · Interiors · Construction · Delivered Through A Proven Process",
+        "process_cta_text": "Request a PDF overview of deliverables and typical timelines for your project type.",
+        "process_cta_btn_text": "Book consultation",
+        "process_cta_btn_url": "contact.html",
+        "process_cta_btn2_text": "Discuss your project",
+        "process_cta_btn2_url": "contact.html",
+        "process_faq_eyebrow": "",
+        "process_faq_title": "",
+        "contact_cta_title": "Let's Build Your Vision Together",
+        "contact_cta_sub": "Architecture · Interiors · Construction · Turnkey Delivery",
+        "contact_cta_btn_text": "Book consultation",
+        "contact_cta_btn_url": "#cnt-enquiry-form",
+        "contact_cta_btn2_text": "Start your project",
+        "contact_cta_btn2_url": "#cnt-enquiry-form",
+        "contact_wa_lead": "Prefer a quick chat? Message us on WhatsApp — we typically reply within a few hours on business days.",
+        "thanks_eyebrow": "Enquiry received",
+        "thanks_title": "Thank you",
+        "thanks_note_html": "Your message has been sent. We typically reply within two business days.",
+        "thanks_note_php_html": "Your enquiry was saved. We typically reply within two business days.",
+        "thanks_btn_home_text": "Back to home",
+        "thanks_btn_work_text": "View work",
+        "form_label_name": "Name",
+        "form_label_email": "Email",
+        "form_label_phone": "Phone",
+        "form_label_project_type": "Project type",
+        "form_label_message": "Message",
+        "form_placeholder_name": "Your name",
+        "form_placeholder_email": "you@email.com",
+        "form_placeholder_phone": "+91 …",
+        "form_placeholder_project_type": "Residence / Office / Retail…",
+        "form_placeholder_message": "Site location, approximate area, timeline, budget band…",
+        "form_note_contact": "We respond within two business days. Your details are stored securely for the studio team.",
+        "form_submit_text": "Send enquiry",
+        "legal_privacy_html": "<p class=\"section-lead\">Last updated: January 2026. This policy describes how Archevo Design and Archevo Infra Edge Pvt Ltd (“we”) handle information when you use this website or contact us.</p><h2>Information we collect</h2><p>When you submit an enquiry through our website contact form, we collect the details you provide (such as your name, email address, phone number if given, project type if given, and message). Each submission is stored securely on our server and a notification is emailed to our studio team so we can respond. If you contact us directly by email or phone, we receive the information you choose to share.</p><h2>How we use it</h2><p>We use contact information only to respond to enquiries, prepare proposals, and manage projects. We do not sell personal data.</p><h2>Retention</h2><p>Enquiry records are kept for as long as needed to fulfil our contract and legal obligations, then deleted or anonymised according to our internal policy.</p><h2>Your rights</h2><p>Depending on applicable law, you may request access, correction, or deletion of your personal data. Contact <a href=\"mailto:archevodesign6@gmail.com\">archevodesign6@gmail.com</a>.</p><h2>Changes</h2><p>We may update this page periodically. Continued use of the site after changes constitutes acceptance of the updated policy.</p>",
+        "legal_terms_html": "<p class=\"section-lead\">By using this website you agree to these terms. Content, images, and text are owned by Archevo Design unless otherwise credited.</p><p>Information on this site is for general guidance and does not constitute a contract until agreed in writing. We reserve the right to update these terms at any time.</p>",
+        "seo_home_title": "Archevo Design | Architecture & Interior Design · Rajkot",
+        "seo_home_description": "Archevo Design — integrated design, civil construction, interiors, and turnkey delivery across Gujarat.",
+        "seo_studio_title": "Studio | Archevo Design",
+        "seo_studio_description": "Meet Archevo Design — philosophy, team, and integrated design & build in Rajkot, Gujarat.",
+        "seo_services_title": "Services | Archevo Design",
+        "seo_services_description": "Plan approvals, interiors, civil construction, and turnkey projects from Archevo Design.",
+        "seo_work_title": "Work | Archevo Design",
+        "seo_work_description": "Selected residential, commercial, and retail projects by Archevo Design.",
+        "seo_process_title": "Process | Archevo Design",
+        "seo_process_description": "How Archevo Design moves from brief to handover — clear phases and accountability.",
+        "seo_contact_title": "Contact | Archevo Design",
+        "seo_contact_description": "Contact Archevo Design in Rajkot for architecture and interior design enquiries.",
+        "seo_privacy_title": "Privacy | Archevo Design",
+        "seo_privacy_description": "Privacy policy for Archevo Design website.",
+        "seo_terms_title": "Terms | Archevo Design",
+        "seo_terms_description": "Terms of use for the Archevo Design website.",
+        "seo_thanks_title": "Thank you | Archevo Design",
+        "seo_thanks_description": "Thank you for contacting Archevo Design."
+    },
+    "legal": {
+        "privacyHtml": "<p class=\"section-lead\">Last updated: January 2026. This policy describes how Archevo Design and Archevo Infra Edge Pvt Ltd (“we”) handle information when you use this website or contact us.</p><h2>Information we collect</h2><p>When you submit an enquiry through our website contact form, we collect the details you provide (such as your name, email address, phone number if given, project type if given, and message). Each submission is stored securely on our server and a notification is emailed to our studio team so we can respond. If you contact us directly by email or phone, we receive the information you choose to share.</p><h2>How we use it</h2><p>We use contact information only to respond to enquiries, prepare proposals, and manage projects. We do not sell personal data.</p><h2>Retention</h2><p>Enquiry records are kept for as long as needed to fulfil our contract and legal obligations, then deleted or anonymised according to our internal policy.</p><h2>Your rights</h2><p>Depending on applicable law, you may request access, correction, or deletion of your personal data. Contact <a href=\"mailto:archevodesign6@gmail.com\">archevodesign6@gmail.com</a>.</p><h2>Changes</h2><p>We may update this page periodically. Continued use of the site after changes constitutes acceptance of the updated policy.</p>",
+        "termsHtml": "<p class=\"section-lead\">By using this website you agree to these terms. Content, images, and text are owned by Archevo Design unless otherwise credited.</p><p>Information on this site is for general guidance and does not constitute a contract until agreed in writing. We reserve the right to update these terms at any time.</p>"
+    },
+    "seoPages": {
+        "home": {
+            "title": "Archevo Design | Architecture & Interior Design · Rajkot",
+            "description": "Archevo Design — integrated design, civil construction, interiors, and turnkey delivery across Gujarat."
+        },
+        "studio": {
+            "title": "Studio | Archevo Design",
+            "description": "Meet Archevo Design — philosophy, team, and integrated design & build in Rajkot, Gujarat."
+        },
+        "services": {
+            "title": "Services | Archevo Design",
+            "description": "Plan approvals, interiors, civil construction, and turnkey projects from Archevo Design."
+        },
+        "work": {
+            "title": "Work | Archevo Design",
+            "description": "Selected residential, commercial, and retail projects by Archevo Design."
+        },
+        "process": {
+            "title": "Process | Archevo Design",
+            "description": "How Archevo Design moves from brief to handover — clear phases and accountability."
+        },
+        "contact": {
+            "title": "Contact | Archevo Design",
+            "description": "Contact Archevo Design in Rajkot for architecture and interior design enquiries."
+        },
+        "privacy": {
+            "title": "Privacy | Archevo Design",
+            "description": "Privacy policy for Archevo Design website."
+        },
+        "terms": {
+            "title": "Terms | Archevo Design",
+            "description": "Terms of use for the Archevo Design website."
+        },
+        "thanks": {
+            "title": "Thank you | Archevo Design",
+            "description": "Thank you for contacting Archevo Design."
+        }
+    },
+    "home": {
+        "heroEyebrow": "",
+        "heroTitleHtml": "",
+        "heroHeadlines": [],
+        "heroLead": "",
+        "heroVideoUrl": "",
+        "heroTags": [],
+        "heroAvatars": [],
+        "heroSocialText": "",
+        "heroPreview": {
+            "kicker": "",
+            "title": "",
+            "meta": "",
+            "url": "",
+            "image": ""
+        },
+        "stats": [],
+        "aboutEyebrow": "",
+        "aboutTitle": "",
+        "aboutLeadHtml": "",
+        "aboutImage": "",
+        "aboutImageAlt": "",
+        "aboutCaption": "",
+        "galleryEyebrow": "",
+        "galleryTitle": "",
+        "galleryIntro": "",
+        "projectsEyebrow": "",
+        "projectsTitle": "",
+        "projectsIntro": "",
+        "projectsLimit": 8,
+        "capabilitiesEyebrow": "Capabilities",
+        "capabilitiesTitle": "What we design",
+        "capabilitiesIntro": "Integrated commissions — from shell strategy to the last layer of light and texture.",
+        "processEyebrow": "Process",
+        "processTitle": "How we move from brief to keys",
+        "processIntro": "Clear phases, shared tools, and sign-off moments — so you always know what happens next.",
+        "testimonialsEyebrow": "Clients",
+        "testimonialsTitle": "What clients say",
+        "awardsEyebrow": "Studio",
+        "awardsTitle": "Why clients work with us",
+        "ctaEyebrow": "Next project",
+        "ctaTitle": "Reserve a studio conversation",
+        "ctaLead": "Share your site, timeline, and ambitions — we respond with a clear path and indicative scope.",
+        "ctaSub": "Architecture · Interiors · Construction · Turnkey Delivery",
+        "ctaBtnText": "Plan your space",
+        "ctaBtnUrl": "contact.html",
+        "whyEyebrow": "",
+        "whyTitle": "",
+        "whyIntro": "",
+        "whyCards": [
+            {
+                "title": "Single Point Responsibility",
+                "text": "One team owns design, coordination, and delivery — so accountability never disappears mid-project.",
+                "icon": "fa-solid fa-layer-group"
+            },
+            {
+                "title": "Design + Construction",
+                "text": "Architecture, engineering, and site execution aligned from day one — not translated through layers of vendors.",
+                "icon": "fa-solid fa-compass-drafting"
+            },
+            {
+                "title": "Transparent Budgeting",
+                "text": "Scope, materials, and milestones defined early — with clarity before work begins on site.",
+                "icon": "fa-solid fa-scale-balanced"
+            },
+            {
+                "title": "On-Time Delivery",
+                "text": "Structured phases, site discipline, and proactive coordination to protect your timeline.",
+                "icon": "fa-solid fa-clock"
+            },
+            {
+                "title": "Professional Team",
+                "text": "Directors, designers, and engineers working as one studio — not a revolving door of subcontractors.",
+                "icon": "fa-solid fa-people-group"
+            },
+            {
+                "title": "Approval Assistance",
+                "text": "Drawings and submissions prepared for local plan-sanctioning requirements across Gujarat.",
+                "icon": "fa-solid fa-file-circle-check"
+            }
+        ],
+        "pillars": [],
+        "impactEyebrow": "Impact",
+        "impactTitle": "Built at scale. Trusted at home."
+    },
+    "testimonials": [
+        {
+            "quote": "“Our living and bedroom layouts were planned practically. The team was on site when it mattered and handover was smooth.”",
+            "authorName": "Hareshbhai",
+            "authorRole": "Residence · Rajkot"
+        },
+        {
+            "quote": "“3D views and drawings helped us decide finishes before work started. Plan-related queries were handled without us chasing offices.”",
+            "authorName": "Kantilalbhai",
+            "authorRole": "Residence · Rajkot"
+        },
+        {
+            "quote": "“Plot layout and front elevation matched what we discussed. One studio for design and coordination through construction.”",
+            "authorName": "Sanjaysinh Jadeja",
+            "authorRole": "Plot & residence · Rajkot"
+        },
+        {
+            "quote": "“Interior detailing and civil work moved in step. We always knew who to call and what was happening next.”",
+            "authorName": "Arvind Parmar",
+            "authorRole": "Residence · Rajkot"
+        }
+    ],
+    "team": [
+        {
+            "name": "Jay P. Rathood",
+            "role": "Director",
+            "bio": "Leads project direction, client relationships, and overall delivery for Archevo Infra Edge across Gujarat.",
+            "image": "",
+            "initials": "JR",
+            "linkedin": ""
+        },
+        {
+            "name": "Kishan Tank",
+            "role": "Director",
+            "bio": "Oversees design, interiors, and site coordination — from drawings and 3D through execution.",
+            "image": "",
+            "initials": "KT",
+            "linkedin": ""
+        },
+        {
+            "name": "Jignesh Sekhva",
+            "role": "Engineer",
+            "bio": "Technical drawings, structural coordination, and on-site engineering support for civil and approval work.",
+            "image": "",
+            "initials": "JS",
+            "linkedin": ""
+        }
+    ],
+    "awards": [
+        {
+            "icon": "fas fa-map-location-dot",
+            "title": "Rajkot & Saurashtra",
+            "subtitle": "On-ground experience across Gujarat — not a distant design-only studio."
+        },
+        {
+            "icon": "fas fa-file-lines",
+            "title": "Approvals support",
+            "subtitle": "Drawings and submissions prepared for local plan-sanctioning requirements."
+        },
+        {
+            "icon": "fas fa-handshake",
+            "title": "Referral-led work",
+            "subtitle": "A large share of new projects come from past clients and word of mouth."
+        },
+        {
+            "icon": "fas fa-house-chimney",
+            "title": "Turnkey under one roof",
+            "subtitle": "Design, civil, and interiors coordinated by one accountable team."
+        }
+    ],
+    "processSteps": [
+        {
+            "label": "I",
+            "title": "Discovery",
+            "description": "Site, aspirations, and feasibility — aligned before pencil hits paper.",
+            "context": "both"
+        },
+        {
+            "label": "I",
+            "title": "Discovery",
+            "description": "Site, aspirations, and feasibility — aligned before pencil hits paper.",
+            "context": "both"
+        },
+        {
+            "label": "II",
+            "title": "Design",
+            "description": "Schematic through tender-ready drawings, models, and sample boards.",
+            "context": "both"
+        },
+        {
+            "label": "II",
+            "title": "Design",
+            "description": "Schematic through tender-ready drawings, models, and sample boards.",
+            "context": "both"
+        },
+        {
+            "label": "III",
+            "title": "Delivery",
+            "description": "Site administration, RFIs, and vendor coordination until handover.",
+            "context": "both"
+        },
+        {
+            "label": "III",
+            "title": "Delivery",
+            "description": "Site administration, RFIs, and vendor coordination until handover.",
+            "context": "both"
+        },
+        {
+            "label": "IV",
+            "title": "Close-out",
+            "description": "Styling, documentation, and photography — space ready to live in.",
+            "context": "both"
+        },
+        {
+            "label": "IV",
+            "title": "Close-out",
+            "description": "Styling, documentation, and photography — space ready to live in.",
+            "context": "both"
+        },
+        {
+            "label": "V",
+            "title": "Approvals",
+            "description": "Plan sanctioning, authority coordination, and compliance documentation.",
+            "context": "page"
+        },
+        {
+            "label": "V",
+            "title": "Approvals",
+            "description": "Plan sanctioning, authority coordination, and compliance documentation.",
+            "context": "page"
+        },
+        {
+            "label": "VI",
+            "title": "Construction",
+            "description": "Site administration, quality checks, and vendor coordination on site.",
+            "context": "page"
+        },
+        {
+            "label": "VI",
+            "title": "Construction",
+            "description": "Site administration, quality checks, and vendor coordination on site.",
+            "context": "page"
+        },
+        {
+            "label": "VII",
+            "title": "Interior execution",
+            "description": "Joinery, finishes, FF&E, and styling aligned with the design intent.",
+            "context": "page"
+        },
+        {
+            "label": "VII",
+            "title": "Interior execution",
+            "description": "Joinery, finishes, FF&E, and styling aligned with the design intent.",
+            "context": "page"
+        },
+        {
+            "label": "VIII",
+            "title": "Handover",
+            "description": "Snag resolution, documentation, and keys — space ready to occupy.",
+            "context": "page"
+        },
+        {
+            "label": "VIII",
+            "title": "Handover",
+            "description": "Snag resolution, documentation, and keys — space ready to occupy.",
+            "context": "page"
+        }
+    ],
+    "heroSlides": [],
+    "gallery": [],
+    "homeGallery": [],
+    "projects": [],
+    "servicesHome": [],
+    "pages": {
+        "studio": {
+            "kicker": "Rajkot · Gujarat",
+            "title": "We Design More Than Buildings.",
+            "lead": "Integrated design and build — civil engineering, plan approvals, interiors, and turnkey project management from Rajkot, Gujarat.",
+            "heroImage": "",
+            "storyEyebrow": "Our story",
+            "storyTitle": "From foundation to future",
+            "storyIntro": "A Rajkot-born studio built on patience, precision, and the belief that great architecture must survive Tuesday mornings — not only opening photographs.",
+            "storyImage": "uploads/1228_HARESHBHAI_LIVING_3.jpg",
+            "timeline": [
+                {
+                    "year": "2010 · Foundation",
+                    "title": "Roots in Rajkot",
+                    "text": "Archevo Design began as a practice committed to integrated architecture and civil delivery — one team accountable from drawing board to handover."
+                },
+                {
+                    "year": "Growth",
+                    "title": "Design + build under one roof",
+                    "text": "Archevo Design offers end-to-end services across civil engineering, plan sanctioning, interior design, and turnkey project management — one accountable team for homes, workplaces, and developments in Gujarat."
+                },
+                {
+                    "year": "Milestone",
+                    "title": "150+ commissions delivered",
+                    "text": "Residential, commercial, and retail projects across Saurashtra — each shaped by climate logic, honest materials, and build discipline."
+                },
+                {
+                    "year": "Vision",
+                    "title": "Quiet luxury, lasting spaces",
+                    "text": "We favour envelopes tuned for Gujarat, generous daylight, and interiors composed with the same rigour as structure."
+                },
+                {
+                    "year": "Forward",
+                    "title": "Western India's trusted studio",
+                    "text": "We execute with integrity, intelligence, and innovation — coordinating authorities, contractors, and vendors so you have a single point of contact from drawing board to keys."
+                }
+            ],
+            "philosophyEyebrow": "Philosophy",
+            "philosophyTitle": "From design vision to built reality",
+            "philosophyLead1": "Archevo Design offers end-to-end services across civil engineering, plan sanctioning, interior design, and turnkey project management — one accountable team for homes, workplaces, and developments in Gujarat.",
+            "philosophyLead2": "We execute with integrity, intelligence, and innovation — coordinating authorities, contractors, and vendors so you have a single point of contact from drawing board to keys.",
+            "philosophyImage": "",
+            "pillars": [
+                {
+                    "title": "Design thinking",
+                    "text": "Every commission begins with clarity — brief, site, budget, and the life that will unfold inside the space.",
+                    "icon": "fa-solid fa-brain"
+                },
+                {
+                    "title": "Human-centred",
+                    "text": "Layouts, light, and circulation composed for how people actually live, work, and gather — not for catalogue spreads.",
+                    "icon": "fa-solid fa-users"
+                },
+                {
+                    "title": "Functionality",
+                    "text": "Structure-first thinking so the shell supports daily life — compliant, buildable, and efficient on site.",
+                    "icon": "fa-solid fa-cubes"
+                },
+                {
+                    "title": "Beauty",
+                    "text": "Atmosphere, proportion, and tactile sequences — composed like a slow conversation between material and light.",
+                    "icon": "fa-solid fa-gem"
+                },
+                {
+                    "title": "Sustainability",
+                    "text": "Climate-responsive envelopes, durable finishes, and decisions that reduce waste across the project lifecycle.",
+                    "icon": "fa-solid fa-leaf"
+                },
+                {
+                    "title": "Construction intelligence",
+                    "text": "Drawings contractors can build, site rhythm directors can hold, and clients can trust through handover.",
+                    "icon": "fa-solid fa-helmet-safety"
+                }
+            ],
+            "whyEyebrow": "Why Archevo Design",
+            "whyTitle": "Not just another architecture firm",
+            "whyIntro": "Integrated design, civil expertise, and turnkey delivery — one studio, one contract, one point of accountability.",
+            "whyCards": [
+                {
+                    "title": "Single Point Responsibility",
+                    "text": "One team owns design, coordination, and delivery — so accountability never disappears mid-project.",
+                    "icon": "fa-solid fa-layer-group"
+                },
+                {
+                    "title": "Design + Construction",
+                    "text": "Architecture, engineering, and site execution aligned from day one — not translated through layers of vendors.",
+                    "icon": "fa-solid fa-compass-drafting"
+                },
+                {
+                    "title": "Transparent Budgeting",
+                    "text": "Scope, materials, and milestones defined early — with clarity before work begins on site.",
+                    "icon": "fa-solid fa-scale-balanced"
+                },
+                {
+                    "title": "On-Time Delivery",
+                    "text": "Structured phases, site discipline, and proactive coordination to protect your timeline.",
+                    "icon": "fa-solid fa-clock"
+                },
+                {
+                    "title": "Professional Team",
+                    "text": "Directors, designers, and engineers working as one studio — not a revolving door of subcontractors.",
+                    "icon": "fa-solid fa-people-group"
+                },
+                {
+                    "title": "Approval Assistance",
+                    "text": "Drawings and submissions prepared for local plan-sanctioning requirements across Gujarat.",
+                    "icon": "fa-solid fa-file-circle-check"
+                }
+            ],
+            "valuesEyebrow": "Our values",
+            "valuesTitle": "What we stand for",
+            "valuesHtml": "<div class=\"value-card\"><h3>Rajkot &amp; Saurashtra</h3><p>On-ground experience across Gujarat — not a distant design-only studio.</p></div><div class=\"value-card\"><h3>Approvals support</h3><p>Drawings and submissions prepared for local plan-sanctioning requirements.</p></div><div class=\"value-card\"><h3>Referral-led work</h3><p>A large share of new projects come from past clients and word of mouth.</p></div><div class=\"value-card\"><h3>Turnkey under one roof</h3><p>Design, civil, and interiors coordinated by one accountable team.</p></div>",
+            "pullquote": "From design vision to built reality — we execute with integrity, intelligence, and innovation.",
+            "processEyebrow": "How we work",
+            "processTitle": "From discovery to handover",
+            "processIntro": "Clear phases, shared tools, and sign-off moments — so you always know what happens next.",
+            "cultureEyebrow": "Studio culture",
+            "cultureTitle": "Behind the work",
+            "cultureIntro": "Site visits, design reviews, material selection, and the quiet discipline that turns drawings into built reality.",
+            "stripCaptions": [],
+            "stripImages": [],
+            "impactEyebrow": "Project impact",
+            "impactTitle": "Built with purpose",
+            "testimonialsEyebrow": "Clients",
+            "testimonialsTitle": "What clients say",
+            "trustBadges": [
+                {
+                    "value": "4.9",
+                    "label": "Client satisfaction",
+                    "icon": "fa-solid fa-star"
+                },
+                {
+                    "value": "85%",
+                    "label": "Referral-led projects",
+                    "icon": "fa-solid fa-handshake"
+                },
+                {
+                    "value": "150+",
+                    "label": "Successful deliveries",
+                    "icon": "fa-solid fa-award"
+                }
+            ],
+            "compareEyebrow": "The difference",
+            "compareTitle": "Archevo Design vs traditional contractors",
+            "compareUsTitle": "Archevo Design",
+            "compareThemTitle": "Traditional approach",
+            "compareUsItems": [
+                "Single studio for design, approvals, build & interiors",
+                "Director-led accountability through handover",
+                "Drawings prepared for local plan sanctioning",
+                "Transparent phases with shared documentation",
+                "3D visualization before work begins on site"
+            ],
+            "compareThemItems": [
+                "Separate architect, contractor & interior vendors",
+                "Accountability gaps between design and site",
+                "Approval paperwork handled by the client",
+                "Scope changes without clear sign-off",
+                "Decisions made on site without prior study"
+            ],
+            "ctaEyebrow": "Next project",
+            "ctaTitle": "Let's Create Something Meaningful Together",
+            "ctaSub": "Architecture · Interiors · Construction · Delivered With Purpose",
+            "ctaText": "See how we translate intent into drawings, models, and built work.",
+            "ctaBtnText": "Book a consultation",
+            "ctaBtnUrl": "contact.html",
+            "ctaBtn2Text": "View our work",
+            "ctaBtn2Url": "work.html"
+        },
+        "work": {
+            "kicker": "Portfolio",
+            "title": "Built To Last.\nDesigned To Inspire.",
+            "lead": "A curated selection of commissions — each shaped by context, brief, and craft across Western India.",
+            "heroImage": "uploads/1523-HARSHITBHAI-5_ER.jpg.jpeg",
+            "featuredEyebrow": "Featured commission",
+            "statsEyebrow": "Experience",
+            "statsTitle": "Built on measurable impact",
+            "categoriesEyebrow": "Disciplines",
+            "categoriesTitle": "Explore by category",
+            "testimonialsEyebrow": "Clients",
+            "testimonialsTitle": "Trusted for execution & design",
+            "timelineEyebrow": "Growth",
+            "timelineTitle": "A decade of delivery",
+            "timelineIntro": "Projects completed year by year — evidence of sustained practice and expanding scope.",
+            "trustEyebrow": "Why Archevo",
+            "trustTitle": "Why clients choose Archevo",
+            "ctaEyebrow": "Next project",
+            "ctaTitle": "Ready To Build Something Exceptional?",
+            "ctaSub": "Architecture.\nInteriors.\nConstruction.\nTurnkey Delivery."
+        },
+        "contact": {
+            "heroKicker": "Enquiries",
+            "heroTitle": "Let's talk about your project",
+            "heroLead": "Tell us about your site, timeline, and ambitions. We respond within two business days with next steps.",
+            "heroImage": "uploads/ENTRY.jpg",
+            "hoursHtml": "<p><strong>Studio hours</strong><br>Mon–Fri · 10:00–18:00<br>Saturday · By appointment</p>",
+            "introTitle": "",
+            "introLead": "",
+            "steps": [],
+            "projectTypes": [
+                "Residential",
+                "Commercial",
+                "Interior Design",
+                "Construction",
+                "Turnkey"
+            ],
+            "budgetRanges": [
+                "₹10L – ₹25L",
+                "₹25L – ₹50L",
+                "₹50L – ₹1Cr",
+                "₹1Cr+"
+            ],
+            "reasons": [
+                "New Home Design",
+                "Interior Design",
+                "Construction",
+                "Turnkey Solutions"
+            ],
+            "trustPoints": [],
+            "founderQuote": "",
+            "visitParking": "",
+            "visitAppointment": "",
+            "whatsappLead": "Prefer a quick chat? Message us on WhatsApp — we typically reply within a few hours on business days.",
+            "faq": {
+                "items": []
+            },
+            "ctaSecondary": {
+                "text": "Start your project",
+                "url": "#cnt-enquiry-form"
+            }
+        },
+        "process": {
+            "kicker": "Method",
+            "title": "Clarity at every milestone",
+            "lead": "You always know where we are in the journey — what decisions are due, what we need from you, and what happens next on site.",
+            "heroImage": "uploads/LIVING_ROOM_2-1.jpg",
+            "splitEyebrow": "Engagement",
+            "splitTitle": "Phased gates, shared tools",
+            "splitLeadHtml": "<p class=\"section-lead\">We structure work into clear phases with sign-off moments. Drawings, 3D studies, and sample boards live in a shared workspace so feedback is captured once — not lost across threads.</p><p class=\"section-lead\">On site, our project directors hold weekly coordination meetings with contractors and vendors until handover is complete.</p>",
+            "splitLead1": "We structure work into clear phases with sign-off moments. Drawings, 3D studies, and sample boards live in a shared workspace so feedback is captured once — not lost across threads.",
+            "splitLead2": "On site, our project directors hold weekly coordination meetings with contractors and vendors until handover is complete.",
+            "splitImage": "uploads/066-UPENDRASINH-3D-3.jpg",
+            "timelineEyebrow": "Timeline",
+            "timelineTitle": "From brief to keys",
+            "faq": {
+                "eyebrow": "",
+                "title": "",
+                "items": []
+            },
+            "ctaSecondary": {
+                "text": "Discuss your project",
+                "url": "contact.html"
+            }
+        },
+        "services": {
+            "kicker": "",
+            "title": "",
+            "lead": "",
+            "heroImage": "",
+            "items": [],
+            "faq": {
+                "eyebrow": "",
+                "title": "",
+                "items": []
+            },
+            "ctaSecondary": {
+                "text": "Get project estimate",
+                "url": "contact.html"
+            },
+            "ecosystemEyebrow": "Integrated delivery",
+            "ecosystemTitle": "One studio. Every solution.",
+            "ecosystemIntro": "Architecture, interiors, civil construction, approvals, and turnkey project management — connected under one accountable team from Rajkot, Gujarat.",
+            "compare": {
+                "eyebrow": "The difference",
+                "title": "Why clients choose us",
+                "intro": "Integrated design, civil expertise, and turnkey delivery — one studio, one contract, one point of accountability.",
+                "usTitle": "Archevo Design",
+                "themTitle": "Traditional approach",
+                "usItems": [
+                    "Single studio for design, approvals, build & interiors",
+                    "Director-led accountability through handover",
+                    "Drawings prepared for local plan sanctioning",
+                    "Transparent phases with shared documentation",
+                    "3D visualization before work begins on site"
+                ],
+                "themItems": [
+                    "Separate architect, contractor & interior vendors",
+                    "Accountability gaps between design and site",
+                    "Approval paperwork handled by the client",
+                    "Scope changes without clear sign-off",
+                    "Decisions made on site without prior study"
+                ]
+            },
+            "processEyebrow": "How we work",
+            "processTitle": "From consultation to handover",
+            "processIntro": "Clear phases, shared tools, and sign-off moments — so you always know what happens next.",
+            "impactEyebrow": "Results",
+            "impactTitle": "Built with purpose",
+            "casesEyebrow": "Selected work",
+            "casesTitle": "Projects that prove the process",
+            "casesIntro": "Real commissions across residential, commercial, and turnkey delivery — each shaped by discipline, clarity, and craft.",
+            "testimonialsEyebrow": "Clients",
+            "testimonialsTitle": "What clients say",
+            "ctaSub": "Architecture · Interiors · Construction · Turnkey Delivery",
+            "detailLinkText": "View related work",
+            "detailLinkUrl": "work.html",
+            "casesLinkText": "View all work",
+            "casesLinkUrl": "work.html",
+            "processLinkText": "Full process",
+            "processLinkUrl": "process.html",
+            "impactImage": ""
+        }
+    }
+}
