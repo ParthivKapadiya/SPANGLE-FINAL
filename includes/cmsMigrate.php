@@ -112,6 +112,7 @@ function cms_run_migrations(PDO $pdo): void
 
     cms_run_v3_migrations($pdo);
     cms_run_v4_migrations($pdo);
+    cms_run_go_through_migrations($pdo);
     cms_seed_missing_home_impact_settings($pdo);
     require_once SPANGLE_ROOT . '/includes/cmsStudioSections.php';
     cms_seed_studio_section_settings($pdo);
@@ -476,5 +477,54 @@ function cms_fix_services_content_typos(PDO $pdo): void
         setting_set($pdo, 'cms_services_typo_fix_v1', 'done');
         content_sync_site_json($pdo);
     } catch (Throwable $e) {
+    }
+}
+
+function cms_run_go_through_migrations(PDO $pdo): void
+{
+    try {
+        $pdo->exec(
+            "CREATE TABLE IF NOT EXISTS go_through_projects (
+              id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+              title VARCHAR(200) NOT NULL,
+              slug VARCHAR(180) NOT NULL UNIQUE,
+              category VARCHAR(100) NULL,
+              location VARCHAR(200) NULL,
+              description TEXT NULL,
+              cover_image VARCHAR(500) NULL,
+              tour_url VARCHAR(1000) NOT NULL,
+              sort_order INT NOT NULL DEFAULT 0,
+              is_active TINYINT(1) NOT NULL DEFAULT 1,
+              created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+              updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+              KEY idx_go_through_active_sort (is_active, sort_order, id)
+            ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
+        );
+    } catch (Throwable $e) {
+        return;
+    }
+
+    try {
+        $stmt = $pdo->prepare('SELECT 1 FROM go_through_projects WHERE slug = ? LIMIT 1');
+        $stmt->execute(['kishorbhai-chotaliya']);
+        if (!$stmt->fetchColumn()) {
+            $ins = $pdo->prepare(
+                'INSERT INTO go_through_projects (title, slug, category, location, description, cover_image, tour_url, sort_order, is_active)
+                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)'
+            );
+            $ins->execute([
+                'Kishorbhai Chotaliya',
+                'kishorbhai-chotaliya',
+                'Residential',
+                null,
+                'Explore this residential interior through an immersive 360° virtual tour.',
+                null,
+                'https://360livedisplay.b-cdn.net/GOTHROUGH/ARCHEVO-KISHORBHAI_CHOTALIYA/index.htm',
+                1,
+                1,
+            ]);
+        }
+    } catch (Throwable $e) {
+        // ignore
     }
 }

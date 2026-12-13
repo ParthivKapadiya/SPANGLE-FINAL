@@ -31,7 +31,7 @@ function admin_slugify(string $text): string
 /** Ensure slug is unique within projects (appends -2, -3, … when taken). */
 function admin_unique_slug(PDO $pdo, string $slug, string $table, int $excludeId = 0): string
 {
-    $allowed = ['projects'];
+    $allowed = ['projects', 'go_through_projects'];
     if (!in_array($table, $allowed, true)) {
         throw new InvalidArgumentException('Invalid slug table');
     }
